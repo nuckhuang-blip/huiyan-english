@@ -86,7 +86,7 @@
         '<div class="intro-cta">' +
           '<button class="btn btn-primary btn-lg" data-act="start">' + icon('play', 16) + ' 开始会议</button>' +
           '<button class="btn btn-ghost" data-act="exit">' + icon('arrowLeft', 15) + ' 返回列表</button>' +
-          '<span class="intro-note">' + icon('info', 14) + (HYSpeech.stt ? '点击麦克风说英文；不方便开口时随时切换键盘输入' : '当前浏览器不支持语音识别，可用键盘输入作答（推荐 Edge / Chrome）') + '</span>' +
+          '<span class="intro-note">' + icon('info', 14) + (HYSpeech.stt ? '点击麦克风开始说，说完再点一次结束；不方便开口时随时切换键盘输入' : '当前浏览器不支持语音识别，可用键盘输入作答（推荐 Edge / Chrome）') + '</span>' +
         '</div>' +
       '</div></div>';
     }
@@ -242,7 +242,7 @@
           '<button class="mic-btn' + (st.listening ? ' listening' : '') + '" data-act="mic" title="' + (st.listening ? '结束并提交' : '开始说话') + '">' + icon(st.listening ? 'stop' : 'mic', 26) + '</button>' +
           '<div class="mic-info">' +
             '<div class="mic-state">' + (st.listening ? '正在听你说…' : '点击麦克风，用英文说出这一轮') + '</div>' +
-            '<div class="mic-sub">' + (st.listening ? '说完停顿约 2 秒会自动结束，也可以点按钮手动结束' : '也可以切到「键盘输入」打字作答') + '</div>' +
+            '<div class="mic-sub">' + (st.listening ? '说多久都可以，说完再点一次按钮才会结束并提交' : '也可以切到「键盘输入」打字作答') + '</div>' +
             '<div class="live' + (st.listening ? ' on' : '') + '" id="live-text">' + esc(st.interim || '') + '</div>' +
           '</div>' +
         '</div>' +
@@ -477,11 +477,19 @@
           var lt = el.querySelector('#live-text');
           if (lt) lt.textContent = text;
         },
+        onNotice: function (code) {
+          if (code !== 'no-speech') return;
+          var lt = el.querySelector('#live-text');
+          if (lt && !lt.textContent) lt.textContent = '（还没有听到声音，继续在听…说完点按钮结束）';
+        },
         onEnd: function (text) {
           st.listening = false;
           st.interim = '';
           if (text) answer(text);
-          else if (st.phase === 'run' && el.querySelector('#input-row')) refreshInput();
+          else if (st.phase === 'run' && el.querySelector('#input-row')) {
+            refreshInput();
+            U.toast('没有听到内容，靠近麦克风再说一次', 'warn');
+          }
         },
         onError: function (code) {
           st.listening = false;

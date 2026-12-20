@@ -77,39 +77,31 @@
     });
   }
 
-  /* ---------------- 语音识别 ---------------- */
+  /* ---------------- 语音识别 ----------------
+     只在用户主动点「结束」时才停止并提交：不做静音自动收尾，也不设最长时长上限。
+     浏览器自行结束识别会话（静音超时、服务断开等）时自动续听，绝不自动提交。 */
   function createSTT(handlers) {
     handlers = handlers || {};
-    var rec = null, finalText = '', active = false, done = false;
-    var silenceTimer = null, maxTimer = null, closeTimer = null;
+    var rec = null, finalText = '', shownText = '', active = false, done = false, stopping = false;
+    var closeTimer = null, restartTimer = null, restartCount = 0;
 
     function clearTimers() {
-      clearTimeout(silenceTimer); clearTimeout(maxTimer); clearTimeout(closeTimer);
-      silenceTimer = maxTimer = closeTimer = null;
+      clearTimeout(closeTimer); clearTimeout(restartTimer);
+      closeTimer = restartTimer = null;
     }
     function finish(text, ok) {
       if (done) return;
-      done = true; active = false; clearTimers();
+      done = true; active = false; stopping = false; clearTimers();
       try { rec && rec.stop(); } catch (e) { }
-      if (handlers.onEnd) handlers.onEnd(ok ? String(text || '').trim() : '');
+      if (handlers.onEnd) handlers.onEnd(ok ? String(text == null ? '' : text).trim() : '');
     }
-    function resetSilence() {
-      clearTimeout(silenceTimer);
-      silenceTimer = setTimeout(function () {
-        if (active && finalText) stop();
-        else if (active) { /* 还没听到内容，继续等 */ }
-      }, 2600);
-    }
-    function start() {
-      if (!SR) { if (handlers.onError) handlers.onError('unsupported'); return false; }
-      finalText = ''; done = false; active = true;
-      try { rec = new SR(); } catch (e) { if (handlers.onError) handlers.onError('unsupported'); return false; }
+    function attach() {
+      try { rec = new SR(); } catch (e) { return false; }
       rec.lang = 'en-US';
       rec.interimResults = true;
       rec.continuous = true;
       rec.maxAlternatives = 1;
-
-      rec.onstart = function () { if (handlers.onStart) handlers.onStart(); };
+      rec.onstart = function () { restartCount = 0; if (handlers.onStart) handlers.onStart(); };
       rec.onresult = function (e) {
         if (done) return;
         var it = '';
@@ -118,42 +110,69 @@
           if (r.isFinal) finalText += (finalText ? ' ' : '') + String(r[0].transcript || '').trim();
           else it += r[0].transcript;
         }
-        var shown = (finalText + ' ' + it).trim();
-        if (handlers.onInterim) handlers.onInterim(shown);
-        resetSilence();
+        shownText = (finalText + ' ' + it).trim();
+        if (handlers.onInterim) handlers.onInterim(shownText);
       };
       rec.onerror = function (e) {
         var err = (e && e.error) || 'error';
-        if (err === 'aborted' || done) return;
+        if (done || err === 'aborted') return;
         if (err === 'no-speech') {
-          if (!finalText) { done = true; active = false; clearTimers(); if (handlers.onError) handlers.onError('no-speech'); }
+          // 暂时没听到声音：不结束，交给 onend 续听
+          if (handlers.onNotice) handlers.onNotice('no-speech');
           return;
         }
-        done = true; active = false; clearTimers();
+        // 权限 / 设备 / 服务类错误：无法继续听，结束并上报
+        done = true; active = false; stopping = false; clearTimers();
         try { rec.abort(); } catch (e2) { }
         if (handlers.onError) handlers.onError(err);
       };
       rec.onend = function () {
         if (done) return;
-        finish(finalText, true);
+        if (stopping) { finish(shownText || finalText, true); return; }
+        // 浏览器自行收尾：换一个全新识别实例自动续听，绝不自动提交
+        rec = null;
+        resume();
       };
+      return true;
+    }
+    function resume() {
+      if (done || stopping || !active) return;
+      clearTimeout(restartTimer);
+      restartTimer = setTimeout(function () {
+        if (done || stopping || !active) return;
+        try {
+          if (!rec) attach();
+          rec.start();
+        } catch (e) {
+          restartCount++;
+          if (restartCount >= 5) { finish(shownText || finalText, true); return; }
+          attach(); // 换一个识别实例再试
+          resume();
+        }
+      }, 200);
+    }
+    function start() {
+      if (!SR) { if (handlers.onError) handlers.onError('unsupported'); return false; }
+      finalText = ''; shownText = ''; done = false; stopping = false; active = true; restartCount = 0;
+      if (!attach()) { done = true; active = false; if (handlers.onError) handlers.onError('unsupported'); return false; }
       try { rec.start(); } catch (e) {
         done = true; active = false;
         if (handlers.onError) handlers.onError('start-failed');
         return false;
       }
-      maxTimer = setTimeout(function () { stop(); }, 45000);
       return true;
     }
     function stop() {
-      if (!active || done) return;
+      // 用户主动结束：收尾并提交（优先用已确认文本，没有则用最后显示的识别文本）
+      if (done || !active || stopping) return;
+      stopping = true;
       clearTimers();
       try { rec && rec.stop(); } catch (e) { }
-      closeTimer = setTimeout(function () { if (!done) finish(finalText, true); }, 900);
+      closeTimer = setTimeout(function () { if (!done) finish(shownText || finalText, true); }, 1500);
     }
     function abort() {
       if (done) return;
-      done = true; active = false; clearTimers();
+      done = true; active = false; stopping = false; clearTimers();
       try { rec && rec.abort(); } catch (e) { }
     }
     return { start: start, stop: stop, abort: abort, isActive: function () { return active; } };
