@@ -1,7 +1,7 @@
 const { spawn } = require('child_process'); const http = require('http'); const fs = require('fs'); const path = require('path');
-const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'; const PORT = 9346;
-const TEMP = 'C:/Users/sz-nb15/AppData/Local/Temp/hy_cdp'; const SHOTS = 'C:/Users/sz-nb15/AppData/Local/Temp/hy_shots';
-const URL0 = 'https://huiyan-english.app.workbuddy.host/?sharecode=L3EZOYFOT6';
+const ENV = require('./_env'); const EDGE = ENV.EDGE; const PORT = 9346;
+const TEMP = ENV.TEMP; const SHOTS = ENV.SHOTS;
+const URL0 = ENV.LIVE;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 function getJSON(url){return new Promise((res,rej)=>{http.get(url,r=>{let d='';r.on('data',c=>d+=c);r.on('end',()=>{try{res(JSON.parse(d));}catch(e){rej(e);}});}).on('error',rej);});}
 (async()=>{

@@ -4,11 +4,12 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
-const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+const ENV = require('./_env');
+const EDGE = ENV.EDGE;
 const PORT = 9340;
-const TEMP = 'C:/Users/sz-nb15/AppData/Local/Temp/hy_cdp';
-const SHOTS = 'C:/Users/sz-nb15/AppData/Local/Temp/hy_shots';
-const BASE = 'https://huiyan-english.app.workbuddy.host/?sharecode=L3EZOYFOT6';
+const TEMP = ENV.TEMP;
+const SHOTS = ENV.SHOTS;
+const BASE = ENV.LIVE;
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
 function getJSON(url) {

@@ -84,7 +84,7 @@ python -m http.server 8080
 - `test_cloud_unit.js`：云同步合并逻辑单测
 - `test_live.js` / `test_live_practice.js` / `check_sidebar*.js`：线上环境验证
 
-脚本内 `BASE` / `TEMP` / `EDGE` 为原机器绝对路径，换电脑后先把它们改成新机器路径再运行，例如 `node 测试脚本/test.js`。
+脚本路径统一由 `测试脚本/_env.js` 按脚本自身位置自动推导（站点目录、临时目录、Edge 路径），**换电脑无需改任何路径**；浏览器不在默认位置时可用环境变量 `HY_EDGE` 指定。例如 `node 测试脚本/test.js`。
 
 ## 发布上线
 
@@ -96,7 +96,8 @@ python -m http.server 8080
 2. 克隆本仓库（`git clone <仓库地址>`），在 WorkBuddy 里打开该文件夹作为工作区；
 3. 如需旧电脑的对话与定时任务：WorkBuddy 设置 → 数据导入 → 从另一台电脑导入；
 4. 需要部署/管理云服务时，用同一个 WorkBuddy 账号操作（应用 ID 与云数据库挂在账号下，不在电脑上）；
-5. 开发前先 `git pull`，收工后 `git add -A && git commit && git push`，避免两台电脑各改各的造成冲突。
+5. 开发前先 `git pull`，收工后 `git add -A && git commit && git push`，避免两台电脑各改各的造成冲突；
+6. 账号凭据只存本机（Windows 凭据管理器 / 各机自行配置），**不要**写进仓库、README 或提交信息；令牌泄露后及时在 GitHub 吊销并换新。两台电脑尽量不要同时改同一个文件，改动尽量按文件/模块分开，推送前先 `git pull --rebase`。
 
 ## 当前进度与下一步
 

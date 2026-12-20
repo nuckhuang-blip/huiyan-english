@@ -1,8 +1,9 @@
 /* 为 9 场会议的 36 个用户话轮追加第二条示范答案 sample2，并逐条用评分引擎验证满分 */
 const fs = require('fs');
 const vm = require('vm');
-const FILE = 'C:/Users/sz-nb15/Desktop/口语两千词/口语陪练网站/js/data-scenarios.js';
-const ENGF = 'C:/Users/sz-nb15/Desktop/口语两千词/口语陪练网站/js/engine.js';
+const ENV = require('./_env');
+const FILE = require('path').join(ENV.JS, 'data-scenarios.js');
+const ENGF = require('path').join(ENV.JS, 'engine.js');
 
 const S2 = [
   // standup

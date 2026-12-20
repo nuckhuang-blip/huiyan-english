@@ -4,11 +4,12 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
-const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+const ENV = require('./_env');
+const EDGE = ENV.EDGE;
 const PORT = 9334;
-const TEMP = 'C:/Users/sz-nb15/AppData/Local/Temp/hy_cdp';
-const SHOTS = 'C:/Users/sz-nb15/AppData/Local/Temp/hy_shots';
-const BASE = 'file:///C:/Users/sz-nb15/Desktop/口语两千词/口语陪练网站/index.html';
+const TEMP = ENV.TEMP;
+const SHOTS = ENV.SHOTS;
+const BASE = ENV.BASE;
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
 function getJSON(url) {

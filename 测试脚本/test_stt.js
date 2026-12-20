@@ -2,7 +2,7 @@ const fs = require('fs');
 const vm = require('vm');
 const assert = require('assert');
 
-const path = 'C:/Users/sz-nb15/Desktop/口语两千词/口语陪练网站/js/speech.js';
+const path = require('path').join(require('./_env').JS, 'speech.js');
 const src = fs.readFileSync(path, 'utf8');
 
 let instances = [];
