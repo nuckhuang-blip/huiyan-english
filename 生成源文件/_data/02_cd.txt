@@ -1,0 +1,221 @@
+cabinet|ˈkæbɪnət|n.|橱柜；内阁|-
+cake|keɪk|n.|蛋糕|-
+calculate|ˈkælkjuleɪt|v.|计算|Please calculate the total charge.
+call|kɔːl|v./n.|打电话；呼叫|I'll call you in ten minutes.
+camera|ˈkæmərə|n.|相机|-
+campaign|kæmˈpeɪn|n.|活动；推广|The campaign starts next month.
+can|kæn|v.|能|Can we move the meeting to 2 pm?
+cancel|ˈkænsl|v.|取消|The booking was cancelled by the client.
+candidate|ˈkændɪdət|n.|候选人|-
+capability|ˌkeɪpəˈbɪləti|n.|能力|Our system capability is limited.
+capacity|kəˈpæsəti|n.|容量；运力|Vessel capacity is tight this week.
+capital|ˈkæpɪtl|n.|资金；首都|-
+capture|ˈkæptʃə|v.|抓取；捕获|The system captures the data automatically.
+car|kɑː|n.|汽车|-
+card|kɑːd|n.|卡片|Please fill in the card details.
+care|keə|v./n.|关心；在意|We care about the customer experience.
+career|kəˈrɪə|n.|职业生涯|-
+careful|ˈkeəfl|adj.|仔细的|Be careful with the cutoff time.
+carry|ˈkæri|v.|运送；承担|We carry the risk if it's late.
+case|keɪs|n.|案件；案例；情况|Let's review this case together.
+cash|kæʃ|n.|现金|-
+catch|kætʃ|v.|赶上；抓住|We need to catch the next sailing.
+cause|kɔːz|v./n.|导致；原因|What caused the delay?
+cell|sel|n.|细胞；单元格|Check the cell in column C.
+center|ˈsentə|n.|中心|Please contact the service center.
+central|ˈsentrəl|adj.|中心的；核心的|This is our central process.
+century|ˈsentʃəri|n.|世纪|-
+certain|ˈsɜːtn|adj.|确定的|I'm not certain about the ATD yet.
+certainly|ˈsɜːtnli|adv.|当然|Certainly, I'll send it now.
+chain|tʃeɪn|n.|连锁；链条|The whole supply chain is affected.
+chair|tʃeə|n.|椅子；主席|-
+challenge|ˈtʃælɪndʒ|n./v.|挑战；质疑|The biggest challenge is data accuracy.
+chance|tʃɑːns|n.|机会；可能性|There is a chance of rollover.
+change|tʃeɪndʒ|v./n.|改变；变更|Clients change the SI very often.
+character|ˈkærəktə|n.|性格；字符|-
+charge|tʃɑːdʒ|n./v.|费用；收费；负责|Who is in charge of this account?
+chart|tʃɑːt|n.|图表|The chart shows monthly volume.
+check|tʃek|v.|核对|Let me check and confirm.
+chemical|ˈkemɪkl|adj.|化学的|-
+chief|tʃiːf|adj.|首席的；主要的|Our chief concern is cost.
+child|tʃaɪld|n.|孩子|-
+choice|tʃɔɪs|n.|选择|We have no choice but to escalate.
+choose|tʃuːz|v.|选择|You can choose either option.
+city|ˈsɪti|n.|城市|-
+civil|ˈsɪvl|adj.|民用；民事|-
+claim|kleɪm|v./n.|索赔；声称|The client filed a claim for damage.
+clarify|ˈklærəfaɪ|v.|澄清|Could you clarify this point?
+class|klɑːs|n.|类别；班级|This cargo is class A.
+clean|kliːn|adj./v.|干净的；清理|Please clean up the data before upload.
+clear|klɪə|adj.|清楚的|Is that clear for everyone?
+clearly|ˈklɪəli|adv.|清楚地|Let me say it clearly again.
+client|ˈklaɪənt|n.|客户|The client asked for a call.
+climate|ˈklaɪmət|n.|气候|-
+close|kləʊz|v./adj.|关闭；接近|We will close the case today.
+closely|ˈkləʊsli|adv.|紧密地；密切|We work closely with the agent.
+clothes|kləʊðz|n.|衣服|-
+cloud|klaʊd|n.|云|-
+club|klʌb|n.|俱乐部|-
+coach|kəʊtʃ|n./v.|教练；辅导|-
+coast|kəʊst|n.|海岸|-
+code|kəʊd|n.|代码；编码|Please use the right port code.
+coffee|ˈkɒfi|n.|咖啡|Let's discuss it over coffee.
+cold|kəʊld|adj.|冷的|-
+collaborate|kəˈlæbəreɪt|v.|协作|We need to collaborate on this fix.
+colleague|ˈkɒliːɡ|n.|同事|My colleague will take over.
+collect|kəˈlekt|v.|收集|Please collect all the comments first.
+collection|kəˈlekʃn|n.|收集；收款|-
+college|ˈkɒlɪdʒ|n.|学院|-
+color|ˈkʌlə|n.|颜色|-
+combine|kəmˈbaɪn|v.|结合|We combine manual and system checks.
+come|kʌm|v.|来|When will the SO come out?
+comfortable|ˈkʌmftəbl|adj.|舒适的|I'm comfortable with this plan.
+command|kəˈmɑːnd|n./v.|命令；掌握|-
+comment|ˈkɒment|n./v.|评论；意见|Please add your comments in the file.
+commercial|kəˈmɜːʃl|adj.|商业的|Commercial terms need approval.
+commit|kəˈmɪt|v.|承诺|Can you commit to that date?
+common|ˈkɒmən|adj.|常见的；共同的|This is a common issue in EDI.
+communicate|kəˈmjuːnɪkeɪt|v.|沟通|We communicate daily by email.
+communication|kəˌmjuːnɪˈkeɪʃn|n.|沟通|Clear communication avoids rework.
+community|kəˈmjuːnəti|n.|社区；群体|-
+company|ˈkʌmpəni|n.|公司|Which company is the shipper?
+compare|kəmˈpeə|v.|比较|Compare the draft with the SI.
+comparison|kəmˈpærɪsn|n.|比较|Here is a quick comparison of both options.
+compete|kəmˈpiːt|v.|竞争|We compete on service quality.
+competition|ˌkɒmpəˈtɪʃn|n.|竞争|Competition is strong on this lane.
+complain|kəmˈpleɪn|v.|投诉|The client complained about the delay.
+complaint|kəmˈpleɪnt|n.|投诉|We received one complaint this week.
+complete|kəmˈpliːt|v./adj.|完成；完整的|Please complete the form today.
+complex|ˈkɒmpleks|adj.|复杂的|The process is more complex than it looks.
+compliance|kəmˈplaɪəns|n.|合规|Compliance check must come first.
+complicate|ˈkɒmplɪkeɪt|v.|使复杂|Don't complicate the workflow.
+comply|kəmˈplaɪ|v.|遵守|We must comply with the local rule.
+component|kəmˈpəʊnənt|n.|组成部分|-
+computer|kəmˈpjuːtə|n.|电脑|-
+concern|kənˈsɜːn|n./v.|担心；关切|My concern is the fee accuracy.
+conclusion|kənˈkluːʒn|n.|结论|Let's reach a conclusion today.
+condition|kənˈdɪʃn|n.|条件；状况|The cargo arrived in good condition.
+conduct|kənˈdʌkt|v.|进行|We will conduct a quick review.
+conference|ˈkɒnfərəns|n.|会议|The conference call is at 9 am.
+confidence|ˈkɒnfɪdəns|n.|信心|I have confidence in this plan.
+confirm|kənˈfɜːm|v.|确认|Please confirm the SO release.
+confirmation|ˌkɒnfəˈmeɪʃn|n.|确认|We are waiting for carrier confirmation.
+conflict|ˈkɒnflɪkt|n.|冲突|There is a conflict between the two rules.
+confuse|kənˈfjuːz|v.|使困惑|The status name confuses the client.
+connect|kəˈnekt|v.|连接；联系|I'll connect you with the ops team.
+connection|kəˈnekʃn|n.|连接；联系|The vessel connection is tight.
+consider|kənˈsɪdə|v.|考虑|We will consider your suggestion.
+consideration|kənˌsɪdəˈreɪʃn|n.|考虑|Thanks for your consideration.
+consist of|kənˈsɪst əv|phr.|由…组成|The report consists of three parts.
+constant|ˈkɒnstənt|adj.|持续的|We need constant follow-up.
+contact|ˈkɒntækt|n./v.|联系；联系人|Who is the local contact?
+contain|kənˈteɪn|v.|包含|The file contains all the charges.
+content|ˈkɒntent|n.|内容|The content is not final yet.
+continue|kənˈtɪnjuː|v.|继续|Let's continue after lunch.
+contract|ˈkɒntrækt|n.|合同|The contract is under review.
+contrast|ˈkɒntrɑːst|n.|对比|-
+control|kənˈtrəʊl|n./v.|控制|We need better control of the process.
+conversation|ˌkɒnvəˈseɪʃn|n.|谈话|Let's have a short conversation about it.
+convert|kənˈvɜːt|v.|转换|Convert the file into Excel.
+convince|kənˈvɪns|v.|说服|I need to convince the client first.
+cook|kʊk|v.|烹饪|-
+cool|kuːl|adj.|凉爽的；冷静的|-
+cooperate|kəʊˈɒpəreɪt|v.|合作|Please cooperate with the local team.
+copy|ˈkɒpi|n./v.|副本；抄送|Please copy me on the email.
+core|kɔː|adj.|核心的|This is our core process.
+corner|ˈkɔːnə|n.|角落|-
+correct|kəˈrekt|adj./v.|正确的；纠正|Please correct the invoice amount.
+cost|kɒst|n./v.|成本|We need to control the cost.
+costly|ˈkɒstli|adj.|代价高的|A wrong SI is costly for us.
+could|kʊd|v.|能够；可以|Could you share the report?
+count|kaʊnt|v.|计算；重要|Every day counts for this project.
+country|ˈkʌntri|n.|国家|Which country is the destination?
+couple|ˈkʌpl|n.|几个；一对|Give me a couple of minutes.
+course|kɔːs|n.|课程；过程|Of course, we can adjust.
+court|cɔːt|n.|法院|-
+cover|ˈkʌvə|v.|覆盖；涵盖|This SOP covers all bookings.
+create|kriˈeɪt|v.|创建|Please create a new case in the system.
+credit|ˈkredɪt|n.|信用；赊账|The client is on credit terms.
+crisis|ˈkraɪsɪs|n.|危机|We handled the crisis well.
+critical|ˈkrɪtɪkl|adj.|关键的；危急的|This is a critical step.
+cross|krɒs|v.|横跨|-
+crowd|kraʊd|n.|人群|-
+crucial|ˈkruːʃl|adj.|至关重要的|Timing is crucial for the cutoff.
+cultural|ˈkʌltʃərəl|adj.|文化的|Cultural differences affect communication.
+culture|ˈkʌltʃə|n.|文化|Our company culture is open.
+cup|kʌp|n.|杯子|-
+current|ˈkʌrənt|adj.|当前的|What is the current status?
+currently|ˈkʌrəntli|adv.|目前|We are currently checking it.
+customer|ˈkʌstəmə|n.|客户|Customer satisfaction is our focus.
+customs|ˈkʌstəmz|n.|海关|Customs clearance takes one day.
+cut|kʌt|v./n.|削减；切割|Don't cut the steps, it causes errors.
+cycle|ˈsaɪkl|n.|周期|The billing cycle ends on the 25th.
+daily|ˈdeɪli|adj.|每日的|We have a daily stand-up call.
+damage|ˈdæmɪdʒ|n./v.|损坏|The cargo damage was reported.
+danger|ˈdeɪndʒə|n.|危险|-
+dark|dɑːk|adj.|黑暗的|-
+data|ˈdeɪtə|n.|数据|The data is not complete yet.
+database|ˈdeɪtəbeɪs|n.|数据库|Please update the database.
+date|deɪt|n.|日期|What's the confirmed date?
+day|deɪ|n.|天|We need two more days.
+deadline|ˈdedlaɪn|n.|截止日期|The deadline is Friday noon.
+deal|diːl|n./v.|交易；处理|How do we deal with this case?
+dear|dɪə|adj.|亲爱的|Dear all, please see the update.
+debate|dɪˈbeɪt|n./v.|讨论；辩论|-
+debt|det|n.|债务|-
+decide|dɪˈsaɪd|v.|决定|We need to decide by today.
+decision|dɪˈsɪʒn|n.|决定|The decision will be made tomorrow.
+declare|dɪˈkleə|v.|申报|Please declare the right HS code.
+decline|dɪˈklaɪn|v./n.|下降；拒绝|Volume declined in November.
+decrease|dɪˈkriːs|v./n.|减少|Cost decreased after the change.
+deep|diːp|adj.|深的|-
+defend|dɪˈfend|v.|辩护；防守|-
+define|dɪˈfaɪn|v.|定义|We must define the KPI clearly.
+definite|ˈdefɪnət|adj.|明确的|We need a definite answer.
+degree|dɪˈɡriː|n.|程度；学位|To some degree, yes.
+delay|dɪˈleɪ|n./v.|延误|The vessel delay is two days.
+deliver|dɪˈlɪvə|v.|交付；派送|We deliver the docs within 24 hours.
+delivery|dɪˈlɪvəri|n.|交付|Delivery performance improved.
+demand|dɪˈmɑːnd|n./v.|需求；要求|Demand is high before Chinese New Year.
+demonstrate|ˈdemənstreɪt|v.|展示；证明|Let me demonstrate the new flow.
+deny|dɪˈnaɪ|v.|否认；拒绝|The carrier denied the claim.
+department|dɪˈpɑːtmənt|n.|部门|Which department owns this task?
+depend|dɪˈpend|v.|取决于|It depends on the carrier's reply.
+describe|dɪˈskraɪb|v.|描述|Please describe the issue briefly.
+description|dɪˈskrɪpʃn|n.|描述|The description is not clear enough.
+design|dɪˈzaɪn|n./v.|设计|We will design a new template.
+desk|desk|n.|桌；服务台|Please raise it to the service desk.
+despite|dɪˈspaɪt|prep.|尽管|Despite the delay, we met the KPI.
+detail|ˈdiːteɪl|n.|细节|Send me the details by email.
+detailed|ˈdiːteɪld|adj.|详细的|I need a detailed breakdown.
+detect|dɪˈtekt|v.|发现；检测|The system detects the error now.
+determine|dɪˈtɜːmɪn|v.|确定；决定|We need to determine the root cause.
+develop|dɪˈveləp|v.|开发；发展|We developed a new checklist.
+development|dɪˈveləpmənt|n.|发展；开发|The development will take two weeks.
+device|dɪˈvaɪs|n.|设备|-
+difference|ˈdɪfrəns|n.|差别|What's the difference between the two?
+different|ˈdɪfrənt|adj.|不同的|Each office has a different process.
+difficult|ˈdɪfɪkəlt|adj.|困难的|It's difficult to change the system now.
+direct|dəˈrekt|adj./v.|直接的；指导|Please send it to the direct contact.
+direction|dəˈrekʃn|n.|方向；指示|We follow the head office direction.
+directly|dəˈrektli|adv.|直接地|I'll contact the agent directly.
+discuss|dɪˈskʌs|v.|讨论|Let's discuss it in the call.
+discussion|dɪˈskʌʃn|n.|讨论|We had a long discussion yesterday.
+document|ˈdɒkjumənt|n.|文件|Please send the shipping document.
+dog|dɒɡ|n.|狗|-
+dollar|ˈdɒlə|n.|美元|-
+door|dɔː|n.|门|-
+double|ˈdʌbl|adj./v.|双倍；加倍|We need to double-check the amount.
+doubt|daʊt|n./v.|怀疑|I doubt the data is correct.
+down|daʊn|adv.|向下；下降|Volume is down this month.
+download|ˌdaʊnˈləʊd|v.|下载|Download the report from the system.
+draft|drɑːft|n.|草稿|Please send the HBL draft today.
+draw|drɔː|v.|画；吸引|-
+dream|driːm|n.|梦想|-
+drive|draɪv|v.|驱动；开车|Cost saving drives this change.
+drop|drɒp|v./n.|下降；丢弃|Rates dropped by 10%.
+drug|drʌɡ|n.|药物|-
+dry|draɪ|adj.|干的|-
+due|djuː|adj.|到期的；由于|The report is due on Monday.
+during|ˈdjʊərɪŋ|prep.|在…期间|Please don't leave during the call.
+duty|ˈdjuːti|n.|职责；关税|Import duty is included here.

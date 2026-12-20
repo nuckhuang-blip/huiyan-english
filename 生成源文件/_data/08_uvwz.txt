@@ -1,0 +1,83 @@
+under|ˈʌndə|prep.|在…下；低于|We are under pressure this week.
+understand|ˌʌndəˈstænd|v.|理解|I understand your concern.
+understanding|ˌʌndəˈstændɪŋ|n.|理解；共识|Let's reach a common understanding.
+unfortunately|ʌnˈfɔːtʃənətli|adv.|不幸地|Unfortunately, the vessel is full.
+unless|ənˈles|conj.|除非|Unless we confirm today, we miss it.
+until|ənˈtɪl|prep.|直到|The system will be down until noon.
+up|ʌp|adv.|向上；上涨|Rates are up again this week.
+update|ˌʌpˈdeɪt|n./v.|更新|Thanks for the update.
+upload|ˌʌpˈləʊd|v.|上传|Please upload the file to the system.
+urgent|ˈɜːdʒənt|adj.|紧急的|This is an urgent request.
+us|ʌs|pron.|我们|Send it to us by email.
+use|juːz|v.|使用|We use the same template globally.
+used|juːst|adj.|用过的；过去惯常|We used to send it manually.
+useful|ˈjuːsfl|adj.|有用的|That's a useful summary.
+user|ˈjuːzə|n.|用户|The user guide is on the intranet.
+usual|ˈjuːʒuəl|adj.|通常的|Business is slower than usual.
+usually|ˈjuːʒuəli|adv.|通常|We usually reply within 2 hours.
+valid|ˈvælɪd|adj.|有效的|The rate is valid for one week.
+valuable|ˈvæljuəbl|adj.|有价值的|That's valuable feedback.
+value|ˈvæljuː|n./v.|价值；重视|We value long-term partnership.
+various|ˈveəriəs|adj.|各种的|We handle various cargo types.
+vary|ˈveəri|v.|变化|Cutoff times vary by carrier.
+vendor|ˈvendə|n.|供应商|The vendor updated the software.
+verify|ˈverɪfaɪ|v.|核实|Please verify the charge amount.
+version|ˈvɜːʃn|n.|版本|Which version are you using?
+very|ˈveri|adv.|非常|That's very helpful, thanks.
+via|ˈvaɪə|prep.|通过|We book via EDI.
+view|vjuː|n./v.|观点；查看|In my view, we should wait.
+visit|ˈvɪzɪt|v.|访问|The client will visit our office.
+voice|vɔɪs|n.|声音；意见|The client's voice matters here.
+volume|ˈvɒljuːm|n.|量；体积|Volume grew 10% this quarter.
+wait|weɪt|v.|等待|Please wait a moment.
+walk|wɔːk|v.|走|-
+want|wɒnt|v.|想要|The client wants a daily update.
+warn|wɔːn|v.|警告；提醒|I want to warn you about the cutoff.
+watch|wɒtʃ|v.|关注|Please watch the status closely.
+water|ˈwɔːtə|n.|水|-
+way|weɪ|n.|方式|Let's find a faster way.
+we|wiː|pron.|我们|We will follow up today.
+weak|wiːk|adj.|弱的|The process is weak at handover.
+week|wiːk|n.|周|Let's review it next week.
+weekly|ˈwiːkli|adj.|每周的|We have a weekly call.
+weigh|weɪ|v.|称重|Please weigh the cargo again.
+weight|weɪt|n.|重量|Check the weight on the SI.
+welcome|ˈwelkəm|v.|欢迎|Welcome to the team.
+well|wel|adv.|好|The new flow works well.
+west|west|n.|西方|-
+what|wɒt|pron.|什么|What's the latest on the SO?
+when|wen|adv.|什么时候|When can we expect the reply?
+where|weə|adv.|哪里|Where is the missing document?
+whether|ˈweðə|conj.|是否|I'm not sure whether it's approved.
+which|wɪtʃ|pron.|哪个|Which option do you prefer?
+while|waɪl|conj.|当…时；然而|While waiting, let's check the fee.
+who|huː|pron.|谁|Who is covering this today?
+whole|həʊl|adj.|整个的|We need the whole picture.
+why|waɪ|adv.|为什么|Why did the amount change?
+wide|waɪd|adj.|宽的；广泛的|We offer a wide range of services.
+will|wɪl|v.|将|I will send it in five minutes.
+win|wɪn|v.|赢得|We won the account last month.
+wish|wɪʃ|v.|希望|I wish we had more time.
+with|wɪð|prep.|和；用|Let's check with finance.
+within|wɪˈðɪn|prep.|在…之内|We reply within 4 hours.
+without|wɪˈðaʊt|prep.|没有|We can't proceed without approval.
+wonder|ˈwʌndə|v.|想知道|I wonder if we can move it.
+word|wɜːd|n.|词；话|Please keep it to 100 words.
+work|wɜːk|v./n.|工作；有效|The new rule works well.
+worker|ˈwɜːkə|n.|工人|-
+world|wɜːld|n.|世界|-
+worry|ˈwʌri|v.|担心|Don't worry, we have a plan B.
+worse|wɜːs|adj.|更糟的|It's worse than we thought.
+worst|wɜːst|adj.|最糟的|Worst case, we use air freight.
+worth|wɜːθ|adj.|值得|It's worth checking twice.
+would|wʊd|v.|愿意；将会|Would you mind confirming today?
+write|raɪt|v.|写|I'll write a short summary.
+wrong|rɒŋ|adj.|错误的|The status is wrong in the system.
+year|jɪə|n.|年|This year we focus on accuracy.
+yes|jes|adv.|是的|Yes, that works for me.
+yesterday|ˈjestədeɪ|adv.|昨天|The SO came out yesterday.
+yet|jet|adv.|还；已经|No reply yet.
+you|juː|pron.|你|Can you check this for me?
+young|jʌŋ|adj.|年轻的|-
+your|jɔː|pron.|你的|Please send your comments today.
+yourself|jɔːˈself|pron.|你自己|Please check it yourself first.

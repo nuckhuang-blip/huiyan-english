@@ -1,0 +1,179 @@
+acknowledge|əkˈnɒlɪdʒ|v.|确认收到；认可|I acknowledge receipt of your email.
+articulate|ɑːˈtɪkjuleɪt|v.|清晰表达|Could you articulate the main risk?
+concise|kənˈsaɪs|adj.|简洁的|Please keep the summary concise.
+constructive|kənˈstrʌktɪv|adj.|建设性的|Thanks for the constructive feedback.
+dialogue|ˈdaɪəlɒɡ|n.|对话|We need an open dialogue with the client.
+digress|daɪˈɡres|v.|跑题|Let's not digress from the main point.
+formulate|ˈfɔːmjuleɪt|v.|制定；表述|We will formulate a clear rule.
+frame|freɪm|v.|表述；框定|Let me frame the question differently.
+jargon|ˈdʒɑːɡən|n.|行话|Avoid jargon when talking to the client.
+moderate|ˈmɒdəreɪt|v.|主持|I'll moderate the discussion.
+outline|ˈaʊtlaɪn|v./n.|概述|Let me outline the three steps.
+paraphrase|ˈpærəfreɪz|v.|转述|Let me paraphrase what you said.
+persuade|pəˈsweɪd|v.|说服|We need to persuade the carrier to accept.
+phrase|freɪz|n./v.|措辞|Let's use a softer phrase here.
+reiterate|riˈɪtəreɪt|v.|重申|I want to reiterate the deadline.
+remark|rɪˈmɑːk|n./v.|评论|Thanks for the remark, it's noted.
+reveal|rɪˈviːl|v.|揭示|The report reveals a clear gap.
+tone|təʊn|n.|语气|Please keep a neutral tone.
+wording|ˈwɜːdɪŋ|n.|措辞|The wording in the SOP is not clear.
+keynote|ˈkiːnəʊt|n.|主题发言|-
+talking point|ˈtɔːkɪŋ pɔɪnt|n.|沟通要点|Here are the three talking points.
+open question|ˌəʊpən ˈkwestʃən|n.|开放性问题|That's still an open question.
+closed question|ˌkləʊzd ˈkwestʃən|n.|封闭式问题|Use closed questions to confirm details.
+tentative|ˈtentətɪv|adj.|暂定的|Let's set a tentative date for Friday.
+as agreed|əz əˈɡriːd|phr.|按约定|As agreed, we will start on Monday.
+as discussed|əz dɪˈskʌst|phr.|如所讨论的|As discussed, the fee is included.
+as per|əz pɜː|phr.|按照|As per the SOP, we check twice.
+going forward|ˈɡəʊɪŋ ˈfɔːwəd|phr.|接下来|Going forward, we meet every Monday.
+at this stage|ət ðɪs steɪdʒ|phr.|目前阶段|At this stage, we can't confirm.
+in the meantime|ɪn ðə ˈmiːntaɪm|phr.|与此同时|In the meantime, please prepare the draft.
+to be honest|tə bi ˈɒnɪst|phr.|老实说|To be honest, the timeline is tight.
+from my side|frəm maɪ saɪd|phr.|就我这边|From my side, no objection.
+in short|ɪn ʃɔːt|phr.|简而言之|In short, we need more time.
+just to confirm|dʒʌst tə kənˈfɜːm|phr.|确认一下|Just to confirm, the cutoff is 5 pm.
+let me check|let miː tʃek|phr.|我核实一下|Let me check and get back to you.
+good question|ɡʊd ˈkwestʃən|phr.|好问题|Good question, let me explain.
+that's fair|ðæts feə|phr.|有道理|That's fair, I agree.
+make sense|meɪk sens|phr.|讲得通|Does that make sense to everyone?
+on the same page|ɒn ðə seɪm peɪdʒ|phr.|达成一致|Let's make sure we're on the same page.
+take the lead|teɪk ðə liːd|phr.|牵头|You can take the lead on this.
+loop in|lɜːp ɪn|phr.|拉进来|Please loop in the local team.
+keep in the loop|kiːp ɪn ðə lɜːp|phr.|保持知会|Keep me in the loop please.
+cc|ˌsiː ˈsiː|v.|抄送|Please cc the client's assistant.
+bcc|ˌbiː siː ˈsiː|v.|密送|Don't bcc anyone on this email.
+inbox|ˈɪnbɒks|n.|收件箱|I have 40 unread emails in my inbox.
+thread|θred|n.|邮件往来|Please reply in the same thread.
+signature|ˈsɪɡnətʃə|n.|签名|Check the signature block first.
+resend|ˌriːˈsend|v.|重发|I'll resend the file right away.
+acknowledgement|əkˈnɒlɪdʒmənt|n.|收件确认|We need an acknowledgement from the carrier.
+appendix|əˈpendɪks|n.|附件；附录|The detail is in the appendix.
+spreadsheet|ˈspredʃiːt|n.|电子表格|Please update the tracking spreadsheet.
+dataset|ˈdeɪtəset|n.|数据集|The dataset covers last quarter.
+extract|ˈekstrækt|v.|提取|Can you extract the key numbers?
+log|lɒɡ|n./v.|记录；日志|Please log the issue in the system.
+matrix|ˈmeɪtrɪks|n.|矩阵|We use an escalation matrix.
+pivot|ˈpɪvət|n.|数据透视表|Build a pivot to see it by office.
+tally|ˈtæli|n./v.|统计|Let's tally the numbers first.
+analyze|ˈænəlaɪz|v.|分析|We will analyze the data this week.
+allocate|ˈæləkeɪt|v.|分配|Please allocate the work by Friday.
+allocation|ˌæləˈkeɪʃn|n.|分配|The allocation of space is confirmed.
+cash flow|ˈkæʃ fləʊ|n.|现金流|Cash flow is tight this quarter.
+currency|ˈkʌrənsi|n.|货币|Which currency is the invoice in?
+credit note|ˈkredɪt nəʊt|n.|红字发票|We'll issue a credit note for the difference.
+net|net|adj.|净的|Net weight is on the SI.
+payable|ˈpeɪəbl|n.|应付款|The payable is due in 30 days.
+receivable|rɪˈsiːvəbl|n.|应收款|Receivables are under control.
+pricing|ˈpraɪsɪŋ|n.|定价|Our pricing is based on volume.
+transaction|trænˈzækʃn|n.|交易|Each transaction needs a record.
+waive|weɪv|v.|免除|Can we waive the local charge?
+waiver|ˈweɪvə|n.|豁免|The client asked for a fee waiver.
+audit|ˈɔːdɪt|n./v.|审计|The audit starts next Monday.
+consistency|kənˈsɪstənsi|n.|一致性|Consistency across offices is our goal.
+continuous improvement|kənˈtɪnjuəs ɪmˈpruːvmənt|n.|持续改进|Continuous improvement is part of our culture.
+corrective action|kəˈrektɪv ˈækʃn|n.|纠正措施|Let's take corrective action this week.
+defect|ˈdiːfekt|n.|缺陷|The defect came from the data entry.
+deviation|ˌdiːviˈeɪʃn|n.|偏差|Any deviation must be reported.
+documentation|ˌdɒkjumenˈteɪʃn|n.|文件资料|Documentation quality affects our KPI.
+efficiency|ɪˈfɪʃnsi|n.|效率|Automation improves efficiency a lot.
+execution|ˌeksɪˈkjuːʃn|n.|执行|Execution is more important than the plan.
+rectify|ˈrektɪfaɪ|v.|纠正|Please rectify the error today.
+rework|ˌriːˈwɜːk|n.|返工|Rework costs us time and money.
+verification|ˌverɪfɪˈkeɪʃn|n.|核实|Double verification avoids mistakes.
+quality control|ˈkwɒləti kənˈtrəʊl|n.|质量控制|Quality control is at the second step.
+assign|əˈsaɪn|v.|指派|I'll assign this case to Amy.
+assignment|əˈsaɪnmənt|n.|任务分配|This assignment is urgent.
+rollout|ˈrəʊlaʊt|n.|推行；上线|The rollout covers three offices.
+pilot|ˈpaɪlət|n.|试点|Let's run a two-week pilot first.
+workstream|ˈwɜːkstriːm|n.|工作条线|Each workstream has an owner.
+scope|skəʊp|n.|范围|The scope changed after the call.
+sprint|sprɪnt|n.|冲刺周期|Our sprint ends on Friday.
+recruit|rɪˈkruːt|v.|招聘|We plan to recruit two CS staff.
+vacancy|ˈveɪkənsi|n.|空缺|The vacancy will be filled in March.
+roster|ˈrɒstə|n.|排班表|Please update the duty roster.
+hiring|ˈhaɪərɪŋ|n.|招聘|Hiring is frozen this quarter.
+acknowledge receipt|əkˈnɒlɪdʒ rɪˈsiːt|phr.|确认收到|Please acknowledge receipt of the docs.
+inquiry|ɪnˈkwaɪəri|n.|询问|The client sent a rate inquiry.
+query|ˈkwɪəri|n.|疑问|We received a query on the invoice.
+resolve|rɪˈzɒlv|v.|解决|We will resolve it within 24 hours.
+SLA|ˌes el ˈeɪ|n.|服务级别协议|The SLA says we reply in 4 hours.
+consignment|kənˈsaɪnmənt|n.|一批货物|This consignment is urgent.
+handling|ˈhændlɪŋ|n.|操作；处理|Special handling is needed for DG cargo.
+HS code|ˌeɪtʃ ˈes kəʊd|n.|海关编码|Please check the HS code again.
+logistics|ləˈdʒɪstɪks|n.|物流|Logistics cost is rising.
+packaging|ˈpækɪdʒɪŋ|n.|包装|-
+pickup|ˈpɪkʌp|n.|提货|The pickup is scheduled for tomorrow.
+warehousing|ˈweəhaʊzɪŋ|n.|仓储|Warehousing is handled by a partner.
+transit time|ˈtrænzɪt taɪm|n.|运输时间|Transit time is about 18 days.
+authorize|ˈɔːθəraɪz|v.|授权|Only managers can authorize this.
+endorse|ɪnˈdɔːs|v.|背书；支持|Management endorsed the plan.
+veto|ˈviːtəʊ|n.|否决|-
+ratify|ˈrætɪfaɪ|v.|批准|-
+final approval|ˌfaɪnl əˈpruːvl|n.|最终批准|We are waiting for final approval.
+decision maker|dɪˈsɪʒn ˈmeɪkə|n.|决策者|Who is the decision maker here?
+alignment|əˈlaɪnmənt|n.|对齐|We need alignment before Monday.
+misalignment|ˌmɪsəˈlaɪnmənt|n.|不一致|There is a misalignment between teams.
+buy-in|ˈbaɪ ɪn|n.|认同|We need client buy-in first.
+commit|kəˈmɪt|v.|承诺|Can we commit to that date?
+trade-off|ˈtreɪd ɒf|n.|权衡|It's a trade-off between speed and cost.
+feasible|ˈfiːzəbl|adj.|可行的|Is it feasible to finish by Friday?
+constraint|kənˈstreɪnt|n.|约束|Cost is a real constraint here.
+capacity planning|kəˈpæsəti ˈplænɪŋ|n.|产能规划|Capacity planning starts in October.
+backlog|ˈbæklɒɡ|n.|积压|The backlog is cleared now.
+queue|kjuː|n.|排队|The case is in the queue.
+priority level|praɪˈɒrəti ˈlevl|n.|优先级|Set the priority level first.
+hold|həʊld|v.|暂缓|Please put the shipment on hold.
+release|rɪˈliːs|v.|放行|We can release the cargo today.
+reopen|ˌriːˈəʊpən|v.|重新开启|The client asked to reopen the case.
+follow up on|ˈfɒləʊ ʌp ɒn|phr.|跟进某事|I'll follow up on the SO status.
+check in|tʃek ɪn|phr.|了解进展|Let's check in every morning.
+catch up|kætʃ ʌp|phr.|同步近况|Let's catch up at 4 pm.
+touch base|tʌtʃ beɪs|phr.|简单沟通|I'll touch base with the agent.
+wrap up|ræp ʌp|phr.|收尾完成|Let's wrap up the call.
+move forward|muːv ˈfɔːwəd|phr.|推进|Can we move forward with option B?
+put on hold|pʊt ɒn həʊld|phr.|暂缓|Let's put it on hold for now.
+in writing|ɪn ˈraɪtɪŋ|phr.|书面形式|Please confirm it in writing.
+for your information|fə jɔː ˌɪnfəˈmeɪʃn|phr.|供你参考|For your information, the rate changed.
+please advise|pliːz ədˈvaɪz|phr.|请告知|Please advise your decision.
+looking forward|ˈlʊkɪŋ ˈfɔːwəd|phr.|期待|Looking forward to your reply.
+best regards|ˌbest rɪˈɡɑːdz|phr.|此致|Best regards, Amy.
+keep it short|kiːp ɪt ʃɔːt|phr.|简短一点|Let's keep it short, five minutes.
+one more thing|wʌn mɔː θɪŋ|phr.|还有一点|One more thing before we close.
+just a quick one|dʒʌst ə kwɪk wʌn|phr.|简单问一句|Just a quick one on the deadline.
+I'm not sure|aɪm nɒt ʃʊə|phr.|我不确定|I'm not sure, let me check.
+I'll check and revert|aɪl tʃek ənd rɪˈvɜːt|phr.|我核实后回复|I'll check and revert by noon.
+let me get back to you|let miː ɡet bæk tə juː|phr.|我稍后回复|Let me get back to you on that.
+could you clarify|kʊd juː ˈklærəfaɪ|phr.|能否澄清|Could you clarify the cutoff date?
+just to be clear|dʒʌst tə bi klɪə|phr.|说明白一点|Just to be clear, who owns this?
+I see your point|aɪ siː jɔː pɔɪnt|phr.|我理解你的意思|I see your point, but timing is tight.
+that works for me|ðæt wɜːks fə miː|phr.|我可以|Thursday works for me.
+let's take it offline|lets teɪk ɪt ˌɒfˈlaɪn|phr.|会后单独谈|Let's take it offline and decide.
+we are aligned|wiː ə əˈlaɪnd|phr.|我们一致|We are aligned on the timeline.
+on track|ɒn træk|phr.|按计划进行|The project is on track.
+behind schedule|bɪˈhaɪnd ˈʃedjuːl|phr.|落后进度|We are two days behind schedule.
+ahead of schedule|əˈhed əv ˈʃedjuːl|phr.|提前|We are ahead of schedule this week.
+in progress|ɪn ˈprəʊɡres|phr.|进行中|The fix is in progress.
+under control|ˈʌndə kənˈtrəʊl|phr.|受控|The issue is under control now.
+pending confirmation|ˈpendɪŋ ˌkɒnfəˈmeɪʃn|phr.|待确认|The booking is pending confirmation.
+no update yet|nəʊ ˈʌpdeɪt jet|phr.|暂无更新|No update yet from the carrier.
+as soon as possible|əz suːn əz ˈpɒsəbl|phr.|尽快|Please send it as soon as possible.
+by all means|baɪ ɔːl miːnz|phr.|当然可以|By all means, go ahead.
+bear with me|beə wɪð miː|phr.|请稍等|Bear with me one second.
+in my view|ɪn maɪ vjuː|phr.|在我看来|In my view, we should wait.
+I'd suggest|aɪd səˈdʒest|phr.|我建议|I'd suggest we start with option A.
+let's agree on|lets əˈɡriː ɒn|phr.|我们就…达成一致|Let's agree on the deadline today.
+can we park that|kæn wiː pɑːk ðæt|phr.|能先搁置吗|Can we park that for now?
+to sum up|tə sʌm ʌp|phr.|总结一下|To sum up, three actions today.
+any questions|ˈeni ˈkwestʃənz|phr.|有问题吗|Any questions before we close?
+thanks for joining|θæŋks fə ˈdʒɔɪnɪŋ|phr.|感谢参加|Thanks for joining, everyone.
+handoff|ˈhændɒf|n.|交接|The handoff to night shift is at 8 pm.
+pre-alert|ˌpriː əˈlɜːt|n.|预先通知|The pre-alert came in this morning.
+track and trace|træk ənd treɪs|n.|货物跟踪|The client asked for track and trace.
+daily report|ˈdeɪli rɪˈpɔːt|n.|日报|Please send the daily report by 6 pm.
+action plan|ˈækʃn plæn|n.|行动计划|We need a clear action plan.
+next steps|nekst steps|n.|下一步安排|Let us agree on the next steps.
+follow-up meeting|ˈfɒləʊ ʌp ˈmiːtɪŋ|n.|跟进会议|Let us book a follow-up meeting.
+open issue|ˈəʊpən ˈɪʃuː|n.|未决问题|There are two open issues.
+work closely|wɜːk ˈkləʊsli|phr.|紧密协作|We work closely with the local office.
+that is all|ðæts ɔːl|phr.|就这些|That is all from my side.
+at the latest|ət ðə ˈleɪtɪst|phr.|最晚|Please send it by Friday at the latest.

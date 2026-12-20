@@ -1,0 +1,222 @@
+each|iːtʃ|adj./pron.|每个|Each office has its own KPI.
+early|ˈɜːli|adj./adv.|早的|Let's book early to get space.
+earn|ɜːn|v.|赚取；获得|We earned the client's trust.
+earth|ɜːθ|n.|地球|-
+east|iːst|n./adj.|东方|The cargo goes to the east coast.
+easy|ˈiːzi|adj.|容易的|The new flow is easy to follow.
+eat|iːt|v.|吃|-
+economic|ˌiːkəˈnɒmɪk|adj.|经济的|Economic conditions affect volume.
+economy|ɪˈkɒnəmi|n.|经济|The economy is slowing down.
+edge|edʒ|n.|边缘；优势|We have an edge in local service.
+edit|ˈedɪt|v.|编辑|Please edit the draft before sending.
+education|ˌedʒuˈkeɪʃn|n.|教育|-
+effect|ɪˈfekt|n.|影响；效果|The new rule took effect today.
+effective|ɪˈfektɪv|adj.|有效的|This is an effective way to cut errors.
+effort|ˈefət|n.|努力|Thanks for your effort on this.
+egg|eɡ|n.|鸡蛋|-
+eight|eɪt|num.|八|-
+either|ˈaɪðə|adv./conj.|也（不）；任一|We can use either carrier.
+else|els|adv.|其他|Anything else you need from me?
+email|ˈiːmeɪl|n./v.|邮件|I'll send the email right away.
+emergency|ɪˈmɜːdʒənsi|n.|紧急情况|In an emergency, call me directly.
+employ|ɪmˈplɔɪ|v.|雇用|We employ 30 people locally.
+employee|ɪmˈplɔɪiː|n.|员工|Every employee must follow the SOP.
+empty|ˈempti|adj.|空的|The field is empty in the system.
+enable|ɪˈneɪbl|v.|使能够|This tool enables fast checking.
+encourage|ɪnˈkʌrɪdʒ|v.|鼓励|I encourage you to raise issues early.
+end|end|n./v.|结束；末端|At the end of the call, we confirm.
+energy|ˈenədʒi|n.|能量；精力|-
+engage|ɪnˈɡeɪdʒ|v.|参与；介入|Please engage the local team early.
+engine|ˈendʒɪn|n.|发动机|-
+engineer|ˌendʒɪˈnɪə|n.|工程师|Our IT engineer is checking it.
+enjoy|ɪnˈdʒɔɪ|v.|享受；喜欢|Enjoy your weekend.
+enough|ɪˈnʌf|adj./adv.|足够的|We don't have enough data yet.
+ensure|ɪnˈʃʊə|v.|确保|Please ensure the SI is correct.
+enter|ˈentə|v.|进入；输入|Enter the booking number here.
+entire|ɪnˈtaɪə|adj.|整个的|The entire team is aligned.
+entry|ˈentri|n.|录入；条目|Check the data entry date.
+environment|ɪnˈvaɪrənmənt|n.|环境|The working environment is fast-paced.
+equal|ˈiːkwəl|adj.|相等的|Both sides are equal in this deal.
+equipment|ɪˈkwɪpmənt|n.|设备|-
+error|ˈerə|n.|错误|One small error causes a big delay.
+especially|ɪˈspeʃəli|adv.|尤其|Especially in peak season, check twice.
+essential|ɪˈsenʃl|adj.|必要的|Accurate data is essential.
+establish|ɪˈstæblɪʃ|v.|建立|We established a new standard last month.
+estimate|ˈestɪmeɪt|v./n.|估算|Please estimate the extra cost.
+even|ˈiːvn|adv./adj.|甚至；平坦的|Even one hour late is a problem.
+evening|ˈiːvnɪŋ|n.|傍晚|Can we talk this evening?
+event|ɪˈvent|n.|事件；活动|Let me know if any event comes up.
+eventually|ɪˈventʃuəli|adv.|最终|We eventually fixed the bug.
+ever|ˈevə|adv.|曾经|Have you ever handled this lane?
+every|ˈevri|adj.|每个|We review it every Monday.
+everybody|ˈevribɒdi|pron.|每个人|Everybody needs to update the sheet.
+everyone|ˈevriwʌn|pron.|每个人|Everyone is clear on the timeline.
+everything|ˈevriθɪŋ|pron.|一切|Everything is ready for release.
+everywhere|ˈevriweə|adv.|到处|-
+evidence|ˈevɪdəns|n.|证据|Please send evidence of the delay.
+exact|ɪɡˈzækt|adj.|准确的|I need the exact figure.
+exactly|ɪɡˈzæktli|adv.|确切地|That's exactly my point.
+example|ɪɡˈzɑːmpl|n.|例子|Let me give you an example.
+exceed|ɪkˈsiːd|v.|超过|The volume exceeded our forecast.
+excellent|ˈeksələnt|adj.|优秀的|Excellent work on the KPI report.
+except|ɪkˈsept|prep.|除了|All docs are fine except the MBL copy.
+exchange|ɪksˈtʃeɪndʒ|n./v.|交换|Let's exchange contacts.
+excited|ɪkˈsaɪtɪd|adj.|兴奋的|-
+excuse|ɪkˈskjuːz|v.|原谅|Excuse me, may I add something?
+executive|ɪɡˈzekjətɪv|n./adj.|高管|The executive team approved it.
+exist|ɪɡˈzɪst|v.|存在|The issue exists in both systems.
+expect|ɪkˈspekt|v.|预期|We expect the SO tomorrow.
+expensive|ɪkˈspensɪv|adj.|昂贵的|Air freight is expensive now.
+experience|ɪkˈspɪəriəns|n./v.|经验；体验|With your experience, this is simple.
+expert|ˈekspɜːt|n.|专家|Let's ask the system expert.
+explain|ɪkˈspleɪn|v.|解释|Could you explain the status again?
+export|ˈekspɔːt|n./v.|出口|Export docs must be ready early.
+express|ɪkˈspres|v./adj.|表达；快递|Let me express my concern clearly.
+extend|ɪkˈstend|v.|延长|Can we extend the deadline by one day?
+extra|ˈekstrə|adj.|额外的|There is an extra charge for this.
+eye|aɪ|n.|眼睛|Keep an eye on the cutoff time.
+face|feɪs|v./n.|面对；脸|We face a tight schedule this week.
+fact|fækt|n.|事实|The fact is, the SO was never sent.
+factor|ˈfæktə|n.|因素|Cost is not the only factor.
+factory|ˈfæktri|n.|工厂|The factory closes for the holiday.
+fail|feɪl|v.|失败|The upload failed again.
+failure|ˈfeɪljə|n.|失败|System failure caused the delay.
+fair|feə|adj.|公平的|That's a fair point.
+fall|fɔːl|v./n.|下降；秋天|Rates fall after the peak season.
+false|fɔːls|adj.|错误的|The alert was a false alarm.
+familiar|fəˈmɪliə|adj.|熟悉的|Are you familiar with this client?
+family|ˈfæməli|n.|家庭|-
+famous|ˈfeɪməs|adj.|著名的|-
+far|fɑː|adv.|远|So far, no reply from the carrier.
+fast|fɑːst|adj./adv.|快的|We need a fast turnaround.
+fault|fɔːlt|n.|过错；故障|It's not your fault, it's the system.
+favor|ˈfeɪvə|n.|帮忙；赞成|Could you do me a favor?
+feature|ˈfiːtʃə|n.|功能；特点|The new feature saves time.
+fee|fiː|n.|费用|Please confirm the local fee.
+feed|fiːd|v.|提供；反馈|Feed the result back to me.
+feel|fiːl|v.|感觉；认为|I feel the timeline is too tight.
+feeling|ˈfiːlɪŋ|n.|感觉|My feeling is the client will agree.
+few|fjuː|adj.|少数|A few points need your input.
+field|fiːld|n.|字段；领域|Fill in the date field.
+fight|faɪt|v.|争取；斗争|We need to fight for the space.
+figure|ˈfɪɡə|n./v.|数字；认为|These figures don't match.
+file|faɪl|n./v.|文件；归档|I'll send the file in a minute.
+fill|fɪl|v.|填写|Please fill in the template.
+film|fɪlm|n.|电影；胶片|-
+final|ˈfaɪnl|adj.|最终的|The final version is ready.
+finally|ˈfaɪnəli|adv.|最终；终于|Finally, we got the confirmation.
+finance|ˈfaɪnæns|n.|财务|Finance needs to approve the invoice.
+financial|faɪˈnænʃl|adj.|财务的|Here is the financial summary.
+find|faɪnd|v.|找到；发现|We found the root cause.
+fine|faɪn|adj.|好的；罚款|That's fine with me.
+finish|ˈfɪnɪʃ|v.|完成|I'll finish the report by noon.
+fire|ˈfaɪə|n./v.|火；解雇|-
+firm|fɜːm|n./adj.|公司；坚定的|The client gave a firm date.
+first|fɜːst|adj./adv.|第一|First, let's confirm the scope.
+fit|fɪt|v.|适合|This option fits our budget.
+fix|fɪks|v.|修复；确定|We will fix it by tomorrow.
+flat|flæt|adj.|平的；固定的|We charge a flat rate.
+flight|flaɪt|n.|航班|The flight was delayed.
+floor|flɔː|n.|楼层|-
+flow|fləʊ|n./v.|流程；流动|Let's map the current flow.
+fly|flaɪ|v.|飞|The cargo will fly out on Friday.
+focus|ˈfəʊkəs|v./n.|专注；重点|Let's focus on the top issue first.
+follow|ˈfɒləʊ|v.|跟进；遵循|I'll follow up with the agent.
+food|fuːd|n.|食物|-
+foot|fʊt|n.|脚；英尺|-
+for|fɔː|prep.|为了|This report is for the client.
+force|fɔːs|v./n.|迫使；力量|We are forced to change the plan.
+forecast|ˈfɔːkɑːst|n./v.|预测|The forecast shows higher volume.
+foreign|ˈfɒrən|adj.|外国的|Our foreign office handles it.
+forget|fəˈɡet|v.|忘记|Don't forget the cutoff time.
+form|fɔːm|n./v.|表格；形成|Please submit the form today.
+formal|ˈfɔːml|adj.|正式的|Send a formal reply to the client.
+forward|ˈfɔːwəd|v./adv.|转发；向前|I'll forward the email to you.
+found|faʊnd|v.|发现；创办|We found a gap in the data.
+four|fɔː|num.|四|-
+free|friː|adj.|免费的；空闲的|Are you free at 3 pm?
+freight|freɪt|n.|货运；运费|Freight rates are rising.
+frequency|ˈfriːkwənsi|n.|频率|Check the frequency of updates.
+frequent|ˈfriːkwənt|adj.|频繁的|Frequent changes cause errors.
+fresh|freʃ|adj.|新鲜的；新的|Let's take a fresh look at it.
+friend|frend|n.|朋友|-
+from|frɒm|prep.|从|From my side, no problem.
+front|frʌnt|n./adj.|前面|Please check the front page.
+fuel|ˈfjuːəl|n.|燃料|-
+full|fʊl|adj.|完整的；满的|Please send the full report.
+fully|ˈfʊli|adv.|完全地|I fully agree with you.
+function|ˈfʌŋkʃn|n./v.|功能；运行|This function is not working.
+fund|fʌnd|n./v.|资金|The fund is approved.
+further|ˈfɜːðə|adj./adv.|进一步的|Any further questions, let me know.
+future|ˈfjuːtʃə|n./adj.|未来|We'll review it in the future.
+gain|ɡeɪn|v./n.|获得；增长|We gained two new clients.
+game|ɡeɪm|n.|游戏；比赛|-
+gap|ɡæp|n.|差距；缺口|There is a gap between OBD and ATD.
+gather|ˈɡæðə|v.|收集；聚集|Let's gather all the data first.
+general|ˈdʒenrəl|adj.|总体的；一般的|Give me a general picture first.
+generally|ˈdʒenrəli|adv.|通常|Generally, we reply within 4 hours.
+generate|ˈdʒenəreɪt|v.|产生|The system generates the report daily.
+get|ɡet|v.|得到；变得|I'll get the answer for you.
+give|ɡɪv|v.|给|Give me one minute, please.
+global|ˈɡləʊbl|adj.|全球的|Global alignment is needed here.
+go|ɡəʊ|v.|去；进行|Let's go through the list.
+goal|ɡəʊl|n.|目标|Our goal is 95% on-time.
+good|ɡʊd|adj.|好的|That's a good idea.
+goods|ɡʊdz|n.|货物|The goods are ready for pickup.
+government|ˈɡʌvənmənt|n.|政府|-
+grade|ɡreɪd|n.|等级|This is a grade A client.
+great|ɡreɪt|adj.|很棒的；大的|Great, let's do that.
+green|ɡriːn|adj.|绿色|-
+ground|ɡraʊnd|n.|地面；理由|On what ground did they reject it?
+group|ɡruːp|n.|小组；集团|Our group has five offices.
+grow|ɡrəʊ|v.|增长|Volume grew 12% this quarter.
+growth|ɡrəʊθ|n.|增长|Growth is driven by e-commerce.
+guarantee|ˌɡærənˈtiː|v./n.|保证|I can't guarantee the vessel space.
+guess|ɡes|v.|猜测|I guess the SO is delayed.
+guide|ɡaɪd|n./v.|指南；引导|Follow the user guide please.
+guideline|ˈɡaɪdlaɪn|n.|准则|The new guideline starts in January.
+habit|ˈhæbɪt|n.|习惯|Daily checking is a good habit.
+half|hɑːf|n.|一半|About half of the cases are closed.
+hand|hænd|n./v.|手；提交|Please hand in the report today.
+handle|ˈhændl|v.|处理|Who will handle this shipment?
+happen|ˈhæpn|v.|发生|What happened to the SO?
+happy|ˈhæpi|adj.|高兴的|I'm happy to help.
+hard|hɑːd|adj./adv.|困难的；努力地|It's hard to say right now.
+hardly|ˈhɑːdli|adv.|几乎不|We hardly have time to test it.
+hardware|ˈhɑːdweə|n.|硬件|-
+hate|heɪt|v.|讨厌|I hate last-minute changes.
+have|hæv|v.|有|We have two pending cases.
+he|hiː|pron.|他|He is on leave today.
+head|hed|n./v.|头；负责人；前往|Let's head to the next point.
+health|helθ|n.|健康|-
+hear|hɪə|v.|听到|I can't hear you well, please repeat.
+heart|hɑːt|n.|心；核心|Let's get to the heart of the issue.
+heavy|ˈhevi|adj.|重的；大量的|It's a heavy week for bookings.
+hello|həˈləʊ|int.|你好|Hello everyone, thanks for joining.
+help|help|v./n.|帮助|Can you help me check this?
+helpful|ˈhelpfl|adj.|有帮助的|That's very helpful, thanks.
+her|hɜː|pron.|她的|-
+here|hɪə|adv.|这里|Here is the updated version.
+high|haɪ|adj.|高的|The error rate is still high.
+highlight|ˈhaɪlaɪt|v./n.|强调；重点|Let me highlight two points.
+highly|ˈhaɪli|adv.|高度地|This is highly important.
+him|hɪm|pron.|他|-
+his|hɪz|pron.|他的|-
+history|ˈhɪstri|n.|历史|Check the history in the system.
+hit|hɪt|v.|达到；打击|We hit the target this month.
+hold|həʊld|v.|持有；举行|Let's hold a quick call at 4 pm.
+holiday|ˈhɒlədeɪ|n.|假期|Book space before the holiday.
+home|həʊm|n./adv.|家|I'll work from home tomorrow.
+honest|ˈɒnɪst|adj.|诚实的|To be honest, we need more time.
+hope|həʊp|v./n.|希望|I hope we can close it today.
+host|həʊst|v./n.|主办；主持人|I'll host the meeting tomorrow.
+hot|hɒt|adj.|热的；热门的|This lane is hot this month.
+hour|ˈaʊə|n.|小时|I'll reply within one hour.
+house|haʊs|n.|房子|-
+how|haʊ|adv.|如何|How do we handle it now?
+however|haʊˈevə|adv.|然而|However, the fee is still unclear.
+huge|hjuːdʒ|adj.|巨大的|That's a huge improvement.
+human|ˈhjuːmən|adj./n.|人类；人的|Human error is the main cause.
+hundred|ˈhʌndrəd|num.|百|-
+hurry|ˈhʌri|v.|赶快|Please hurry, the cutoff is near.
+hurt|hɜːt|v.|伤害；影响|The delay hurts our KPI.

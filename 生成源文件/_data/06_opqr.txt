@@ -1,0 +1,203 @@
+object|ˈɒbdʒɪkt|n./v.|对象；反对|Do you object to this plan?
+observe|əbˈzɜːv|v.|观察|Let's observe the trend for two weeks.
+obtain|əbˈteɪn|v.|获得|We need to obtain carrier approval.
+obvious|ˈɒbviəs|adj.|明显的|The cause is now obvious.
+occur|əˈkɜː|v.|发生|The error occurs only at night.
+of|əv|prep.|…的|The cost of the change is low.
+off|ɒf|adv./prep.|离开；关闭|The system is off for maintenance.
+offer|ˈɒfə|v./n.|提供；报价|Can you offer a better rate?
+office|ˈɒfɪs|n.|办公室；办事处|The local office will handle it.
+officer|ˈɒfɪsə|n.|官员；专员|The compliance officer must approve.
+official|əˈfɪʃl|adj.|官方的|We are waiting for the official reply.
+often|ˈɒfn|adv.|经常|This happens often in peak season.
+old|əʊld|adj.|旧的|Please discard the old template.
+on|ɒn|prep.|在…上|The file is on the shared drive.
+once|wʌns|adv.|一次；一旦|Once confirmed, we can't change it.
+one|wʌn|num.|一|One more thing before we close.
+only|ˈəʊnli|adv./adj.|仅仅；唯一的|We only have one option left.
+open|ˈəʊpən|v./adj.|打开；未解决的|Let's keep this issue open.
+operate|ˈɒpəreɪt|v.|运营；操作|We operate in three countries.
+operation|ˌɒpəˈreɪʃn|n.|运营；操作|The daily operation needs a clear SOP.
+opinion|əˈpɪnjən|n.|意见|In my opinion, we should wait.
+opportunity|ˌɒpəˈtjuːnəti|n.|机会|This is a good opportunity to improve.
+opposite|ˈɒpəzɪt|adj.|相反的|The client said the opposite yesterday.
+option|ˈɒpʃn|n.|选项|We have two options here.
+or|ɔː|conj.|或者|Is it urgent or not?
+order|ˈɔːdə|n./v.|订单；顺序|Let's go in order of priority.
+organize|ˈɔːɡənaɪz|v.|组织|I'll organize a short training.
+origin|ˈɒrɪdʒɪn|n.|原产地|Please check the origin on the B/L.
+other|ˈʌðə|adj.|其他的|Any other questions?
+others|ˈʌðəz|pron.|其他人；其他|The others are fine.
+otherwise|ˈʌðəwaɪz|adv.|否则|Confirm today, otherwise we miss the vessel.
+our|ˈaʊə|pron.|我们的|Our target is 95%.
+out|aʊt|adv.|出去；出来|The SO came out this morning.
+outcome|ˈaʊtkʌm|n.|结果|The outcome depends on the carrier.
+output|ˈaʊtpʊt|n.|产出|The daily output is 200 bookings.
+outside|ˌaʊtˈsaɪd|prep.|在外面|This is outside my scope.
+over|ˈəʊvə|prep.|超过；结束|It's over the limit.
+overall|ˌəʊvərˈɔːl|adj.|整体的|Overall performance is improving.
+own|əʊn|adj./v.|自己的；拥有|We own this process end to end.
+owner|ˈəʊnə|n.|负责人|Who is the process owner?
+pack|pæk|v.|包装；打包|-
+package|ˈpækɪdʒ|n.|包裹；方案|We offer a full service package.
+page|peɪdʒ|n.|页|See page 3 for details.
+paper|ˈpeɪpə|n.|文件；纸|Please send the paper original.
+part|pɑːt|n.|部分|This is part of the standard flow.
+particular|pəˈtɪkjələ|adj.|特定的|Is there any particular concern?
+particularly|pəˈtɪkjələli|adv.|尤其|Particularly the MBL part.
+partner|ˈpɑːtnə|n.|合作伙伴|Our partner handles the customs.
+party|ˈpɑːti|n.|一方；聚会|Both parties agreed on the date.
+pass|pɑːs|v.|通过；传递|Please pass it to the ops team.
+past|pɑːst|adj./n.|过去的|In the past, we used email only.
+pattern|ˈpætn|n.|模式；规律|I see a pattern in these errors.
+pay|peɪ|v.|支付|Who will pay the extra fee?
+payment|ˈpeɪmənt|n.|付款|Payment must be settled before release.
+peak|piːk|n./adj.|高峰|Peak season starts in October.
+people|ˈpiːpl|n.|人|Two people are on leave today.
+per|pɜː|prep.|每|The fee is 30 dollars per container.
+percent|pəˈsent|n.|百分比|It improved by 15 percent.
+perfect|ˈpɜːfɪkt|adj.|完美的|The draft looks perfect now.
+perform|pəˈfɔːm|v.|表现；执行|The team performed well this month.
+performance|pəˈfɔːməns|n.|绩效；表现|Performance review is next week.
+perhaps|pəˈhæps|adv.|也许|Perhaps we can split the work.
+period|ˈpɪəriəd|n.|期间|This period is very busy.
+person|ˈpɜːsn|n.|人|The right person to ask is Tom.
+personal|ˈpɜːsənl|adj.|个人的|This is my personal view.
+phone|fəʊn|n./v.|电话|I'll phone the agent now.
+pick|pɪk|v.|挑选；捡起|Let's pick the best option.
+picture|ˈpɪktʃə|n.|图片；情况|Give me the big picture first.
+piece|piːs|n.|一件；一片|Send me the missing piece of data.
+place|pleɪs|n./v.|地方；放置|We place the order every Monday.
+plan|plæn|n./v.|计划|The plan is to close it by Friday.
+plant|plɑːnt|n.|工厂|The plant needs 3 days for loading.
+platform|ˈplætfɔːm|n.|平台|We track everything on one platform.
+play|pleɪ|v.|扮演；玩|Data plays a key role here.
+please|pliːz|adv.|请|Please confirm by 5 pm.
+plus|plʌs|prep.|加上|Two days plus transit time.
+point|pɔɪnt|n./v.|要点；指出|Good point, let's note it.
+policy|ˈpɒləsi|n.|政策|The company policy is clear.
+poor|pɔː|adj.|差的|The data quality is poor.
+popular|ˈpɒpjələ|adj.|流行的|This route is very popular.
+port|pɔːt|n.|港口|Which port is the POL?
+portion|ˈpɔːʃn|n.|部分|A large portion of the cost is local fee.
+position|pəˈzɪʃn|n.|职位；位置|What's our position on this?
+positive|ˈpɒzətɪv|adj.|积极的|The feedback is positive.
+possible|ˈpɒsəbl|adj.|可能的|Is it possible to ship on Friday?
+post|pəʊst|v./n.|发布；邮寄|I'll post the update in the group.
+potential|pəˈtenʃl|adj./n.|潜在的；潜力|There is a potential risk here.
+power|ˈpaʊə|n.|力量；权力|-
+practical|ˈpræktɪkl|adj.|实际的|Let's find a practical solution.
+prefer|prɪˈfɜː|v.|更喜欢；宁愿|I prefer to confirm in writing.
+prepare|prɪˈpeə|v.|准备|Please prepare the summary.
+present|prɪˈzent|v.|呈现；介绍|I'll present the result on Monday.
+press|pres|v.|按；施压|Don't press them too hard.
+pressure|ˈpreʃə|n.|压力|There is a lot of time pressure.
+pretty|ˈprɪti|adv.|相当|The result is pretty good.
+prevent|prɪˈvent|v.|防止|We must prevent the same error.
+previous|ˈpriːviəs|adj.|之前的|As per our previous email.
+price|praɪs|n.|价格|The price is not confirmed yet.
+primary|ˈpraɪməri|adj.|主要的|Our primary goal is accuracy.
+print|prɪnt|v.|打印|Please print two copies.
+priority|praɪˈɒrəti|n.|优先事项|This case is top priority.
+private|ˈpraɪvət|adj.|私人的|-
+probably|ˈprɒbəbli|adv.|大概|It's probably a data issue.
+problem|ˈprɒbləm|n.|问题|Let's solve the problem step by step.
+process|ˈprəʊses|n./v.|流程；处理|The process takes two days.
+produce|prəˈdjuːs|v.|产生|The new flow produces fewer errors.
+product|ˈprɒdʌkt|n.|产品|Which product line is it?
+production|prəˈdʌkʃn|n.|生产|Production starts next week.
+professional|prəˈfeʃənl|adj.|专业的|The client expects professional service.
+profit|ˈprɒfɪt|n.|利润|The profit is still positive.
+program|ˈprəʊɡræm|n.|项目；程序|The program covers five offices.
+progress|ˈprəʊɡres|n.|进展|Let's check the progress weekly.
+project|ˈprɒdʒekt|n.|项目|The project ends in March.
+promise|ˈprɒmɪs|v./n.|承诺|I don't want to promise what we can't do.
+promote|prəˈməʊt|v.|推广；晋升|We should promote this best practice.
+proper|ˈprɒpə|adj.|适当的|We need a proper process here.
+proposal|prəˈpəʊzl|n.|方案；提案|I'll send the proposal today.
+propose|prəˈpəʊz|v.|提议|I propose we start from Monday.
+prove|pruːv|v.|证明|The data proves the point.
+provide|prəˈvaɪd|v.|提供|Please provide the full details.
+public|ˈpʌblɪk|adj.|公开的；公共的|-
+pull|pʊl|v.|拉；调取|Can you pull the data for me?
+purchase|ˈpɜːtʃəs|v./n.|购买|-
+purpose|ˈpɜːpəs|n.|目的|The purpose of this call is clear.
+push|pʊʃ|v.|推动；催促|I'll push the carrier for an answer.
+put|pʊt|v.|放；表述|Let me put it in another way.
+quality|ˈkwɒləti|n.|质量|Data quality is our focus.
+quantity|ˈkwɒntəti|n.|数量|Check the quantity against the SI.
+quarter|ˈkwɔːtə|n.|季度|Q4 is our busiest quarter.
+question|ˈkwestʃən|n.|问题|Any question before we move on?
+quick|kwɪk|adj.|快的|Let's have a quick sync.
+quickly|ˈkwɪkli|adv.|迅速地|I'll reply as quickly as I can.
+quit|kwɪt|v.|停止；辞职|-
+quite|kwaɪt|adv.|相当；完全|That's quite different from our plan.
+quote|kwəʊt|v./n.|报价|Please quote the all-in rate.
+raise|reɪz|v.|提出；提高|I want to raise one issue.
+range|reɪndʒ|n.|范围|The delay is within the normal range.
+rate|reɪt|n.|费率；比率|The rate is valid until Friday.
+rather|ˈrɑːðə|adv.|相当；宁可|I'd rather confirm in writing.
+reach|riːtʃ|v.|达到；联系|We reached 93% on-time rate.
+read|riːd|v.|阅读|Please read the guideline first.
+ready|ˈredi|adj.|准备好的|The report is ready for review.
+real|rɪəl|adj.|真实的|Give me the real number, not the plan.
+realize|ˈrɪəlaɪz|v.|意识到|I realized the file was wrong.
+really|ˈrɪəli|adv.|真的|That's really helpful, thanks.
+reason|ˈriːzn|n.|原因|What's the reason for the rollover?
+receive|rɪˈsiːv|v.|收到|Did you receive my email?
+recent|ˈriːsnt|adj.|最近的|In recent weeks it improved.
+recently|ˈriːsntli|adv.|最近|We recently changed the flow.
+recognize|ˈrekəɡnaɪz|v.|认出；认可|I recognize the issue now.
+recommend|ˌrekəˈmend|v.|推荐；建议|I recommend we start next Monday.
+record|ˈrekɔːd|n./v.|记录|Please keep a record of the case.
+reduce|rɪˈdjuːs|v.|减少|We reduced the response time.
+refer|rɪˈfɜː|v.|参考；转交|Please refer to the SOP.
+reference|ˈrefrəns|n.|参考；编号|Use the booking as reference.
+reflect|rɪˈflekt|v.|反映|The number reflects real performance.
+regard|rɪˈɡɑːd|v./n.|关于；看待|With regard to the fee, let's check.
+region|ˈriːdʒən|n.|区域|The region is growing fast.
+regular|ˈreɡjələ|adj.|定期的|We have a regular review on Monday.
+reject|rɪˈdʒekt|v.|拒绝|The carrier rejected the SI.
+relate|rɪˈleɪt|v.|关联|This relates to the EDI issue.
+relation|rɪˈleɪʃn|n.|关系|We have a good relation with them.
+relationship|rɪˈleɪʃnʃɪp|n.|关系|Client relationship matters here.
+release|rɪˈliːs|v./n.|放行；发布|The SO release is the key step.
+relevant|ˈreləvənt|adj.|相关的|Please send the relevant docs.
+rely|rɪˈlaɪ|v.|依赖|We rely on the system data.
+remain|rɪˈmeɪn|v.|保持；剩余|Two cases remain open.
+remember|rɪˈmembə|v.|记得|Remember to send the copy.
+remind|rɪˈmaɪnd|v.|提醒|I'll remind the team tomorrow.
+remove|rɪˈmuːv|v.|移除|Please remove the duplicate record.
+repeat|rɪˈpiːt|v.|重复|Could you repeat the number?
+replace|rɪˈpleɪs|v.|替换|We will replace the old template.
+reply|rɪˈplaɪ|v./n.|回复|I'm waiting for their reply.
+report|rɪˈpɔːt|n./v.|报告；汇报|The KPI report goes out monthly.
+represent|ˌreprɪˈzent|v.|代表|I represent the local office.
+request|rɪˈkwest|n./v.|请求|The client sent a special request.
+require|rɪˈkwaɪə|v.|需要；要求|This step requires manager approval.
+requirement|rɪˈkwaɪəmənt|n.|要求|The client's requirement is clear.
+research|rɪˈsɜːtʃ|n./v.|研究|Let's research the root cause first.
+reserve|rɪˈzɜːv|v.|预订；保留|I'll reserve the space now.
+resource|rɪˈsɔːs|n.|资源|We don't have enough resources.
+respect|rɪˈspekt|v./n.|尊重|I respect your view, but I disagree.
+respond|rɪˈspɒnd|v.|回应|Please respond before the cutoff.
+response|rɪˈspɒns|n.|答复；响应|No response from the carrier yet.
+responsibility|rɪˌspɒnsəˈbɪləti|n.|责任|Who takes responsibility for this?
+responsible|rɪˈspɒnsəbl|adj.|负责的|I'm responsible for this account.
+rest|rest|n.|其余|I'll handle the rest.
+result|rɪˈzʌlt|n./v.|结果；导致|The result is better than expected.
+return|rɪˈtɜːn|v.|返回；回复|I'll return to you by noon.
+review|rɪˈvjuː|v./n.|审阅；复盘|Let's review it together today.
+revise|rɪˈvaɪz|v.|修改|Please revise the draft as discussed.
+right|raɪt|adj.|正确的；右边|You're right, I missed that.
+rise|raɪz|v./n.|上升|Rates rise in peak season.
+risk|rɪsk|n.|风险|What's the risk if we wait?
+road|rəʊd|n.|道路|-
+role|rəʊl|n.|角色|My role is to coordinate.
+room|ruːm|n.|房间；余地|There is no room for delay.
+root|ruːt|n.|根源|Let's find the root cause.
+route|ruːt|n.|航线；路线|This route has two sailings weekly.
+routine|ruːˈtiːn|n./adj.|例行程序|It's part of the daily routine.
+row|rəʊ|n.|行|Check row 5 in the sheet.
+rule|ruːl|n.|规则|The new rule starts next month.
+run|rʌn|v.|运行；管理|The system runs on schedule.

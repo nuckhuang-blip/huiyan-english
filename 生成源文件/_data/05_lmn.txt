@@ -1,0 +1,131 @@
+lack|læk|n./v.|缺乏|We lack the data to confirm.
+land|lænd|n./v.|土地；陆地|The cargo moves by land to the port.
+language|ˈlæŋɡwɪdʒ|n.|语言|Which language does the client use?
+large|lɑːdʒ|adj.|大的|It's a large account for us.
+largely|ˈlɑːdʒli|adv.|大体上|The result is largely positive.
+last|lɑːst|adj./v.|上一个；持续|Last month we missed the target.
+late|leɪt|adj./adv.|晚的|The vessel was late by one day.
+later|ˈleɪtə|adv.|稍后|I'll send it later today.
+launch|lɔːntʃ|v./n.|上线；推出|We will launch the new flow in March.
+law|lɔː|n.|法律|-
+lead|liːd|v./n.|带领；领先|You lead this topic please.
+leader|ˈliːdə|n.|领导者|The team leader will reply.
+leadership|ˈliːdəʃɪp|n.|领导层；领导力|Leadership approved the plan.
+learn|ˈlɜːn|v.|学习|We learn something from every claim.
+least|liːst|adj.|最少的|At least we know the cause now.
+leave|liːv|v.|离开；留下|I'll leave the rest to you.
+left|left|adj.|剩下的；左边|We have little time left.
+legal|lɑːɡl|adj.|法律的|Legal review takes two days.
+less|les|adj.|更少|Less manual work, fewer errors.
+let|let|v.|让|Let me explain the reason.
+letter|ˈletə|n.|信；字母|I'll send a formal letter to the client.
+level|ˈlevl|n.|水平；层级|The service level is still below target.
+lie|laɪ|v.|位于；说谎|The problem lies in the data input.
+life|laɪf|n.|生活；寿命|-
+light|laɪt|n./adj.|光；轻的|-
+like|laɪk|v./prep.|喜欢；像|I'd like to add one point.
+likely|ˈlaɪkli|adj./adv.|可能的|It's likely to roll over to next week.
+limit|ˈlɪmɪt|n./v.|限制|Each client has a credit limit.
+limited|ˈlɪmɪtɪd|adj.|有限的|Space is limited this week.
+line|laɪn|n.|行；线路|Please check line 12 of the report.
+link|lɪŋk|n./v.|链接；关联|Here is the link to the file.
+list|lɪst|n./v.|清单；列出|I'll list the open items for you.
+listen|ˈlɪsn|v.|听|Listen carefully, the rule changed.
+little|ˈlɪtl|adj.|很少的|We have little room for error.
+live|lɪv|adj./v.|实时的；生活|Let's do a live check together.
+load|ləʊd|n./v.|装载；负载|The loading plan is confirmed.
+local|ˈləʊkl|adj.|当地的|The local office will follow up.
+locate|ləʊˈkeɪt|v.|定位；位于|Can you locate the missing file?
+location|ləʊˈkeɪʃn|n.|位置|What's the pickup location?
+long|lɒŋ|adj.|长的|It's a long process, but necessary.
+look|lʊk|v.|看；看起来|Let me look into it and reply.
+lose|luːz|v.|失去|We can't lose this client.
+loss|lɒs|n.|损失|The loss is about 500 dollars.
+lot|lɒt|n.|大量|Thanks a lot for your support.
+love|lʌv|v.|喜欢|I'd love to join the call.
+low|ləʊ|adj.|低的|The error rate is still low.
+lower|ˈləʊə|v./adj.|降低；更低的|We lowered the response time.
+mainly|ˈmeɪnli|adv.|主要地|This is mainly a system issue.
+main|meɪn|adj.|主要的|The main issue is the SO release.
+maintain|meɪnˈteɪn|v.|维持；维护|We need to maintain the service level.
+major|ˈmeɪdʒə|adj.|主要的；重大的|This is a major client for us.
+majority|məˈdʒɒrəti|n.|大多数|The majority of cases are closed on time.
+make|meɪk|v.|做；使|Let's make a decision today.
+manage|ˈmænɪdʒ|v.|管理；设法做到|Can you manage it by Friday?
+management|ˈmænɪdʒmənt|n.|管理层；管理|Management will review the plan.
+manager|ˈmænɪdʒə|n.|经理|My manager needs to approve it.
+manual|ˈmænjuəl|adj./n.|手工的；手册|We still do a manual check.
+margin|ˈmɑːdʒɪn|n.|利润；余地|The margin is very thin.
+mark|mɑːk|n./v.|标记；分数|Please mark the urgent cases.
+market|ˈmɑːkɪt|n.|市场|The market is very competitive now.
+match|mætʃ|v./n.|匹配|The invoice doesn't match the booking.
+material|məˈtɪəriəl|n.|材料|-
+matter|ˈmætə|v./n.|要紧；事项|It doesn't matter, we can adjust.
+maximum|ˈmæksɪməm|adj./n.|最大|The maximum lead time is 7 days.
+may|meɪ|v.|可能；可以|May I confirm the deadline?
+maybe|ˈmeɪbi|adv.|也许|Maybe we should escalate it.
+me|miː|pron.|我|Send it to me please.
+mean|miːn|v.|意味着|What do you mean by "rollover"?
+meaning|ˈmiːnɪŋ|n.|含义|The meaning is clear here.
+measure|ˈmeʒə|v./n.|衡量；措施|How do we measure the result?
+media|ˈmiːdiə|n.|媒体|-
+medium|ˈmiːdiəm|adj.|中等的|It's a medium priority case.
+meet|miːt|v.|满足；会面|We meet the KPI this month.
+meeting|ˈmiːtɪŋ|n.|会议|The meeting starts at 9 sharp.
+member|ˈmembə|n.|成员|Each team member has a task.
+memory|ˈmeməri|n.|记忆；内存|-
+mention|ˈmenʃn|v.|提到|As I mentioned, timing is tight.
+message|ˈmesɪdʒ|n.|消息|I left a message for the agent.
+method|ˈmeθəd|n.|方法|Let's try a different method.
+middle|ˈmɪdl|n./adj.|中间|It's in the middle of the process.
+might|maɪt|v.|可能|It might be a system bug.
+mind|maɪnd|n./v.|介意；头脑|Do you mind if we move it to 4 pm?
+minimum|ˈmɪnɪməm|adj./n.|最低|The minimum charge is 50 dollars.
+minor|ˈmaɪnə|adj.|次要的|It's a minor issue, not urgent.
+minute|ˈmɪnɪt|n.|分钟|Give me five minutes please.
+miss|mɪs|v.|错过；未达|We missed the cutoff by 20 minutes.
+mix|mɪks|n./v.|混合|It's a mix of system and human errors.
+model|ˈmɒdl|n.|模型；型号|We use the same reporting model.
+modern|ˈmɒdn|adj.|现代的|We need a more modern system.
+moment|ˈməʊmənt|n.|时刻|One moment please, I'll check.
+money|ˈmʌni|n.|钱|The money is already collected.
+monitor|ˈmɒnɪtə|v./n.|监控|We monitor the status daily.
+month|mʌnθ|n.|月|The report closes at month end.
+monthly|ˈmʌnθli|adj.|每月的|Here is the monthly KPI report.
+more|mɔː|adj./adv.|更多|We need more detail on this.
+morning|ˈmɔːnɪŋ|n.|早上|Can we talk tomorrow morning?
+most|məʊst|adj.|大多数|Most of the cases are simple.
+move|muːv|v.|移动；推进|Let's move to the next topic.
+movement|ˈmuːvmənt|n.|移动；动向|We track the movement of each container.
+much|mʌtʃ|adj./adv.|许多；很|Thank you very much for the update.
+must|mʌst|v.|必须|The draft must go out today.
+my|maɪ|pron.|我的|My team will handle it.
+myself|maɪˈself|pron.|我自己|I'll check it myself.
+name|neɪm|n.|名字；名称|The status name is confusing.
+nation|ˈneɪʃn|n.|国家|-
+national|ˈnæʃnəl|adj.|国家的|-
+natural|ˈnætʃrəl|adj.|自然的|-
+nature|ˈneɪtʃə|n.|性质；自然|The nature of the issue is technical.
+near|nɪə|prep./adj.|靠近|The port is near the factory.
+nearly|ˈnɪəli|adv.|几乎|We are nearly done.
+necessary|ˈnesəsəri|adj.|必要的|It's necessary to double-check.
+need|niːd|v./n.|需要|We need your confirmation today.
+negative|ˈneɡətɪv|adj.|负面的|Negative feedback came from one client.
+neither|ˈnaɪðə|adv.|也不|Neither option works for us.
+network|ˈnetwɜːk|n.|网络|The network was down this morning.
+never|ˈnevə|adv.|从不|We never promise without carrier confirmation.
+new|njuː|adj.|新的|Here is the new template.
+news|njuːz|n.|消息|Any news from the carrier?
+next|nekst|adj.|下一个|Let's move to the next item.
+nice|naɪs|adj.|好的|Nice job, everyone.
+night|naɪt|n.|夜晚|I'll finish it tonight.
+no|nəʊ|adv.|不；没有|No problem, take your time.
+nobody|ˈnəʊbədi|pron.|没有人|Nobody has replied yet.
+none|nʌn|pron.|没有一个|None of the files are correct.
+normal|ˈnɔːml|adj.|正常的|This is normal in peak season.
+not|nɒt|adv.|不|It's not a big deal, we can fix it.
+note|nəʊt|n./v.|备注；注意|Please note the new cutoff time.
+nothing|ˈnʌθɪŋ|pron.|没有什么|Nothing has changed since Monday.
+notice|ˈnəʊtɪs|v./n.|注意到；通知|I noticed the amount is different.
+now|naʊ|adv.|现在|Let's confirm it now.
+number|ˈnʌmbə|n.|号码；数量|Give me the booking number please.

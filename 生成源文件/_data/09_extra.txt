@@ -1,0 +1,347 @@
+ability|əˈbɪləti|n.|能力|We have the ability to handle peak volume.
+abroad|əˈbrɔːd|adv.|在国外|The cargo is shipped abroad.
+access|ˈækses|n./v.|访问；权限|Do you have access to the system?
+accommodate|əˈkɒmədeɪt|v.|容纳；照顾|Can we accommodate this special request?
+accompany|əˈkʌmpəni|v.|陪同|I'll accompany the client to the port.
+accomplish|əˈkʌmplɪʃ|v.|完成|We accomplished the target ahead of time.
+accurate|ˈækjərət|adj.|准确的|Accurate data is the base of our KPI.
+adapt|əˈdæpt|v.|适应|We need to adapt to the new rule.
+adequate|ˈædɪkwət|adj.|足够的|We don't have adequate resources now.
+adjust|əˈdʒʌst|v.|调整|Let's adjust the plan slightly.
+adopt|əˈdɒpt|v.|采用|We will adopt this new KPI rule.
+advertise|ˈædvətaɪz|v.|宣传|-
+aircraft|ˈeəkrɑːft|n.|飞机|-
+alarm|əˈlɑːm|n.|警报|The alarm came from the system.
+alternative|ɔːlˈtɜːnətɪv|n./adj.|替代方案|Do we have an alternative carrier?
+amend|əˈmend|v.|修订|Please amend the draft as agreed.
+anticipate|ænˈtɪsɪpeɪt|v.|预期|We anticipate higher volume in December.
+anxious|ˈæŋkʃəs|adj.|焦虑的|The client is anxious about the delay.
+approve|əˈpruːv|v.|批准|My manager approved it this morning.
+approval|əˈpruːvl|n.|批准|We need approval before release.
+approximately|əˈprɒksɪmətli|adv.|大约|It takes approximately three days.
+appointment|əˈpɔɪntmənt|n.|约定；预约|I have an appointment with the client at 3.
+arrangement|əˈreɪndʒmənt|n.|安排|The arrangement is confirmed by both sides.
+assure|əˈʃʊə|v.|向…保证|I assure you we will fix it today.
+barrier|ˈbæriə|n.|障碍|Language is the main barrier here.
+batch|bætʃ|n.|批次|This batch of docs was uploaded late.
+behalf|bɪˈhɑːf|n.|代表|I'm calling on behalf of the shipper.
+belief|bɪˈliːf|n.|看法；信念|My belief is the system is the cause.
+belong|bɪˈlɒŋ|v.|属于|This case belongs to the LA office.
+bid|bɪd|n./v.|投标；出价|We submitted a bid for the contract.
+bilateral|ˌbaɪˈlætərəl|adj.|双边的|We signed a bilateral agreement.
+bonus|ˈbəʊnəs|n.|奖金；额外好处|Faster docs is a bonus for the client.
+bottleneck|ˈbɒtlnek|n.|瓶颈|The bottleneck is at the SO release step.
+boundary|ˈbaʊndri|n.|边界；界限|Keep a clear boundary between roles.
+breakdown|ˈbreɪkdaʊn|n.|分解；故障|Send me a cost breakdown please.
+breakthrough|ˈbreɪkθruː|n.|突破|We made a breakthrough on the bug.
+brochure|ˈbrəʊʃə|n.|宣传册|I'll send our service brochure.
+browse|braʊz|v.|浏览|Browse the report and tell me your view.
+buffer|ˈbʌfə|n.|缓冲|We need a one-day buffer.
+bug|bʌɡ|n.|系统缺陷|IT fixed the bug yesterday.
+bundle|ˈbʌndl|n./v.|打包|We bundle the docs and send together.
+burden|ˈbɜːdn|n.|负担|Extra manual work is a burden for CS.
+bypass|ˈbaɪpɑːs|v.|绕过|Don't bypass the approval step.
+cargo|ˈkɑːɡəʊ|n.|货物|The cargo is ready for loading.
+carrier|ˈkæriə|n.|承运人；船公司|The carrier confirmed the space.
+carton|ˈkɑːtn|n.|纸箱|Check the carton marks before shipping.
+category|ˈkætəɡəri|n.|类别|Each category has a different cutoff.
+cautious|ˈkɔːʃəs|adj.|谨慎的|Let's be cautious with the new flow.
+certificate|səˈtɪfɪkət|n.|证书|The certificate of origin is missing.
+certify|ˈsɜːtɪfaɪ|v.|认证；证明|The docs are certified by the chamber.
+channel|ˈtʃænl|n.|渠道|Which channel does the client use?
+characteristic|ˌkærəktəˈrɪstɪk|n.|特征|This is a typical characteristic of EDI errors.
+chase|tʃeɪs|v.|追查；催促|I'll chase the carrier for the SO.
+cheap|tʃiːp|adj.|便宜的|Cheap doesn't always mean reliable.
+circumstance|ˈsɜːkəmstəns|n.|情形|Under these circumstances, we should wait.
+citizen|ˈsɪtɪzn|n.|公民|-
+classify|ˈklæsɪfaɪ|v.|分类|Let's classify the cases by root cause.
+clause|klɔːz|n.|条款|Please check clause 4 of the contract.
+clearance|ˈklɪərəns|n.|清关|Customs clearance is done this morning.
+clerk|klɑːk|n.|职员|The clerk updated the record.
+click|klɪk|v.|点击|Click the link and confirm.
+closure|ˈkləʊʒə|n.|关闭；结束|The case closure date is today.
+clue|kluː|n.|线索|The log gives us a clue.
+column|ˈkɒləm|n.|列|Please check column C in the sheet.
+combination|ˌkɒmbɪˈneɪʃn|n.|组合|It's a combination of two problems.
+comfort|ˈkʌmfət|n.|舒适|-
+commence|kəˈmens|v.|开始|The project will commence next Monday.
+commerce|ˈkɒmɜːs|n.|商业|E-commerce drives our volume growth.
+commission|kəˈmɪʃn|n.|佣金|The commission rate is fixed.
+commitment|kəˈmɪtmənt|n.|承诺；投入|We made a commitment to the client.
+committee|kəˈmɪti|n.|委员会|The KPI committee will review it.
+commodity|kəˈmɒdəti|n.|商品|This commodity needs special handling.
+commute|kəˈmjuːt|v.|通勤|-
+compatible|kəmˈpætəbl|adj.|兼容的|The new format is not compatible.
+compensate|ˈkɒmpenseɪt|v.|补偿|We will compensate the client for the loss.
+competence|ˈkɒmpɪtəns|n.|能力|The team shows good competence.
+competent|ˈkɒmpɪtənt|adj.|胜任的|He is competent to handle this account.
+compile|kəmˈpaɪl|v.|编制；汇总|I'll compile the monthly report today.
+complicated|ˈkɒmplɪkeɪtɪd|adj.|复杂的|The flow is more complicated than expected.
+compliment|ˈkɒmplɪmənt|n.|称赞|The client gave us a compliment.
+comprehensive|ˌkɒmprɪˈhensɪv|adj.|全面的|We need a comprehensive review.
+compromise|ˈkɒmprəmaɪz|n./v.|折中|Let's find a compromise on the date.
+concentrate|ˈkɒnsntreɪt|v.|集中|Let's concentrate on the top three issues.
+concept|ˈkɒnsept|n.|概念|Do you understand the concept of ATD?
+conclude|kənˈkluːd|v.|结束；得出结论|Let me conclude with two points.
+concrete|ˈkɒŋkriːt|adj.|具体的|Give me a concrete example please.
+confidential|ˌkɒnfɪˈdenʃl|adj.|保密的|This file is confidential.
+configure|kənˈfɪɡə|v.|配置|IT will configure the new rule.
+confront|kənˈfrʌnt|v.|面对|We have to confront this issue now.
+congestion|kənˈdʒestʃən|n.|拥堵|Port congestion adds two days.
+consensus|kənˈsensəs|n.|共识|We reached a consensus in the call.
+consent|kənˈsent|n.|同意|We need the client's consent first.
+consequence|ˈkɒnsɪkwəns|n.|后果|What's the consequence of a late SI?
+considerable|kənˈsɪdərəbl|adj.|相当大的|There is a considerable gap in volume.
+consistent|kənˈsɪstənt|adj.|一致的|Keep the data consistent across reports.
+consolidate|kənˈsɒlɪdeɪt|v.|整合；拼箱|Let's consolidate the two reports.
+constraint|kənˈstreɪnt|n.|限制|Time is the main constraint.
+construct|kənˈstrʌkt|v.|构建|We'll construct a new template.
+consult|kənˈsʌlt|v.|咨询|I'll consult the system team first.
+consultant|kənˈsʌltənt|n.|顾问|The consultant will review our flow.
+consume|kənˈsjuːm|v.|消耗|Manual checking consumes a lot of time.
+consumer|kənˈsjuːmə|n.|消费者|Consumer demand is rising.
+container|kənˈteɪnə|n.|集装箱|We shipped 30 containers this week.
+context|ˈkɒntekst|n.|背景|Let me give you the context first.
+contingency|kənˈtɪndʒənsi|n.|应急方案|We need a contingency plan.
+continuity|ˌkɒntɪˈnjuːəti|n.|连续性|Business continuity matters in peak season.
+contractor|kənˈtræktə|n.|承包商|The contractor handles the warehouse.
+contradict|ˌkɒntrəˈdɪkt|v.|与…矛盾|The two reports contradict each other.
+contribute|kənˈtrɪbjuːt|v.|促成；贡献|Human error contributes to most delays.
+convenient|kənˈviːniənt|adj.|方便的|Is 4 pm convenient for you?
+conversion|kənˈvɜːʃn|n.|转化|-
+convey|kənˈveɪ|v.|传达|Please convey this to the agent.
+coordinate|kəʊˈɔːdɪneɪt|v.|协调|I'll coordinate with the local office.
+cope|kəʊp|v.|应对|We can't cope with the volume manually.
+copyright|ˈkɒpiraɪt|n.|版权|-
+corporate|ˈkɔːpərət|adj.|公司的|Corporate policy applies to all offices.
+correlate|ˈkɒrəleɪt|v.|相关|The delay correlates with EDI volume.
+correspond|ˌkɒrəˈspɒnd|v.|对应；通信|The code should correspond to the port.
+council|ˈkaʊnsl|n.|委员会|-
+counterpart|ˈkaʊntəpɑːt|n.|对等方|My counterpart in LA will follow up.
+courtesy|ˈkɜːtəsi|n.|礼貌|As a courtesy, we informed the client early.
+coverage|ˈkʌvərɪdʒ|n.|覆盖范围|Our coverage includes five countries.
+dashboard|ˈdæʃbɔːd|n.|仪表盘|The dashboard shows real-time status.
+debt|det|n.|债务|-
+dedicate|ˈdedɪkeɪt|v.|投入；专门用于|We dedicated one person to this task.
+definition|ˌdefɪˈnɪʃn|n.|定义|We need a clear definition of OBD.
+delegate|ˈdelɪɡeɪt|v.|委派|I'll delegate this to the ops team.
+deliverable|dɪˈlɪvərəbl|n.|交付物|What are the deliverables for this phase?
+depart|dɪˈpɑːt|v.|离开；出发|The vessel departs on Thursday.
+departure|dɪˈpɑːtʃə|n.|出发|The departure is delayed by one day.
+deposit|dɪˈpɒzɪt|n.|押金；定金|-
+destination|ˌdestɪˈneɪʃn|n.|目的地|What's the final destination?
+deteriorate|dɪˈtɪəriəreɪt|v.|恶化|The service level deteriorated last month.
+diagnose|ˈdaɪəɡnəʊz|v.|诊断|Let's diagnose the issue step by step.
+differentiate|ˌdɪfəˈrenʃieɪt|v.|区分|We need to differentiate the two statuses.
+diminish|dɪˈmɪnɪʃ|v.|减少|The backlog is diminishing slowly.
+disagree|ˌdɪsəˈɡriː|v.|不同意|I disagree on the priority order.
+disaster|dɪˈzɑːstə|n.|灾难|-
+discipline|ˈdɪsəplɪn|n.|纪律|Process discipline reduces errors.
+disclose|dɪsˈkləʊz|v.|披露|Don't disclose the rate to the client.
+discount|ˈdɪskaʊnt|n.|折扣|Can we offer a small discount?
+discrepancy|dɪsˈkrepənsi|n.|差异；不一致|There is a discrepancy in the amount.
+dispatch|dɪˈspætʃ|v.|发送；派送|We dispatch the docs every morning.
+display|dɪˈspleɪ|v.|显示|The system displays an error message.
+dispute|dɪˈspjuːt|n./v.|争议|We are in a dispute over the charge.
+disrupt|dɪsˈrʌpt|v.|中断；扰乱|The outage disrupted our workflow.
+distinct|dɪˈstɪŋkt|adj.|明显的；不同的|There are two distinct issues here.
+distinguish|dɪˈstɪŋɡwɪʃ|v.|区分|Can you distinguish OBD from ATD?
+distribute|dɪˈstrɪbjuːt|v.|分发|Please distribute the report to all teams.
+domestic|dəˈmestɪk|adj.|国内的|Domestic volume is stable.
+dominant|ˈdɒmɪnənt|adj.|主导的|Air freight is dominant on this lane.
+duplicate|ˈdjuːplɪkeɪt|v.|重复|The record was created twice by mistake.
+duration|djuˈreɪʃn|n.|持续时间|The duration of the delay is 48 hours.
+efficient|ɪˈfɪʃnt|adj.|高效的|Manual checking is not efficient.
+eliminate|ɪˈlɪmɪneɪt|v.|消除|We should eliminate the double entry.
+emphasis|ˈemfəsɪs|n.|强调|Put more emphasis on accuracy.
+emphasize|ˈemfəsaɪz|v.|强调|I want to emphasize the cutoff time.
+enhance|ɪnˈhɑːns|v.|提升|This will enhance the client experience.
+enterprise|ˈentəpraɪz|n.|企业|It's a large enterprise client.
+evaluate|ɪˈvæljueɪt|v.|评估|We will evaluate the result in March.
+expand|ɪkˈspænd|v.|扩大|We plan to expand to two more ports.
+expense|ɪkˈspens|n.|费用|-
+expertise|ˌekspɜːˈtiːz|n.|专业能力|Your expertise helps a lot here.
+explore|ɪkˈsplɔː|v.|探讨|Let's explore another option.
+external|ɪkˈstɜːnl|adj.|外部的|This is an external delay, not ours.
+facility|fəˈsɪləti|n.|设施|-
+fairly|ˈfeəli|adv.|相当；公平地|The process is fairly simple now.
+feasibility|ˌfiːzəˈbɪləti|n.|可行性|Let's check the feasibility first.
+feedback|ˈfiːdbæk|n.|反馈|Thanks for the quick feedback.
+finalize|ˈfaɪnəlaɪz|v.|最终确定|We'll finalize the plan tomorrow.
+fiscal|ˈfɪskl|adj.|财政的|This is the last month of the fiscal year.
+flaw|flɔː|n.|缺陷|There is a flaw in the logic.
+flexibility|ˌfleksəˈbɪləti|n.|灵活性|We need more flexibility on timing.
+flexible|ˈfleksəbl|adj.|灵活的|Can we be flexible on the date?
+fluctuation|ˌflʌktʃuˈeɪʃn|n.|波动|Rate fluctuation is normal now.
+fluent|ˈfluːənt|adj.|流利的|She is fluent in English.
+follow-up|ˈfɒləʊ ʌp|n.|跟进|I'll do a follow-up call tomorrow.
+framework|ˈfreɪmwɜːk|n.|框架|Let's set a clear framework first.
+fraud|frɔːd|n.|欺诈|-
+fulfilment|fʊlˈfɪlmənt|n.|履行；订单执行|Order fulfilment time is 24 hours.
+fundamental|ˌfʌndəˈmentl|adj.|根本的|There is a fundamental gap in the process.
+furthermore|ˌfɜːðəˈmɔː|adv.|此外|Furthermore, the fee is not included.
+filing|ˈfaɪlɪŋ|n.|归档；申报|-
+filter|ˈfɪltə|n./v.|筛选|Filter the data by status.
+financing|ˈfaɪnænsɪŋ|n.|融资|-
+format|ˈfɔːmæt|n.|格式|Please use the standard format.
+freeze|friːz|v.|冻结|The rate is frozen until Friday.
+globalization|ˌɡləʊbəlaɪˈzeɪʃn|n.|全球化|-
+governance|ˈɡʌvənəns|n.|治理|Data governance is our next step.
+gradual|ˈɡrædʒuəl|adj.|渐进的|It's a gradual improvement.
+gradually|ˈɡrædʒuəli|adv.|逐渐地|The backlog is gradually cleared.
+grant|ɡrɑːnt|v./n.|授予；批准|The client granted us one more day.
+graph|ɡrɑːf|n.|图表|The graph shows the trend clearly.
+grasp|ɡrɑːsp|v.|理解；掌握|Do you grasp the new rule?
+grid|ɡrɪd|n.|表格；网格|Fill it in the grid on page 2.
+gross|ɡrəʊs|adj.|总的|Gross weight is on the B/L.
+guidance|ˈɡaɪdns|n.|指导|Thanks for your guidance.
+genuine|ˈdʒenjuɪn|adj.|真诚的；真正的|It was a genuine mistake.
+gear|ɡɪə|v.|调整以适应|We are geared up for peak season.
+glossary|ˈɡlɒsəri|n.|术语表|Add new terms to the glossary.
+go-live|ˈɡəʊ laɪv|n.|上线|The go-live date is March 1st.
+handover|ˈhændəʊvə|n.|交接|The handover takes one full day.
+hazard|ˈhæzəd|n.|危险|-
+headcount|ˈhedkaʊnt|n.|编制人数|We need one more headcount.
+headline|ˈhedlaɪn|n.|标题|The headline numbers look good.
+hesitate|ˈhezɪteɪt|v.|犹豫|Don't hesitate to ask me.
+hierarchy|ˈhaɪərɑːki|n.|层级|Follow the approval hierarchy.
+hire|ˈhaɪə|v.|招聘|We will hire two more people.
+holder|ˈhəʊldə|n.|持有人|The B/L holder must sign.
+hub|hʌb|n.|枢纽|Singapore is our regional hub.
+hybrid|ˈhaɪbrɪd|adj.|混合的|We use a hybrid way of checking.
+handy|ˈhændi|adj.|方便的|This checklist is very handy.
+harmonize|ˈhɑːmənaɪz|v.|统一|We need to harmonize the KPI rules.
+identical|aɪˈdentɪkl|adj.|完全相同的|The two files are not identical.
+illustrate|ˈɪləstreɪt|v.|说明|Let me illustrate with a case.
+implication|ˌɪmplɪˈkeɪʃn|n.|影响；含义|What's the implication for our KPI?
+incentive|ɪnˈsentɪv|n.|激励|We need an incentive for early submission.
+incident|ˈɪnsɪdənt|n.|事件|We logged the incident yesterday.
+initiative|ɪˈnɪʃətɪv|n.|举措|This initiative starts next quarter.
+innovation|ˌɪnəˈveɪʃn|n.|创新|-
+inspection|ɪnˈspekʃn|n.|检验|The inspection passed this morning.
+integrate|ˈɪntɪɡreɪt|v.|整合|We will integrate the two systems.
+interpret|ɪnˈtɜːprɪt|v.|解释；口译|How do you interpret this result?
+label|ˈleɪbl|n./v.|标签|Check the label on the carton.
+lease|lɪːs|n.|租约|-
+legislation|ˌledʒɪsˈleɪʃn|n.|法规|New legislation affects imports.
+lengthy|ˈleŋθi|adj.|冗长的|The email is too lengthy.
+liable|ˈlaɪəbl|adj.|有责任的|We are not liable for the delay.
+license|ˈlaɪsns|n.|执照|-
+loan|ləʊn|n.|贷款|-
+likewise|ˈlaɪkwaɪz|adv.|同样地|Likewise, the fee needs confirmation.
+mandatory|ˈmændətəri|adj.|强制的|This field is mandatory.
+manifest|ˈmænɪfest|n.|舱单|The manifest must be filed before sailing.
+marine|məˈriːn|adj.|海运的|Marine insurance is included.
+maximize|ˈmæksɪmaɪz|v.|最大化|We want to maximize on-time delivery.
+mechanism|ˈmekənɪzəm|n.|机制|We need a clear escalation mechanism.
+memo|ˈmeməʊ|n.|备忘录|I'll send a short memo today.
+merge|mɜːdʒ|v.|合并|Let's merge the two reports.
+methodology|ˌmeθəˈdɒlədʒi|n.|方法论|The methodology is the same as last year.
+milestone|ˈmaɪlstəʊn|n.|里程碑|The first milestone is next Friday.
+minimize|ˈmɪnɪmaɪz|v.|最小化|We must minimize manual steps.
+moderate|ˈmɒdərət|adj.|适度的|The impact is moderate.
+modify|ˈmɒdɪfaɪ|v.|修改|We will modify the template.
+objective|əbˈdʒektɪv|n.|目标|Our objective is 95% accuracy.
+obligation|ˌɒblɪˈɡeɪʃn|n.|义务|-
+offset|ˈɒfset|v.|抵消|The saving offsets the extra cost.
+ongoing|ˈɒnɡəʊɪŋ|adj.|持续的|This is an ongoing issue.
+optimize|ˈɒptɪmaɪz|v.|优化|We need to optimize the process.
+outsource|ˈaʊtsɔːs|v.|外包|We outsource part of the documentation.
+outstanding|aʊtˈstændɪŋ|adj.|未解决的；出色的|Two items are still outstanding.
+overview|ˈəʊvəvjuː|n.|概览|Let's start with a quick overview.
+parameter|pəˈræmɪtə|n.|参数|The parameter must be set correctly.
+parcel|ˈpɑːsl|n.|包裹|-
+participate|pɑːˈtɪsɪpeɪt|v.|参与|Please participate in the review.
+penalty|ˈpenəlti|n.|罚款；罚则|There is a penalty for late filing.
+pending|ˈpendɪŋ|adj.|待处理的|The case is still pending.
+percentage|pəˈsentɪdʒ|n.|百分比|What's the percentage of errors?
+perspective|pəˈspektɪv|n.|视角|From a client perspective, speed matters.
+phase|feɪz|n.|阶段|We are in phase two now.
+pipeline|ˈpaɪplaɪn|n.|储备项目；管道|The pipeline for Q1 looks strong.
+precise|prɪˈsaɪs|adj.|精确的|I need the precise figure.
+predict|prɪˈdɪkt|v.|预测|It's hard to predict the vessel space.
+procedure|prəˈsiːdʒə|n.|程序|Follow the standard procedure.
+proceed|prəˈsiːd|v.|继续进行|Can we proceed with the plan?
+procurement|prəˈkjʊəmənt|n.|采购|Procurement will confirm the rate.
+prioritize|praɪˈɒrətaɪz|v.|优先处理|Let's prioritize the urgent cases.
+profile|ˈprəʊfaɪl|n.|概况；资料|Please update the client profile.
+proportion|prəˈpɔːʃn|n.|比例|A large proportion of cases are EDI.
+protocol|ˈprəʊtəkɒl|n.|规程|Follow the escalation protocol.
+pursue|pəˈsjuː|v.|推进；追求|We will pursue this option first.
+ratio|ˈreɪʃiəʊ|n.|比率|The error ratio is below 3%.
+reasonable|ˈriːznəbl|adj.|合理的|That's a reasonable request.
+rebate|ˈriːbeɪt|n.|返点；回扣|The rebate is settled quarterly.
+receipt|rɪˈsiːt|n.|收据；收到|Please confirm receipt of the docs.
+recipient|rɪˈsɪpiənt|n.|收件人|Check the recipient before sending.
+refund|ˈriːfʌnd|n./v.|退款|The refund will be processed this week.
+regardless|rɪˈɡɑːdləs|adv.|不管怎样|Regardless of the volume, the SLA stays the same.
+register|ˈredʒɪstə|v./n.|登记|Please register the case in the system.
+reliable|rɪˈlaɪəbl|adj.|可靠的|We need a reliable data source.
+remote|rɪˈməʊt|adj.|远程的|The team works remotely on Fridays.
+renew|rɪˈnjuː|v.|续签；更新|The contract renews in June.
+reputation|ˌrepjuˈteɪʃn|n.|声誉|Late docs hurt our reputation.
+resolution|ˌrezəˈluːʃn|n.|解决方案；决议|Let's agree on a resolution today.
+revenue|ˈrevənjuː|n.|收入|Revenue grew 8% this quarter.
+robust|rəʊˈbʌst|adj.|稳健的|We need a more robust process.
+rush|rʌʃ|v.|加急|Please rush the draft today.
+satisfy|ˈsætɪsfaɪ|v.|满足|We must satisfy the client's deadline.
+scenario|səˈnɑːriəʊ|n.|情形；场景|Let's plan for the worst scenario.
+seamless|ˈsiːmləs|adj.|无缝的|The client wants a seamless service.
+sector|ˈsektə|n.|行业；部门|The retail sector is growing fast.
+sequence|ˈsiːkwəns|n.|顺序|Follow the sequence strictly.
+settlement|ˈsetlmənt|n.|结算；解决|The settlement takes three days.
+shareholder|ˈʃeəhəʊldə|n.|股东|-
+simplify|ˈsɪmplɪfaɪ|v.|简化|Let's simplify the approval flow.
+simultaneous|ˌsɪmlˈteɪniəs|adj.|同时的|We ran two checks simultaneously.
+site|saɪt|n.|现场；网站|Please check the site address.
+smooth|smuːð|adj.|顺畅的|The handover was smooth.
+specify|ˈspesɪfaɪ|v.|明确说明|Please specify the exact date.
+stakeholder|ˈsteɪkhəʊldə|n.|相关方|All stakeholders must agree.
+statistics|stəˈtɪstɪks|n.|统计数据|The statistics show a clear trend.
+steady|ˈstedi|adj.|稳定的|Volume is steady this month.
+streamline|ˈstriːmlaɪn|v.|精简|We will streamline the steps.
+strict|strɪkt|adj.|严格的|The rule is strict on cutoff time.
+subsequent|ˈsʌbsɪkwənt|adj.|随后的|Subsequent updates will be weekly.
+substantial|səbˈstænʃl|adj.|大量的|There is a substantial backlog.
+sufficient|səˈfɪʃnt|adj.|足够的|We don't have sufficient time today.
+supervise|ˈsuːpəvaɪz|v.|监督|I will supervise the trial.
+supplement|ˈsʌplɪment|v.|补充|We supplement data with manual checks.
+supplier|səˈplaɪə|n.|供应商|The supplier confirmed the lead time.
+surcharge|ˈsɜːtʃɑːdʒ|n.|附加费|The peak season surcharge applies.
+suspend|səˈspend|v.|暂停|We will suspend the update for now.
+sustain|səˈsteɪn|v.|维持|It's hard to sustain this speed.
+switch|swɪtʃ|v.|切换|Let's switch to the new template.
+tariff|ˈtærɪf|n.|关税|New tariffs affect our cost.
+teamwork|ˈtiːmwɜːk|n.|团队合作|Teamwork makes this process work.
+tender|ˈtendə|n.|招标|We are preparing for the tender.
+thorough|ˈθʌrə|adj.|彻底的|Please do a thorough check.
+threshold|ˈθreʃhəʊld|n.|门槛；阈值|Set a threshold for alerts.
+throughput|ˈθruːpʊt|n.|处理量|Throughput increased by 20%.
+timetable|ˈtaɪmteɪbl|n.|时间表|Let's agree on a timetable.
+tolerance|ˈtɒlərəns|n.|容忍度|Our tolerance for errors is zero.
+track|træk|v./n.|跟踪|Please track the status daily.
+transform|trænsˈfɔːm|v.|转变|We will transform the whole flow.
+transition|trænˈzɪʃn|n.|过渡|The transition takes two weeks.
+transparent|trænsˈpærənt|adj.|透明的|Keep the process transparent to clients.
+trigger|ˈtrɪɡə|v.|触发|The status change triggers a notification.
+troubleshoot|ˈtrʌblʃuːt|v.|排查|Let's troubleshoot together.
+turnover|ˈtɜːnəʊvə|n.|营业额；周转|Turnover is up but margin is down.
+unique|juˈniːk|adj.|独特的|Each client has unique needs.
+upgrade|ˌʌpˈɡreɪd|v.��|升级|We will upgrade the system in June.
+utilize|ˈjuːtəlaɪz|v.|利用|Let's utilize the existing report.
+validate|ˈvælɪdeɪt|v.|验证|Please validate the data first.
+variable|ˈveəriəbl|adj.|可变的|Transit time is variable in winter.
+vehicle|ˈviːəkl|n.|车辆|-
+viable|ˈvaɪəbl|adj.|可行的|Is this option viable for us?
+violation|ˌvaɪəˈleɪʃn|n.|违规|That's a violation of policy.
+visible|ˈvɪzəbl|adj.|可见的|Keep the tracker visible to all.
+vision|ˈvɪʒn|n.|愿景|-
+warehouse|ˈweəhaʊs|n.|仓库|The cargo is in the warehouse.
+warranty|ˈwɒrənti|n.|保修|-
+whereas|ˌweərˈæz|conj.|然而|Whereas last month, we hit 90%.
+wholesale|ˈhəʊlseɪl|adj.|批发的|-
+withdraw|wɪðˈdrɔː|v.|撤回|The client withdrew the request.
+workflow|ˈwɜːkfləʊ|n.|工作流程|The new workflow is much faster.
+workforce|ˈwɜːkfɔːs|n.|劳动力|Our workforce is stable.
+workload|ˈwɜːkləʊd|n.|工作量|The workload doubles in peak season.
+workshop|ˈwɜːkʃɒp|n.|研讨会|We will run a short workshop.

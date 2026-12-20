@@ -1,0 +1,202 @@
+safe|seɪf|adj.|安全的|Is it safe to ship this week?
+safety|ˈseɪfti|n.|安全|Safety comes first in operations.
+sail|seɪl|v.|航行|The vessel sails every Wednesday.
+salary|ˈsæləri|n.|薪水|-
+sale|seɪl|n.|销售|The sale is closed already.
+same|seɪm|adj.|相同的|We face the same issue in Guangzhou.
+sample|ˈsɑːmpl|n.|样本|Please send me a sample of the report.
+save|seɪv|v.|节省；保存|This saves us two hours a day.
+say|seɪ|v.|说|What did the carrier say exactly?
+scale|skeɪl|n.|规模|The problem is bigger at scale.
+scan|skæn|v.|扫描|Please scan and send the document.
+schedule|ˈʃedjuːl|n./v.|日程；排定|The schedule changed again today.
+scope|skəʊp|n.|范围|Let's confirm the scope first.
+sea|siː|n.|海|Sea freight is cheaper than air.
+search|sɜːtʃ|v.|搜索；查找|I'll search the system for the case.
+season|ˈsiːzn|n.|季节|Peak season is coming soon.
+second|ˈsekənd|adj./n.|第二；秒|Give me a second please.
+section|ˈsekʃn|n.|部分；章节|See section 2 of the SOP.
+secure|sɪˈkjʊə|v.|确保；获得|We secured the space this morning.
+see|siː|v.|看到；明白|I see your point now.
+seek|siːk|v.|寻求|We seek a faster solution.
+seem|siːm|v.|似乎|It seems the data was updated late.
+select|sɪˈlekt|v.|选择|Please select the correct status.
+sell|sel|v.|卖|We sell service, not just space.
+send|send|v.|发送|I'll send it right now.
+senior|ˈsiːniə|adj.|高级的|Senior management will join the call.
+sense|sens|n.|意义；感觉|It makes sense to simplify it.
+separate|ˈseprət|adj./v.|分开的|Keep the two cases separate.
+series|ˈsɪəriːz|n.|系列|We had a series of system errors.
+serious|ˈsɪəriəs|adj.|严重的|Is this a serious problem?
+serve|sɜːv|v.|服务|We serve 20 key accounts.
+service|ˈsɜːvɪs|n.|服务|Service quality decides our KPI.
+session|ˈseʃn|n.|会议；场次|The training session is tomorrow.
+set|set|v./n.|设置；一套|Let's set a clear deadline.
+settle|ˈsetl|v.|解决；结算|We settled the issue yesterday.
+several|ˈsevrəl|adj.|几个|Several cases are still pending.
+share|ʃeə|v./n.|分享；份额|I'll share the file after the call.
+sheet|ʃiːt|n.|表格；单页|Please fill in the tracking sheet.
+shift|ʃɪft|n./v.|转变；调班|There is a shift in client demand.
+ship|ʃɪp|v./n.|发货；船|We ship out every Friday.
+shipment|ˈʃɪpmənt|n.|货物；出货|This shipment needs special handling.
+shipper|ˈʃɪpə|n.|发货人|The shipper changed the SI twice.
+shop|ʃɒp|n.|店|-
+short|ʃɔːt|adj.|短的；短缺的|We are short of two containers.
+shortage|ˈʃɔːtɪdʒ|n.|短缺|There is a space shortage this week.
+should|ʃʊd|v.|应该|We should confirm with the client first.
+show|ʃəʊ|v.|显示|The report shows a clear trend.
+side|saɪd|n.|方面；一侧|From our side, everything is fine.
+sign|saɪn|v./n.|签署；标志|Please sign and return the document.
+significant|sɪɡˈnɪfɪkənt|adj.|显著的|We see a significant improvement.
+similar|ˈsɪmələ|adj.|相似的|We had a similar case last month.
+simple|ˈsɪmpl|adj.|简单的|Let's keep the process simple.
+simply|ˈsɪmpli|adv.|只是；简单地|We simply need one more check.
+since|sɪns|prep./conj.|自从；因为|Since Monday, the system is stable.
+single|ˈsɪŋɡl|adj.|单一的|Not a single error this week.
+sit|sɪt|v.|坐；位于|Let's sit down and review it.
+situation|ˌsɪtʃuˈeɪʃn|n.|情况|The situation is under control.
+size|saɪz|n.|规模；尺寸|What's the shipment size?
+skill|skɪl|n.|技能|Excel skills help a lot here.
+slow|sləʊ|adj.|慢的|The response is a bit slow today.
+small|smɔːl|adj.|小的|It's a small change but important.
+smart|smɑːt|adj.|聪明的|That's a smart way to do it.
+so|səʊ|adv./conj.|所以；这么|So, what's our next step?
+social|ˈsəʊʃl|adj.|社交的|-
+software|ˈsɒftweə|n.|软件|The software needs an update.
+solution|səˈluːʃn|n.|解决方案|Do we have a quick solution?
+solve|sɒlv|v.|解决|We solved the main issue today.
+some|sʌm|adj.|一些|Some clients ask for daily updates.
+someone|ˈsʌmwʌn|pron.|某人|Someone needs to own this task.
+something|ˈsʌmθɪŋ|pron.|某事|Something is wrong with the data.
+sometimes|ˈsʌmtaɪmz|adv.|有时|Sometimes the system updates late.
+somewhere|ˈsʌmweə|adv.|某处|The file must be somewhere here.
+soon|suːn|adv.|很快|I'll get back to you soon.
+sorry|ˈsɒri|adj.|抱歉的|Sorry for the confusion.
+sort|sɔːt|v./n.|排序；种类|Let's sort the cases by priority.
+sound|saʊnd|v./n.|听起来；声音|That sounds reasonable to me.
+source|sɔːs|n.|来源|What's the source of this number?
+south|saʊθ|n.|南方|The cargo goes to the south.
+space|speɪs|n.|舱位；空间|Space is fully booked this week.
+speak|spiːk|v.|说话|Can I speak to the person in charge?
+special|ˈspeʃl|adj.|特殊的|This is a special request from the client.
+specific|spəˈsɪfɪk|adj.|具体的|Give me a specific example.
+speed|spiːd|n.|速度|We need to speed up the process.
+spend|spend|v.|花费|We spend too much time on manual work.
+split|splɪt|v.|分开|Let's split the work into two parts.
+spot|spɒt|v.|发现|We spotted the error early.
+staff|stɑːf|n.|员工|All staff must follow the SOP.
+stage|steɪdʒ|n.|阶段|We are at the final stage.
+stand|stænd|v.|站；立场|I stand by my suggestion.
+standard|ˈstændəd|n./adj.|标准|This is our standard practice.
+start|stɑːt|v.|开始|Let's start with the urgent case.
+state|steɪt|v./n.|说明；状态|Please state your concern clearly.
+statement|ˈsteɪtmənt|n.|陈述；报表|The statement will be sent monthly.
+station|ˈsteɪʃn|n.|站|-
+status|ˈsteɪtəs|n.|状态|What's the current status?
+stay|steɪ|v.|保持；停留|Let's stay in touch.
+step|step|n.|步骤|Follow these three steps.
+still|stɪl|adv.|仍然|The issue is still open.
+stock|stɒk|n.|库存|-
+stop|stɒp|v.|停止|Please stop the shipment for now.
+storage|ˈstɔːrɪdʒ|n.|存储|-
+store|stɔː|v./n.|存储；商店|The data is stored in the cloud.
+story|ˈstɔːri|n.|故事；情况|That's not the full story.
+straight|streɪt|adv./adj.|直接；笔直|Let me get straight to the point.
+strategy|ˈstrætədʒi|n.|策略|We need a clear client strategy.
+street|striːt|n.|街道|-
+stress|stres|v./n.|强调；压力|I want to stress one point.
+strong|strɒŋ|adj.|强的|We have a strong local team.
+structure|ˈstrʌktʃə|n.|结构|The report structure needs to change.
+study|ˈstʌdi|v./n.|研究|We are studying the root cause.
+style|staɪl|n.|风格|The client likes a simple style.
+subject|ˈsʌbdʒɪkt|n.|主题|What's the subject of the email?
+submit|səbˈmɪt|v.|提交|Please submit the SI before noon.
+success|səkˈses|n.|成功|The trial was a success.
+successful|səkˈsesfl|adj.|成功的|It was a successful launch.
+such|sʌtʃ|adj.|这样的|Such issues can be avoided.
+suddenly|ˈsʌdənli|adv.|突然|The status changed suddenly.
+suggest|səˈdʒest|v.|建议|I suggest we align with the client first.
+suggestion|səˈdʒestʃən|n.|建议|Thanks for the suggestion.
+suit|suːt|v.|适合|That time doesn't suit me.
+summary|ˈsʌməri|n.|总结|Here is a quick summary.
+supply|səˈplaɪ|n./v.|供应|Space supply is tight this week.
+support|səˈpɔːt|v./n.|支持|Thanks for your support on this.
+suppose|səˈpəʊz|v.|假设；认为|I suppose we can try it.
+sure|ʃʊə|adj.|确定的|Sure, no problem.
+surprise|səˈpraɪz|n.|惊喜；意外|The result was a surprise for us.
+survey|ˈsɜːveɪ|n./v.|调查|We ran a client survey last month.
+system|ˈsɪstəm|n.|系统|The system is down for maintenance.
+table|ˈteɪbl|n.|表格|Put the data in this table.
+take|teɪk|v.|花费；采取|It takes two days to clear customs.
+talk|tɔːk|v./n.|谈话|Let's talk about the fee issue.
+target|ˈtɑːɡɪt|n.|目标|We are below target this month.
+task|tɑːsk|n.|任务|Whose task is this?
+tax|tæks|n.|税|-
+team|tiːm|n.|团队|The team is aligned on this.
+technical|ˈteknɪkl|adj.|技术的|It's a technical issue, not a process one.
+technology|tekˈnɒlədʒi|n.|技术|Technology helps us reduce errors.
+tell|tel|v.|告诉|Let me tell you the reason.
+temporary|ˈtemprəri|adj.|临时的|This is a temporary solution.
+ten|ten|num.|十|-
+tend|tend|v.|倾向于|Errors tend to happen at month end.
+term|tɜːm|n.|术语；期限|What's the payment term?
+terminal|ˈtɜːmɪnl|n.|码头；终端|The container is at the terminal.
+terms|tɜːmz|n.|条款|Please check the commercial terms.
+test|test|v./n.|测试|We need to test the new flow.
+than|ðæn|conj.|比|It's faster than before.
+thank|θæŋk|v.|感谢|Thank you for the quick reply.
+that|ðæt|pron.|那个|That's not what I meant.
+their|ðeə|pron.|他们的|Their reply is still pending.
+them|ðem|pron.|他们|Please copy them on the email.
+then|ðen|adv.|然后|Then we can close the case.
+there|ðeə|adv.|那里|There is one more issue.
+therefore|ˈðeəfɔː|adv.|因此|Therefore we need a backup plan.
+these|ðiːz|pron.|这些|These are the open items.
+they|ðeɪ|pron.|他们|They confirmed the space already.
+thing|θɪŋ|n.|事情|One thing is still unclear.
+think|θɪŋk|v.|认为|I think we should escalate.
+third|θɜːd|adj.|第三|This is the third delay this month.
+this|ðɪs|pron.|这个|This is my main concern.
+those|ðəʊz|pron.|那些|Those cases are closed.
+though|ðəʊ|conj.|虽然|It's fine, though the timing is tight.
+thought|θɔːt|n.|想法|Any thoughts on this?
+thousand|ˈθaʊznd|num.|千|-
+three|θriː|num.|三|-
+through|θruː|prep.|通过|We go through the checklist daily.
+ticket|ˈtɪkɪt|n.|工单；票|Please raise a ticket for IT.
+tight|taɪt|adj.|紧张的|The schedule is very tight.
+time|taɪm|n.|时间|Do you have time for a quick call?
+timeline|ˈtaɪmlaɪn|n.|时间表|Let's agree on the timeline.
+title|ˈtaɪtl|n.|标题|The title should be clearer.
+to|tuː|prep.|到；向|Send it to the client today.
+today|təˈdeɪ|adv.|今天|We need it done today.
+together|təˈɡeðə|adv.|一起|Let's go through it together.
+tomorrow|təˈmɒrəʊ|adv.|明天|I'll confirm it tomorrow morning.
+too|tuː|adv.|太；也|It's too late to change now.
+tool|tuːl|n.|工具|This tool saves a lot of time.
+top|tɒp|adj./n.|顶部的；首要|This is our top priority.
+topic|ˈtɒpɪk|n.|话题|Let's move to the next topic.
+total|ˈtəʊtl|adj./n.|总的；总计|The total is 12 containers.
+touch|tʌtʃ|v.|联系；接触|Let's keep in touch.
+toward|təˈwɔːd|prep.|朝向；对于|Our attitude toward risk matters.
+trade|treɪd|n.|贸易|Trade volume is growing.
+traditional|trəˈdɪʃənl|adj.|传统的|The traditional way is too slow.
+traffic|ˈtræfɪk|n.|交通|-
+train|treɪn|v./n.|培训；火车|I'll train the team next week.
+training|ˈtreɪnɪŋ|n.|培训|Training helps reduce errors.
+transfer|trænsˈfɜː|v.|转移；转交|Let's transfer the case to ops.
+transit|ˈtrænzɪt|n.|运输；中转|Transit time is about 20 days.
+translate|trænsˈleɪt|v.|翻译|Could you translate this email?
+transport|ˈtrænspɔːt|n./v.|运输|Transport cost is included.
+treat|triːt|v.|对待；处理|Let's treat it as urgent.
+trend|trend|n.|趋势|The trend is going up.
+trial|ˈtraɪəl|n.|试用|Let's do a one-week trial.
+trouble|ˈtrʌbl|n.|麻烦|We had trouble with the upload.
+true|truː|adj.|真的|That's true, but not the whole story.
+trust|trʌst|v./n.|信任|The client trusts our data.
+truth|truːθ|n.|真相|The truth is, we missed the cutoff.
+try|traɪ|v.|尝试|Let's try another way.
+turn|tɜːn|v.|变成；轮到|Now it's our turn to reply.
+two|tuː|num.|二|-
+type|taɪp|n.|类型|What type of cargo is it?
+typical|ˈtɪpɪkl|adj.|典型的|This is a typical peak-season issue.

@@ -1,0 +1,207 @@
+able|ˈeɪbl|adj.|能够|I'm able to share the update this afternoon.
+about|əˈbaʊt|prep./adv.|关于；大约|Let's talk about the shipment status.
+above|əˈbʌv|prep.|在上面；上述|Please check the notes above.
+accept|əkˈsept|v.|接受|We can accept this timeline.
+accident|ˈæksɪdənt|n.|意外；事故|It was an accident, not a system error.
+according to|əˈkɔːdɪŋ tu|prep.|根据|According to the report, volume is up.
+account|əˈkaʊnt|n./v.|账户；客户；说明|This is a key account for us.
+achieve|əˈtʃiːv|v.|达成|We achieved the target last month.
+across|əˈkrɒs|prep.|遍及；横跨|Our teams across offices align on this rule.
+act|ækt|v.|行动|We need to act quickly.
+action|ˈækʃn|n.|行动|Let's list the action items.
+active|ˈæktɪv|adj.|活跃的；在用的|This EDI link is active now.
+activity|ækˈtɪvəti|n.|活动；业务量|Booking activity picks up in Q4.
+actual|ˈæktʃuəl|adj.|实际的|The actual ATD may change.
+actually|ˈæktʃuəli|adv.|其实；实际上|Actually, the cutoff is earlier.
+add|æd|v.|添加；补充|I'd like to add one point.
+address|əˈdres|v./n.|处理；地址|Let's address this risk first.
+admit|ədˈmɪt|v.|承认|We admit there is a system gap.
+adult|ˈædʌlt|n.|成年人|-
+advance|ədˈvɑːns|n./v.|提前；进展|Keep me updated in advance.
+advantage|ədˈvɑːntɪdʒ|n.|优势|This method has one big advantage.
+advice|ədˈvaɪs|n.|建议|Thanks for your advice.
+advise|ədˈvaɪz|v.|建议；告知|Could you advise on the next step?
+affect|əˈfekt|v.|影响|This delay will affect the schedule.
+afford|əˈfɔːd|v.|承担；承受|We cannot afford further delay.
+afraid|əˈfreɪd|adj.|担心；恐怕|I'm afraid the deadline is too tight.
+after|ˈɑːftə|prep.|在…之后|We will follow up after the meeting.
+afternoon|ˌɑːftəˈnuːn|n.|下午|Can we do it this afternoon?
+again|əˈɡen|adv.|再次|Could you say that again?
+against|əˈɡenst|prep.|反对；对照|Check the data against the report.
+age|eɪdʒ|n.|年龄；时效|We track the age of SI submission.
+agency|ˈeɪdʒənsi|n.|代理机构|Our agency handles the local ops.
+agent|ˈeɪdʒənt|n.|代理|Please loop in the overseas agent.
+ago|əˈɡəʊ|adv.|以前|The SO was released two days ago.
+agree|əˈɡriː|v.|同意|I agree with your suggestion.
+agreement|əˈɡriːmənt|n.|协议；一致|We reached an agreement on the KPI rule.
+ahead|əˈhed|adv.|提前；前面|We need to plan ahead.
+aim|eɪm|n./v.|目标；旨在|Our aim is to improve on-time rate.
+air|eə|n.|空气；空运|Air freight takes less transit time.
+airport|ˈeəpɔːt|n.|机场|The cargo is at the airport now.
+all|ɔːl|adj./pron.|全部|All parties need to confirm.
+allow|əˈlaʊ|v.|允许|The system allows automatic update.
+almost|ˈɔːlməʊst|adv.|几乎|We are almost ready.
+alone|əˈləʊn|adv.|单独|I cannot decide this alone.
+along|əˈlɒŋ|prep.|沿着；一同|Send the document along with the draft.
+already|ɔːlˈredi|adv.|已经|The SO has already been released.
+also|ˈɔːlsəʊ|adv.|也|We also check the HBL draft.
+although|ɔːlˈðəʊ|conj.|虽然|Although it's urgent, we need to verify.
+always|ˈɔːlweɪz|adv.|总是|We always prioritize customer service.
+among|əˈmʌŋ|prep.|在…之中|This issue is among our top concerns.
+amount|əˈmaʊnt|n.|数量；金额|Please confirm the total amount.
+analysis|əˈnæləsɪs|n.|分析|We did an analysis of the delays.
+and|ənd|conj.|和|-
+angry|ˈæŋɡri|adj.|生气的|The customer was angry about the delay.
+animal|ˈænɪml|n.|动物|-
+announce|əˈnaʊns|v.|宣布|I'll announce the new rule tomorrow.
+annual|ˈænjuəl|adj.|年度的|We review it in the annual plan.
+another|əˈnʌðə|adj.|另一个|We have another pending case.
+answer|ˈɑːnsə|n./v.|回答；答复|I will answer your question shortly.
+any|ˈeni|adj.|任何|Any update, please let us know.
+anybody|ˈenibɒdi|pron.|任何人|Does anybody have questions?
+anymore|ˌeniˈmɔː|adv.|不再|We don't use that form anymore.
+anyone|ˈeniwʌn|pron.|任何人|Has anyone checked the MBL?
+anything|ˈeniθɪŋ|pron.|任何事|Let me know if you need anything.
+anyway|ˈeniweɪ|adv.|无论如何|Anyway, the main point is timing.
+anywhere|ˈeniweə|adv.|任何地方|The file is not anywhere in the folder.
+apart|əˈpɑːt|adv.|分开；除外|Set this case apart for special follow-up.
+apartment|əˈpɑːtmənt|n.|公寓|-
+apologize|əˈpɒlədʒaɪz|v.|道歉|I apologize for the late reply.
+appear|əˈpɪə|v.|出现；看起来|The error appears after EDI booking.
+apple|ˈæpl|n.|苹果|-
+application|ˌæplɪˈkeɪʃn|n.|申请；应用|The application is under review.
+apply|əˈplaɪ|v.|申请；适用|This rule applies to all offices.
+appreciate|əˈpriːʃieɪt|v.|感谢；理解|I really appreciate your support.
+approach|əˈprəʊtʃ|n./v.|方法；接洽|Let's try a different approach.
+appropriate|əˈprəʊpriət|adj.|合适的|That's not appropriate for this client.
+area|ˈeəriə|n.|区域；领域|This is our key improvement area.
+argue|ˈɑːɡjuː|v.|争论；主张|We don't need to argue on this point.
+argument|ˈɑːɡjumənt|n.|论据；争论|His argument is based on old data.
+arm|ɑːm|n.|手臂|-
+around|əˈraʊnd|prep./adv.|大约；周围|It takes around two days.
+arrange|əˈreɪndʒ|v.|安排|I will arrange a quick sync.
+arrive|əˈraɪv|v.|到达|The cargo will arrive next week.
+art|ɑːt|n.|艺术|-
+article|ˈɑːtɪkl|n.|文章；条款|Please read article 5 of the contract.
+as|əz|conj./prep.|作为；如同|As agreed, we start next Monday.
+ask|ɑːsk|v.|询问；请求|May I ask a quick question?
+aspect|ˈæspekt|n.|方面|Cost is one aspect we must check.
+assess|əˈses|v.|评估|We need to assess the impact.
+assist|əˈsɪst|v.|协助|Our CS team will assist you.
+associate|əˈsəʊʃieɪt|v./n.|关联；同事|This status is associated with BKG.
+assume|əˈsjuːm|v.|假定|Don't assume the system works.
+at|æt|prep.|在|We meet at 10 am.
+attach|əˈtætʃ|v.|附上|I attach the latest report.
+attack|əˈtæk|n./v.|攻击|-
+attempt|əˈtempt|n./v.|尝试|We will attempt to reproduce the bug.
+attend|əˈtend|v.|参加|Will you attend the sync meeting?
+attention|əˈtenʃn|n.|注意|Please pay attention to the cutoff.
+attitude|ˈætɪtjuːd|n.|态度|The client's attitude has changed.
+attract|əˈtrækt|v.|吸引|This service attracts more BCO clients.
+audience|ˈɔːdiəns|n.|听众；参会方|Please keep the audience in mind.
+author|ˈɔːθə|n.|作者|-
+authority|ɔːˈθɒrəti|n.|权限；当局|I don't have the authority to approve.
+available|əˈveɪləbl|adj.|有空的；可用|Are you available for a call?
+average|ˈævərɪdʒ|adj./n.|平均的；平均值|Our average response time is 4 hours.
+avoid|əˈvɔɪd|v.|避免|Try to avoid last-minute changes.
+away|əˈweɪ|adv.|离开；不在|He is away until Friday.
+aware|əˈweə|adj.|知晓的|I'm aware of this system issue.
+baby|ˈbeɪbi|n.|婴儿|-
+back|bæk|adv./n.|返回；后面|I'll get back to you today.
+background|ˈbækɡraʊnd|n.|背景|Let me give you the background first.
+bad|bæd|adj.|不好的|This is a bad impact on our KPI.
+bag|bæɡ|n.|袋子|-
+balance|ˈbæləns|n./v.|平衡；余额|We need to balance speed and accuracy.
+ball|bɔːl|n.|球|-
+bank|bæŋk|n.|银行|Please confirm the bank details.
+base|beɪs|v./n.|基于；基础|Our rule is based on ATD.
+basic|ˈbeɪsɪk|adj.|基础的|This is the basic workflow.
+basis|ˈbeɪsɪs|n.|基础；基准|We report on a weekly basis.
+battle|ˈbætl|n.|战斗；争斗|-
+be|biː|v.|是|-
+bear|beə|v.|承担；承受|Who will bear the cost?
+beat|biːt|v.|打败；超过|We beat the target by 5%.
+beautiful|ˈbjuːtɪfl|adj.|漂亮的|-
+because|bɪˈkɒz|conj.|因为|The delay happened because of an EDI error.
+become|bɪˈkʌm|v.|变成|It will become our standard process.
+bed|bed|n.|床|-
+before|bɪˈfɔː|prep.|在…之前|Send it before the cutoff time.
+begin|bɪˈɡɪn|v.|开始|Let's begin our discussion.
+beginning|bɪˈɡɪnɪŋ|n.|开始|At the beginning of each month we review.
+behave|bɪˈheɪv|v.|表现|How the system behaves after update matters.
+behind|bɪˈhaɪnd|prep.|在后面；滞后|We are behind the schedule.
+believe|bɪˈliːv|v.|相信；认为|I believe we can resolve it soon.
+below|bɪˈləʊ|prep.|在下方；如下|See the details below.
+benefit|ˈbenɪfɪt|n./v.|好处；受益|The client will benefit from faster docs.
+best|best|adj.|最好的|This is our best practice.
+better|ˈbetə|adj.|更好的|It's better to confirm early.
+between|bɪˈtwiːn|prep.|在两者之间|The gap is between OBD and ATD.
+beyond|bɪˈjɒnd|prep.|超出|This is beyond my scope.
+big|bɪɡ|adj.|大的|This is a big risk for our team.
+bill|bɪl|n.|账单；发票|The bill will be issued later.
+billion|ˈbɪljən|num.|十亿|-
+bind|baɪnd|v.|绑定|The record binds to the booking.
+bird|bɜːd|n.|鸟|-
+birth|bɜːθ|n.|出生|-
+bit|bɪt|n.|一点|Wait a bit while I check the data.
+bite|baɪt|v.|咬|-
+bitter|ˈbɪtə|adj.|苦涩的|-
+black|blæk|adj.|黑色|-
+blame|bleɪm|v./n.|归咎|Let's not blame anyone, just fix it.
+blank|blæŋk|adj.|空白的|The field is blank in the system.
+blind|blaɪnd|adj.|盲目的|Do not make blind changes.
+block|blɒk|v./n.|阻碍；阻断|This error blocks SO release.
+blood|blʌd|n.|血液|-
+blow|bləʊ|v.|吹|-
+blue|bluː|adj.|蓝色|-
+board|bɔːd|n.|甲板；董事会|Cargo is on board now.
+boat|bəʊt|n.|小船|-
+body|ˈbɒdi|n.|主体；正文|Please see the body of this email.
+bond|bɒnd|n.|纽带；债券|-
+bone|bəʊn|n.|骨头|-
+book|bʊk|v./n.|预订；书本|We book the space via EDI.
+boom|buːm|n.|激增|There is a booking boom this month.
+boost|buːst|v.|提升|This change will boost our KPI.
+boot|buːt|n.|靴子；启动|-
+border|ˈbɔːdə|n.|边境|The cargo is held at the border.
+born|bɔːn|adj.|出生的|-
+borrow|ˈbɒrəʊ|v.|借用|Can I borrow your report format?
+boss|bɒs|n.|老板；上级|I need to check with my boss.
+both|bəʊθ|adj./pron.|两者都|Both teams need to align.
+bother|ˈbɒðə|v.|打扰|Sorry to bother you.
+bottle|ˈbɒtl|n.|瓶子|-
+bottom|ˈbɒtəm|n.|底部|The total is at the bottom of the sheet.
+bowl|bəʊl|n.|碗|-
+box|bɒks|n.|箱子；方框|Tick the box and submit.
+boy|bɔɪ|n.|男孩|-
+brain|breɪn|n.|大脑|-
+branch|brɑːntʃ|n.|分支机构|Our Shenzhen branch handles it.
+brand|brænd|n.|品牌|This is a key brand client.
+brave|breɪv|adj.|勇敢的|-
+bread|bred|n.|面包|-
+break|breɪk|v./n.|打破；休息|Let's take a short break.
+breakfast|ˈbrekfəst|n.|早餐|-
+breath|breθ|n.|呼吸|Take a breath and read it again.
+breathe|briːð|v.|呼吸|-
+bridge|brɪdʒ|n.|桥梁；衔接|We act as a bridge between teams.
+brief|briːf|adj./v.|简短的；简要说明|Give me a brief update, please.
+bright|braɪt|adj.|明亮的；聪明的|-
+bring|brɪŋ|v.|带来|I'll bring the data to the meeting.
+broad|brɔːd|adj.|广泛的|We need a broad view of the process.
+broken|ˈbrəʊkən|adj.|损坏的|The link is broken again.
+brother|ˈbrʌðə|n.|兄弟|-
+brown|braʊn|adj.|棕色|-
+brush|brʌʃ|v.|刷；梳理|-
+budget|ˈbʌdʒɪt|n.|预算|It's within the budget.
+build|bɪld|v.|建立|We need to build a clear SOP.
+building|ˈbɪldɪŋ|n.|建筑|-
+bulk|bʌlk|n.|大批量|Bulk bookings need special handling.
+burn|bɜːn|v.|烧；消耗|-
+bus|bʌs|n.|公交车|-
+business|ˈbɪznəs|n.|业务；生意|How is business this quarter?
+busy|ˈbɪzi|adj.|忙的|I'm busy until 3 pm.
+but|bʌt|conj.|但是|It's fine, but we need a backup plan.
+butter|ˈbʌtə|n.|黄油|-
+button|ˈbʌtn|n.|按钮|Click the button on the top right.
+buy|baɪ|v.|购买|We don't buy this service locally.
+by|baɪ|prep.|通过；在…之前|Send it by Friday.

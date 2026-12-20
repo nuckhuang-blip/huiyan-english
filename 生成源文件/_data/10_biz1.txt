@@ -1,0 +1,143 @@
+agenda|əˈdʒendə|n.|议程|Let's go through the agenda one by one.
+agenda item|əˈdʒendə ˈaɪtəm|n.|议程项|The first agenda item is the KPI rule.
+minutes|ˈmɪnɪts|n.|会议纪要|I'll send the minutes right after the call.
+attendee|əˌtenˈdiː|n.|参会人|All attendees need to confirm.
+participant|pɑːˈtɪsɪpənt|n.|参与者|Each participant gives a short update.
+facilitator|fəˈsɪlɪteɪtə|n.|主持人；引导人|You will be the facilitator today.
+moderator|ˈmɒdəreɪtə|n.|主持人|The moderator will keep us on time.
+panel|ˈpænl|n.|小组讨论|We'll have a short panel at the end.
+kickoff|ˈkɪkɒf|n.|启动会|The kickoff is next Monday at 9.
+standup|ˈstændʌp|n.|站会；晨会|We have a 15-minute standup daily.
+huddle|ˈhʌdl|n.|短会|Let's have a quick huddle before the client call.
+brainstorm|ˈbreɪnstɔːm|v.|头脑风暴|Let's brainstorm three possible fixes.
+roundtable|ˈraʊndteɪbl|n.|圆桌讨论|We'll do a roundtable with all offices.
+briefing|ˈbriːfɪŋ|n.|通报会|I'll give a short briefing first.
+debrief|diːˈbriːf|n./v.|复盘|Let's debrief after the client meeting.
+recap|ˈriːkæp|n./v.|回顾要点|Let me recap the last three points.
+wrap-up|ˈræp ʌp|n.|收尾|We'll do a wrap-up in five minutes.
+slot|slɒt|n.|时段|Do you have a slot at 3 pm?
+availability|əˌveɪləˈbɪləti|n.|可用时间|Please share your availability tomorrow.
+invitation|ˌɪnvɪˈteɪʃn|n.|邀请|I'll send the invitation with the link.
+reminder|rɪˈmaɪndə|n.|提醒|Here is a reminder for the call.
+webinar|ˈwebɪnɑː|n.|线上研讨会|The carrier is running a webinar on Friday.
+whiteboard|ˈwaɪtbɔːd|n.|白板|Let's put it on the whiteboard.
+screen share|ˈskriːn ʃeə|n.|共享屏幕|I'll do a screen share now.
+dial-in|ˈdaɪəl ɪn|n.|拨入号码|The dial-in details are in the invite.
+mute|mjuːt|v.|静音|Please mute yourself during the call.
+unmute|ʌnˈmjuːt|v.|取消静音|Could you unmute and speak?
+headset|ˈhedset|n.|耳机|My headset is not working today.
+speaker|ˈspiːkə|n.|发言人；发言者|The next speaker is from LA.
+takeaway|ˈteɪkəweɪ|n.|要点结论|What's the main takeaway for us?
+insight|ˈɪnsaɪt|n.|洞察|Thanks for the insight on the client.
+objection|əbˈdʒekʃn|n.|反对意见|Do you have any objection to this plan?
+clarification|ˌklærəfɪˈkeɪʃn|n.|澄清|I need one clarification on the date.
+elaborate|ɪˈlæbəreɪt|v.|详细说明|Could you elaborate on that point?
+summarize|ˈsʌməraɪz|v.|总结|Let me summarize before we close.
+sum up|sʌm ʌp|phr.|概括|To sum up, we have two options.
+rephrase|ˌriːˈfreɪz|v.|换个说法|Let me rephrase that.
+restate|ˌriːˈsteɪt|v.|重述|I'll restate the key point clearly.
+interrupt|ˌɪntəˈrʌpt|v.|打断|Sorry to interrupt, but the cutoff is today.
+jump in|dʒʌmp ɪn|phr.|插话|Feel free to jump in anytime.
+circle back|ˈsɜːkl bæk|phr.|稍后再谈|Let's circle back to this after the call.
+come back to|kʌm bæk tuː|phr.|回到（某话题）|I'll come back to the fee later.
+park|pɑːk|v.|暂时搁置|Let's park this topic for now.
+offline|ˌɒfˈlaɪn|adv.|会下单独谈|Let's take it offline.
+off topic|ˌɒf ˈtɒpɪk|adj.|跑题的|That's a bit off topic.
+standpoint|ˈstændpɔɪnt|n.|立场|From my standpoint, it's acceptable.
+viewpoint|ˈvjuːpɔɪnt|n.|观点|I'd like to hear the client's viewpoint.
+neutral|ˈnjuːtrəl|adj.|中立的|Let's keep a neutral tone.
+push back|pʊʃ bæk|phr.|反对；回推|The client pushed back on the date.
+raise a question|reɪz ə ˈkwestʃən|phr.|提出问题|May I raise a question here?
+action item|ˈækʃn ˈaɪtəm|n.|待办事项|Let's assign the action items now.
+due date|ˈdjuː deɪt|n.|截止日期|What's the due date for this task?
+dependency|dɪˈpendənsi|n.|依赖关系|There is a dependency on the carrier.
+blocker|ˈblɒkə|n.|阻碍项|The blocker is the missing SO.
+escalate|ˈeskəleɪt|v.|升级处理|We need to escalate this to management.
+escalation|ˌeskəˈleɪʃn|n.|升级|Here is the escalation contact.
+root cause|ruːt kɔːz|n.|根本原因|We found the root cause yesterday.
+workaround|ˈwɜːkəraʊnd|n.|临时解决方案|Here is a quick workaround for now.
+sign-off|ˈsaɪn ɒf|n.|最终批准|We need the client's sign-off.
+green light|ɡriːn laɪt|n.|批准；放行|We got the green light from finance.
+go-ahead|ˈɡəʊ əhed|n.|许可|Give me the go-ahead and I'll start.
+ASAP|ˌeɪ es eɪ ˈpiː|adv.|尽快|Please confirm ASAP.
+EOD|ˌiː əʊ ˈdiː|n.|今天下班前|I'll send it by EOD.
+COB|ˌsiː əʊ ˈbiː|n.|下班时间|We need it before COB today.
+TBD|ˌtiː biː ˈdiː|adj.|待定|The exact time is still TBD.
+TBC|ˌtiː biː ˈsiː|adj.|待确认|The rate is TBC by the carrier.
+ownership|ˈəʊnəʃɪp|n.|责任归属|We need clear ownership of each step.
+accountability|əˌkaʊntəˈbɪləti|n.|问责|Accountability must be clear in the SOP.
+proactive|ˌprəʊˈæktɪv|adj.|主动的|Be proactive and update the client early.
+backup|ˈbækʌp|n.|备用方案|Do we have a backup plan?
+bandwidth|ˈbændwɪdθ|n.|精力；带宽|I don't have the bandwidth this week.
+onboarding|ˌɒnˈbɔːdɪŋ|n.|入职；新客户接入|Onboarding takes about two weeks.
+mentor|ˈmentɔː|n.|导师|Your mentor will guide you for a month.
+coaching|ˈkəʊtʃɪŋ|n.|辅导|Monthly coaching helps the team grow.
+appraisal|əˈpreɪzl|n.|绩效评估|Appraisal is next month.
+metric|ˈmetrɪk|n.|指标|We track five key metrics.
+baseline|ˈbeɪslaɪn|n.|基线|The baseline is last quarter's data.
+benchmark|ˈbentʃmɑːk|n.|基准|Other offices are our benchmark.
+variance|ˈveəriəns|n.|差异|The variance is within 2%.
+projection|prəˈdʒekʃn|n.|预测|The projection for Q1 is 500 TEU.
+billing|ˈbɪlɪŋ|n.|开票|Billing is done at month end.
+invoice|ˈɪnvɔɪs|n.|发票|Please send the invoice to finance.
+quotation|kwəʊˈteɪʃn|n.|报价单|I'll send the quotation this afternoon.
+debit|ˈdebɪt|n.|借方；扣款|The debit note was issued today.
+compensation|ˌkɒmpenˈseɪʃn|n.|补偿|Compensation needs manager approval.
+renewal|rɪˈnjuːəl|n.|续期|The contract renewal is in June.
+termination|ˌtɜːmɪˈneɪʃn|n.|终止|Termination requires 30 days' notice.
+regulation|ˌreɡjuˈleɪʃn|n.|法规|The new regulation starts in July.
+SOP|ˌes əʊ ˈpiː|n.|标准作业流程|Please follow the SOP strictly.
+checklist|ˈtʃeklɪst|n.|检查清单|Use this checklist before sending.
+template|ˈtempleɪt|n.|模板|Please use the latest template.
+booking|ˈbʊkɪŋ|n.|订舱|The booking was confirmed by the carrier.
+cutoff|ˈkʌtɒf|n.|截止时间|Check the cutoff before you submit.
+vessel|ˈvesl|n.|船舶|The vessel is delayed by two days.
+forwarder|ˈfɔːwədə|n.|货代|We work with three forwarders.
+consignee|ˌkɒnsaɪˈniː|n.|收货人|The consignee must be on the B/L.
+demurrage|dɪˈmʌrɪdʒ|n.|滞期费|Demurrage is charged after 7 days.
+detention|dɪˈtenʃn|n.|滞箱费|Detention starts from pickup.
+B/L|ˌbiː ˈel|n.|提单|Please issue the B/L today.
+HBL|ˌeɪtʃ biː ˈel|n.|货代提单|The HBL draft must go out in 24 hours.
+MBL|ˌem biː ˈel|n.|船东提单|Check the MBL copy before release.
+SI|ˌes ˈaɪ|n.|装运指示|The SI must be uploaded before the cutoff.
+SO|ˌes ˈəʊ|n.|订舱确认|The SO release is our key KPI.
+EDI|ˌiː diː ˈaɪ|n.|电子数据交换|EDI bookings save a lot of time.
+ETA|ˌiː tiː ˈeɪ|n.|预计到港时间|What's the ETA at the destination port?
+ETD|ˌiː tiː ˈdiː|n.|预计离港时间|The ETD moved to Friday.
+ATD|ˌeɪ tiː ˈdiː|n.|实际离港时间|We use ATD when OBD is different.
+OBD|ˌəʊ biː ˈdiː|n.|订舱确认日期|OBD and ATD don't always match.
+POD|ˌpiː əʊ ˈdiː|n.|目的港|Confirm the POD before booking.
+POL|ˌpiː əʊ ˈel|n.|起运港|Our POL is Yantian.
+CY|ˌsiː ˈwaɪ|n.|集装箱堆场|Please return the empty to the CY.
+FCL|ˌef siː ˈel|n.|整箱|FCL cargo needs a full container.
+LCL|ˌel siː ˈel|n.|拼箱|LCL shipments are consolidated weekly.
+DG|ˌdiː ˈdʒiː|n.|危险品|DG cargo needs special declaration.
+negotiate|nɪˈɡəʊʃieɪt|v.|谈判|We are still negotiating the rate.
+negotiation|nɪˌɡəʊʃiˈeɪʃn|n.|谈判|The negotiation went well yesterday.
+concession|kənˈseʃn|n.|让步|We made one small concession.
+leverage|ˈliːvərɪdʒ|n./v.|筹码；利用|Volume is our leverage with the carrier.
+counteroffer|ˈkaʊntərɒfə|n.|还价|The client made a counteroffer.
+win-win|ˌwɪn ˈwɪn|adj.|双赢的|Let's find a win-win solution.
+partnership|ˈpɑːtnəʃɪp|n.|合作关系|We value this long-term partnership.
+credibility|ˌkredəˈbɪləti|n.|可信度|Accuracy builds our credibility.
+expectation|ˌekspekˈteɪʃn|n.|期望|Let's manage the client's expectation.
+satisfaction|ˌsætɪsˈfækʃn|n.|满意度|Client satisfaction is our top metric.
+retention|rɪˈtenʃn|n.|留存|Retention is key for key accounts.
+loyalty|ˈlɔɪəlti|n.|忠诚度|-
+networking|ˈnetwɜːkɪŋ|n.|建立人脉|-
+referral|rɪˈfɜːrəl|n.|转介绍|We got this client by referral.
+follow-through|ˈfɒləʊ θruː|n.|落实到底|Follow-through is what clients value.
+commitment date|kəˈmɪtmənt deɪt|n.|承诺日期|We only give a commitment date when confirmed.
+service level|ˈsɜːvɪs ˈlevl|n.|服务水平|Our service level is defined by KPI.
+response time|rɪˈspɒns taɪm|n.|响应时间|The target response time is 4 hours.
+on-time rate|ˌɒn ˈtaɪm reɪt|n.|准点率|Our on-time rate reached 93% last month.
+error rate|ˈerə reɪt|n.|差错率|The error rate dropped to 2%.
+turnaround time|ˈtɜːnəraʊnd taɪm|n.|处理周期|Turnaround time is 24 hours.
+lead time|liːd taɪm|n.|前置时间|The lead time is three days.
+cycle time|ˈsaɪkl taɪm|n.|周期时间|Cycle time is our next focus.
+first time right|ˌfɜːst taɪm raɪt|n.|一次做对|First time right saves everyone's time.
+best practice|ˌbest ˈpræktɪs|n.|最佳实践|Let's share the best practice with other offices.
+pain point|peɪn pɔɪnt|n.|痛点|The client's pain point is late documents.
+quick win|ˌkwɪk ˈwɪn|n.|速赢|This fix is a quick win for us.
+low-hanging fruit|ˌləʊ hæŋɪŋ ˈfruːt|n.|容易摘的果实|Let's take the low-hanging fruit first.
+game plan|ɡeɪm plæn|n.|行动方案|Here is the game plan for next month.

@@ -1,0 +1,73 @@
+idea|aɪˈdɪə|n.|想法|That's a good idea, let's try it.
+ideal|aɪˈdiːəl|adj.|理想的|This is the ideal time to ship.
+identify|aɪˈdentɪfaɪ|v.|识别；找出|Can you identify the root cause?
+if|ɪf|conj.|如果|Let me know if anything changes.
+ignore|ɪɡˈnɔː|v.|忽略|Please don't ignore the warning.
+image|ˈɪmɪdʒ|n.|形象；图片|-
+imagine|ɪˈmædʒɪn|v.|想象|Imagine the client sees this error.
+immediate|ɪˈmiːdiət|adj.|立即的|We need immediate action.
+immediately|ɪˈmiːdiətli|adv.|立即|I'll check it immediately.
+impact|ˈɪmpækt|n.|影响|What's the impact on our KPI?
+implement|ˈɪmplɪment|v.|实施|We will implement it next month.
+importance|ɪmˈpɔːtns|n.|重要性|I can't stress the importance enough.
+important|ɪmˈpɔːtnt|adj.|重要的|This is an important client.
+impossible|ɪmˈpɒsəbl|adj.|不可能的|That deadline is impossible for us.
+impress|ɪmˈpres|v.|给…留下印象|The new report impressed the client.
+improve|ɪmˈpruːv|v.|改善|We need to improve the response time.
+improvement|ɪmˈpruːvmənt|n.|改进|Small improvements make a difference.
+in|ɪn|prep.|在…里|The file is in the shared folder.
+include|ɪnˈkluːd|v.|包含|Please include the charges in the quote.
+including|ɪnˈkluːdɪŋ|prep.|包括|All docs, including the MBL, are ready.
+income|ˈɪnkʌm|n.|收入|-
+increase|ɪnˈkriːs|v./n.|增加|Volume increased by 8%.
+indeed|ɪnˈdiːd|adv.|确实|Indeed, that's the main problem.
+independent|ˌɪndɪˈpendənt|adj.|独立的|Each office is independent in pricing.
+indicate|ˈɪndɪkeɪt|v.|表明|The data indicates a system issue.
+individual|ˌɪndɪˈvɪdʒuəl|adj./n.|个人的；个人|Check each individual case.
+industry|ˈɪndəstri|n.|行业|The shipping industry is changing fast.
+influence|ˈɪnfluəns|n./v.|影响|Weather can influence the schedule.
+inform|ɪnˈfɔːm|v.|通知|Please inform the client first.
+information|ˌɪnfəˈmeɪʃn|n.|信息|I need more information to decide.
+initial|ɪˈnɪʃl|adj.|最初的|The initial feedback is positive.
+input|ˈɪnpʊt|n.|投入；意见|Thanks for your input on this.
+inside|ˌɪnˈsaɪd|prep./n.|里面|The issue is inside the system.
+insist|ɪnˈsɪst|v.|坚持|The client insists on the original date.
+install|ɪnˈstɔːl|v.|安装|-
+instance|ˈɪnstəns|n.|实例；情况|For instance, last week's booking.
+instead|ɪnˈsted|adv.|代替|Let's use ATD instead.
+instruction|ɪnˈstrʌkʃn|n.|指示；说明|Follow the instruction step by step.
+interest|ˈɪntrəst|n.|兴趣；利息|The client showed interest in our service.
+interested|ˈɪntrəstɪd|adj.|感兴趣的|Are you interested in this option?
+interesting|ˈɪntrəstɪŋ|adj.|有趣的|That's an interesting point.
+internal|ɪnˈtɜːnl|adj.|内部的|This is an internal issue, not client-facing.
+international|ˌɪntəˈnæʃnəl|adj.|国际的|International shipments need more docs.
+internet|ˈɪntənet|n.|互联网|The internet is slow in the office.
+interview|ˈɪntəvjuː|n./v.|面试；访谈|-
+into|ˈɪntə|prep.|进入|Let's go into the details.
+introduce|ˌɪntrəˈdjuːs|v.|介绍；引入|Let me introduce our new colleague.
+investment|ɪnˈvestmənt|n.|投资|-
+invite|ɪnˈvaɪt|v.|邀请|I'll invite the agent to the call.
+involve|ɪnˈvɒlv|v.|涉及|This case involves two offices.
+issue|ˈɪʃuː|n./v.|问题；签发|Let's list the open issues.
+it|ɪt|pron.|它|It looks fine to me.
+item|ˈaɪtəm|n.|项目；条目|Go through the action items please.
+its|ɪts|pron.|它的|-
+itself|ɪtˈself|pron.|它自己|The system itself is not stable.
+job|dʒɒb|n.|工作；任务|Good job on the report.
+join|dʒɔɪn|v.|加入|Can you join the call at 2 pm?
+joint|dʒɔɪnt|adj.|共同的|We'll do a joint review.
+joke|dʒəʊk|n.|玩笑|-
+journey|ˈdʒɜːni|n.|旅程|-
+judge|dʒʌdʒ|v.|判断|Don't judge before we have the data.
+jump|dʒʌmp|v.|跳；暴涨|Costs jumped last month.
+junior|ˈdʒuːniə|adj.|初级的|A junior staff can handle it.
+just|dʒʌst|adv.|刚刚；只是|I just sent you the file.
+justify|ˈdʒʌstɪfaɪ|v.|证明…合理|Can you justify the extra charge?
+keep|kiːp|v.|保持；保留|Keep me posted please.
+key|kiː|adj./n.|关键的；关键|The key point is the cutoff.
+kid|kɪd|n.|孩子|-
+kill|kɪl|v.|杀死；扼杀|Don't kill the idea yet.
+kind|kaɪnd|n./adj.|种类；友善的|What kind of issue is it?
+knock|nɒk|v.|敲|-
+know|nəʊ|v.|知道|I don't know yet, let me check.
+knowledge|ˈnɒlɪdʒ|n.|知识|Product knowledge helps in meetings.
