@@ -300,7 +300,8 @@
         '<div class="hd-t"><span class="hd-n">第 ' + (i + 1) + ' 轮</span>' + (t.skipped ? '<span class="hd-skip">看了示范</span>' : '<span class="hd-sc">' + t.score + ' 分</span>') +
           (t.miss && t.miss.length ? '<span class="hd-miss">未用上：' + t.miss.map(function (m) { return '<em>' + esc(m.k) + '</em>'; }).join('') + '</span>' : '') + '</div>' +
         '<div class="hd-said">' + (t.text ? esc(t.text) : '<i>（未作答）</i>') + '</div>' +
-        '<details class="hd-sample"><summary>看示范答案</summary><p>' + esc(t.sample) + '</p></details>' +
+        '<details class="hd-sample"><summary>看示范答案 ①</summary><p>' + esc(t.sample) + '</p></details>' +
+        (t.sample2 ? '<details class="hd-sample"><summary>看示范答案 ②</summary><p>' + esc(t.sample2) + '</p></details>' : '') +
       '</div>';
     }
     function sessHtml(s, i) {

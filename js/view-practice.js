@@ -107,7 +107,7 @@
         '<div class="intro-cta">' +
           '<button class="btn btn-primary btn-lg" data-act="start">' + icon('play', 16) + ' 开始会议</button>' +
           '<button class="btn btn-ghost" data-act="exit">' + icon('arrowLeft', 15) + ' 返回列表</button>' +
-          '<span class="intro-note">' + icon('info', 14) + (HYSpeech.stt ? '点击麦克风开始说，说完再点一次结束；不方便开口时随时切换键盘输入' : '当前浏览器不支持语音识别，可用键盘输入作答（推荐 Edge / Chrome）') + '</span>' +
+          '<span class="intro-note">' + icon('info', 14) + (HYSpeech.stt ? '点击麦克风或按空格键开始说，再按一次结束；不方便开口时随时切换键盘输入' : '当前浏览器不支持语音识别，可用键盘输入作答（推荐 Edge / Chrome）') + '</span>' +
         '</div>' +
       '</div></div>';
     }
@@ -215,11 +215,21 @@
       return out;
     }
 
+    function sampleBlocks(t) {
+      var out = '<div class="fb-sample"><div class="fs-head"><span>示范答案 ①</span><button class="msg-act" data-say="' + esc(t.sample) + '" title="听示范 ①">' + icon('volume', 14) + '</button></div>' +
+        '<p>' + esc(t.sample) + '</p></div>';
+      if (t.sample2) {
+        out += '<div class="fb-sample alt"><div class="fs-head"><span>示范答案 ②<i class="fs-tag">换一种说法 · 同样覆盖全部关键词</i></span><button class="msg-act" data-say="' + esc(t.sample2) + '" title="听示范 ②">' + icon('volume', 14) + '</button></div>' +
+          '<p>' + esc(t.sample2) + '</p></div>';
+      }
+      if (t.cn) out += '<div class="fs-cn">' + esc(t.cn) + '</div>';
+      return out;
+    }
+
     function feedbackHtml(t, res, skipped) {
       if (skipped) {
         return '<div class="fb skipped"><div class="fb-head"><div class="fb-mid"><b class="fb-v">已查看示范</b><span class="fb-sub">本轮不计分，建议点「重说一次」试着自己说出来</span></div></div>' +
-          '<div class="fb-sample"><div class="fs-head"><span>示范答案</span><button class="msg-act" data-say="' + esc(t.sample) + '">' + icon('volume', 14) + '</button></div>' +
-          '<p>' + esc(t.sample) + '</p>' + (t.cn ? '<div class="fs-cn">' + esc(t.cn) + '</div>' : '') + '</div></div>';
+          sampleBlocks(t) + '</div>';
       }
       var band = res.score >= 85 ? 'a' : res.score >= 65 ? 'b' : 'c';
       return '<div class="fb band-' + band + '">' +
@@ -229,8 +239,7 @@
           '<div class="fb-stat">关键词 ' + res.mustHits.length + '/' + res.mustTotal + '<br>加分 ' + res.niceHits.length + '/' + res.niceTotal + '</div>' +
         '</div>' +
         '<div class="fb-keys">' + keysHtml(t, res) + '</div>' +
-        '<div class="fb-sample"><div class="fs-head"><span>示范答案</span><button class="msg-act" data-say="' + esc(t.sample) + '">' + icon('volume', 14) + '</button></div>' +
-          '<p>' + esc(t.sample) + '</p>' + (t.cn ? '<div class="fs-cn">' + esc(t.cn) + '</div>' : '') + '</div>' +
+        sampleBlocks(t) +
       '</div>';
     }
 
@@ -262,8 +271,8 @@
         '<div class="mic-box">' +
           '<button class="mic-btn' + (st.listening ? ' listening' : '') + '" data-act="mic" title="' + (st.listening ? '结束并提交' : '开始说话') + '">' + icon(st.listening ? 'stop' : 'mic', 26) + '</button>' +
           '<div class="mic-info">' +
-            '<div class="mic-state">' + (st.listening ? '正在听你说…' : '点击麦克风，用英文说出这一轮') + '</div>' +
-            '<div class="mic-sub">' + (st.listening ? '说多久都可以，说完再点一次按钮才会结束并提交' : '也可以切到「键盘输入」打字作答') + '</div>' +
+            '<div class="mic-state">' + (st.listening ? '正在听你说…（按空格键或点按钮结束）' : '点击麦克风或按空格键，用英文说出这一轮') + '</div>' +
+            '<div class="mic-sub">' + (st.listening ? '说多久都可以，只有按空格键或再点一次按钮才会结束并提交' : '空格键 = 开始 / 结束录音；也可以切到「键盘输入」打字作答') + '</div>' +
             '<div class="live' + (st.listening ? ' on' : '') + '" id="live-text">' + esc(st.interim || '') + '</div>' +
           '</div>' +
         '</div>' +
@@ -420,7 +429,8 @@
             (miss.length ? '<span class="rp-miss">未用上：' + miss.map(function (k) { var i = U.keyInfo(k); return '<em>' + esc(i.label) + '<small>' + esc(i.cn) + '</small></em>'; }).join('') + '</span>' : (r.res.skipped ? '' : '<span class="rp-ok">关键词全部命中</span>')) +
           '</div>' +
           (r.res.text ? '<div class="rp-said">' + esc(r.res.text) + '</div>' : '') +
-          '<details class="hd-sample"><summary>示范答案</summary><p>' + esc(r.t.sample) + '</p><div class="fs-cn">' + esc(r.t.cn || '') + '</div></details>' +
+          '<details class="hd-sample"><summary>示范答案 ①</summary><p>' + esc(r.t.sample) + '</p><div class="fs-cn">' + esc(r.t.cn || '') + '</div></details>' +
+          (r.t.sample2 ? '<details class="hd-sample"><summary>示范答案 ②</summary><p>' + esc(r.t.sample2) + '</p></details>' : '') +
         '</div>';
       }).join('');
       var usedWords = sm.usedIds.map(function (id) { var v = U.byId[id]; if (!v) return ''; var s = HYStore.vget(id).s; return '<span class="sw hit' + (s === 2 ? ' ok' : '') + '"><b>' + esc(v.w) + '</b><i>' + esc(v.cn) + '</i><em>' + (s === 2 ? '已掌握' : '学习中') + '</em></span>'; }).join('');
@@ -461,7 +471,7 @@
             return {
               text: r.res.text || '', score: r.res.score || 0, stars: r.res.stars || 0, skipped: !!r.res.skipped,
               miss: (r.res.mustMiss || []).map(function (k) { var i = U.keyInfo(k); return { k: i.label, cn: i.cn }; }),
-              sample: r.t.sample
+              sample: r.t.sample, sample2: r.t.sample2 || ''
             };
           })
         });
@@ -684,9 +694,23 @@
       }
     }
 
+    /* 空格键 = 录音开 / 关（输入框打字时不接管；开场页、反馈阶段不接管） */
+    function onSpace(e) {
+      if (e.code !== 'Space' && e.key !== ' ') return;
+      if (e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
+      var t = e.target;
+      if (t && (t.tagName === 'TEXTAREA' || t.tagName === 'INPUT' || t.isContentEditable)) return;
+      if (st.phase !== 'run' || st.kb) return;
+      if (!el.querySelector('#input-row')) return;
+      e.preventDefault();
+      if (e.repeat) return;
+      startMic();
+    }
+
     el.addEventListener('click', onClick);
     el.addEventListener('input', onInput);
     el.addEventListener('keydown', onKey);
+    window.addEventListener('keydown', onSpace);
 
     /* 进入：先显示开场页 */
     HYStore.setSetting('mode', st.mode);
@@ -698,6 +722,7 @@
       el.removeEventListener('click', onClick);
       el.removeEventListener('input', onInput);
       el.removeEventListener('keydown', onKey);
+      window.removeEventListener('keydown', onSpace);
     };
   };
 })();
