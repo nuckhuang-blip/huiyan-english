@@ -354,9 +354,18 @@ button.sw:hover, .sw[data-say]:hover { border-color: #9DC2A8; transform: transla
 .sw.ok { box-shadow: inset 0 0 0 2px #E0A422; }
 .sw em { font-style: normal; font-size: 10px; font-weight: 600; color: #E0A422; margin-top: 1px; }
 
-.intro-opts { display: grid; grid-template-columns: 1.1fr 1fr 1.3fr; gap: 16px; padding: 16px 0 4px; border-top: 1px dashed var(--line); margin-bottom: 16px; }
+.intro-opts { display: grid; grid-template-columns: 1.05fr 1.1fr 1fr 1.3fr; gap: 16px; padding: 16px 0 4px; border-top: 1px dashed var(--line); margin-bottom: 16px; }
+.voice-info { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; font-size: 12.5px; line-height: 1.5; color: var(--muted); margin: -6px 0 14px; }
+.voice-info b { color: var(--ink); font-weight: 700; }
+.vi-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: #B9B2A2; display: inline-block; }
+.vi-dot.ok { background: #2F7D4F; box-shadow: 0 0 0 3px rgba(47, 125, 79, .15); }
+.vi-dot.warn { background: #C98A1B; box-shadow: 0 0 0 3px rgba(201, 138, 27, .15); }
+.vi-dot.bad { background: var(--danger); }
+.vi-dot.wait { background: #B9B2A2; }
 .opt label { display: block; font-size: 11.5px; font-weight: 700; letter-spacing: .04em; color: var(--muted); margin-bottom: 7px; }
 .seg { display: flex; gap: 4px; background: #F2EFE7; border-radius: 12px; padding: 3px; flex-wrap: wrap; }
+.seg-voice { flex-wrap: nowrap; }
+.seg-voice .seg-btn { padding: 3px 4px; font-size: 12px; min-width: 0; flex: 1 1 0; }
 .seg-btn {
   flex: 1; min-height: 34px; padding: 3px 10px; border: none; border-radius: 9px; background: transparent;
   font-size: 12.5px; font-weight: 600; color: var(--muted); cursor: pointer; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; line-height: 1.25; white-space: nowrap;

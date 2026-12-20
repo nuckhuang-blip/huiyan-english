@@ -3,41 +3,94 @@
   var synth = window.speechSynthesis || null;
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
   var voices = [];
-  var chosen = null;
+  var chosenMap = {};
+  var speakSeq = 0;
 
-  var PREFER = ['google us english', 'aria', 'jenny', 'guy', 'samantha', 'ava', 'allison', 'natural', 'google uk english female', 'daniel', 'zira', 'david', 'mark'];
+  /* AI 声线：pitch 越低越低沉成熟；prefer 为优先声音名称片段（越靠前越优先），avoid 为回避 */
+  var PROFILES = {
+    yujie: {
+      label: '御姐音', gender: 'f', pitch: 0.84, rate: 0.96,
+      prefer: ['aria', 'sonia', 'ava', 'emma', 'michelle', 'google uk english female', 'google us english', 'libby', 'natasha', 'clara', 'samantha', 'karen', 'moira', 'tessa', 'victoria', 'fiona', 'allison', 'serena', 'kate', 'zoe'],
+      avoid: ['xiaoxiao', 'xiaoyi', 'zira', 'hazel', 'susan']
+    },
+    zhixing: {
+      label: '知性女声', gender: 'f', pitch: 0.97, rate: 1,
+      prefer: ['jenny', 'libby', 'emma', 'aria', 'ava', 'google us english', 'sonia', 'michelle', 'samantha', 'karen', 'zoe', 'victoria', 'fiona', 'zira'],
+      avoid: ['xiaoxiao', 'xiaoyi']
+    },
+    nansheng: {
+      label: '沉稳男声', gender: 'm', pitch: 0.9, rate: 0.97,
+      prefer: ['andrew', 'brian', 'guy', 'christopher', 'eric', 'steffan', 'ryan', 'thomas', 'david', 'mark', 'george', 'daniel', 'alex', 'google uk english male'],
+      avoid: []
+    },
+    neutral: {
+      label: '标准', gender: '', pitch: 1, rate: 1,
+      prefer: ['aria', 'jenny', 'ava', 'sonia', 'emma', 'google us english', 'google uk english female', 'libby', 'samantha', 'zira', 'guy', 'andrew', 'brian', 'david', 'mark'],
+      avoid: ['xiaoxiao', 'xiaoyi']
+    }
+  };
+  var FEMALE_RE = /(aria|jenny|sonia|libby|michelle|emma|ava|natasha|clara|samantha|karen|moira|tessa|victoria|fiona|allison|susan|zira|hazel|catherine|linda|heera|female|woman|nicky|joelle|serena|kate|martha|zoe|veena|katja|lekha|sara|nancy|amber|cora|elizabeth|monica|margaret|melina|google us english)/;
+  var MALE_RE = /(guy|andrew|brian|christopher|eric|roger|steffan|ryan|thomas|david|mark|george|james|daniel|alex|fred|aaron|eddy|reed|rocko|grandpa|senior|male|liam|chris|brandon|jacob|kevin|adam|tony|jason|tom|harry|oliver|noah|ethan)/;
+
+  function voiceGender(v) {
+    var n = (v.name || '').toLowerCase();
+    if (FEMALE_RE.test(n)) return 'f';
+    if (MALE_RE.test(n)) return 'm';
+    return '';
+  }
+  /* 神经网络 / 在线自然语音（Edge 的 Online (Natural)、macOS 的 Enhanced 等）远比本机 SAPI 自然 */
+  function isNatural(n) { return /natural|neural|online|premium|enhanced/.test(n); }
 
   function refreshVoices() {
     if (!synth) return [];
     try { voices = synth.getVoices() || []; } catch (e) { voices = []; }
-    if (voices.length) pickVoice(true);
+    if (voices.length) chosenMap = {};
     return voices;
   }
 
-  function scoreVoice(v) {
-    var s = 0, n = (v.name || '').toLowerCase(), l = (v.lang || '').toLowerCase();
-    if (l.indexOf('en-us') === 0) s += 6; else if (l.indexOf('en-gb') === 0) s += 4; else if (l.indexOf('en') === 0) s += 2; else return -99;
-    if (v.localService) s += 1;
-    for (var i = 0; i < PREFER.length; i++) { if (n.indexOf(PREFER[i]) >= 0) { s += 6 - i * 0.3; break; } }
-    if (n.indexOf('natural') >= 0) s += 5;
-    if (n.indexOf('google') >= 0) s += 3;
-    if (n.indexOf('microsoft') >= 0) s += 2;
+  function scoreVoice(v, prof) {
+    var n = (v.name || '').toLowerCase(), l = (v.lang || '').toLowerCase();
+    if (l.indexOf('en') !== 0) return -999;
+    var s = 0;
+    if (l.indexOf('en-us') === 0) s += 6; else if (l.indexOf('en-gb') === 0) s += 5; else s += 1;
+    if (isNatural(n)) s += 40;
+    else if (n.indexOf('google') >= 0) s += 16;
+    else if (!v.localService) s += 6;
+    if (v.localService && !isNatural(n) && n.indexOf('google') < 0) s -= 6; // 本机 SAPI 偏机械
+    var g = voiceGender(v);
+    if (prof.gender) {
+      if (g === prof.gender) s += 8;
+      else if (g && g !== prof.gender) return -999;
+      else s -= 6;
+    }
+    for (var i = 0; i < prof.prefer.length; i++) { if (n.indexOf(prof.prefer[i]) >= 0) { s += 26 - i * 1.2; break; } }
+    for (var k = 0; k < (prof.avoid || []).length; k++) { if (n.indexOf(prof.avoid[k]) >= 0) { s -= 40; break; } }
     return s;
   }
 
-  function pickVoice(force) {
-    if (chosen && !force) return chosen;
+  function pickVoice(force, profile) {
+    profile = PROFILES[profile] ? profile : 'neutral';
+    if (chosenMap[profile] && !force) return chosenMap[profile];
     var st = window.HYStore ? window.HYStore.settings : {};
     var want = st.voice;
-    var best = null, bestS = -1e9;
+    if (want) {
+      for (var j = 0; j < voices.length; j++) if (voices[j].voiceURI === want) { chosenMap[profile] = voices[j]; return voices[j]; }
+    }
+    var prof = PROFILES[profile];
+    var best = null, bestS = -1e9, any = null, anyS = -1e9;
     for (var i = 0; i < voices.length; i++) {
-      var v = voices[i];
-      if (want && v.voiceURI === want) { chosen = v; return v; }
-      var s = scoreVoice(v);
+      var v = voices[i], s = scoreVoice(v, prof);
+      if (s > anyS) { anyS = s; any = v; }
       if (s > bestS) { bestS = s; best = v; }
     }
-    chosen = best;
-    return best;
+    chosenMap[profile] = best || any || null;
+    return chosenMap[profile];
+  }
+
+  function voiceInfo(profile) {
+    var v = pickVoice(false, profile);
+    if (!v) return { name: '', natural: false, lang: '' };
+    return { name: v.name || '', natural: isNatural((v.name || '').toLowerCase()), lang: v.lang || '' };
   }
 
   if (synth) {
@@ -48,33 +101,68 @@
   }
 
   function stopSpeak() {
+    speakSeq++;
     if (!synth) return;
     try { synth.cancel(); } catch (e) { }
+  }
+
+  /* 按句子切开：逐句朗读、句间留一点停顿，比整段一口气念自然，也避免长句被浏览器截断 */
+  function splitSentences(text) {
+    var t = String(text || '').replace(/\s+/g, ' ').trim();
+    if (!t) return [];
+    var parts;
+    try { parts = t.split(/(?<=[.!?…])\s+(?=["'“‘(]?[A-Z0-9])/); } catch (e) { parts = [t]; }
+    var out = [];
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i].trim();
+      if (!p) continue;
+      if (out.length && out[out.length - 1].length < 14) out[out.length - 1] += ' ' + p;
+      else out.push(p);
+    }
+    return out;
   }
 
   function speak(text, opts) {
     opts = opts || {};
     if (!synth || !text) return Promise.resolve(false);
+    var profile = PROFILES[opts.profile] ? opts.profile : 'neutral';
+    var prof = PROFILES[profile];
     try { synth.cancel(); } catch (e) { }
-    return new Promise(function (resolve) {
-      var settled = false, guard = null;
-      function done(ok) { if (settled) return; settled = true; clearTimeout(guard); resolve(ok); }
-      setTimeout(function () {
+    var seq = ++speakSeq;
+    var sents = splitSentences(text);
+    if (!sents.length) return Promise.resolve(false);
+    var st = opts.rate || (window.HYStore ? window.HYStore.settings.rate : 1) || 1;
+    var rate = Math.max(0.5, Math.min(2, st * prof.rate));
+    var v = pickVoice(false, profile);
+    var lang = v && v.lang ? v.lang : 'en-US';
+
+    function one(s) {
+      return new Promise(function (resolve) {
+        if (seq !== speakSeq) { resolve(false); return; }
+        var settled = false, guard = null;
+        function done(ok) { if (settled) return; settled = true; clearTimeout(guard); resolve(ok); }
         try {
-          var u = new SpeechSynthesisUtterance(String(text));
-          var st = window.HYStore ? window.HYStore.settings : { rate: 1 };
-          var v = pickVoice();
-          if (v) { u.voice = v; u.lang = v.lang || 'en-US'; } else { u.lang = 'en-US'; }
-          u.rate = opts.rate || st.rate || 1;
-          u.pitch = 1; u.volume = 1;
+          var u = new SpeechSynthesisUtterance(s);
+          if (v) u.voice = v;
+          u.lang = lang;
+          u.rate = rate; u.pitch = prof.pitch; u.volume = 1;
           u.onend = function () { done(true); };
           u.onerror = function () { done(false); };
-          guard = setTimeout(function () { done(true); }, Math.max(9000, String(text).length * 120));
+          guard = setTimeout(function () { done(true); }, Math.max(8000, s.length * 150 / rate));
           try { if (synth.paused) synth.resume(); } catch (e) { }
           synth.speak(u);
         } catch (e) { done(false); }
-      }, 40);
+      });
+    }
+
+    var chain = Promise.resolve(true);
+    sents.forEach(function (s, i) {
+      chain = chain.then(function () {
+        if (seq !== speakSeq) return false;
+        return new Promise(function (res) { setTimeout(res, i === 0 ? 40 : 130); }).then(function () { return one(s); });
+      });
     });
+    return chain;
   }
 
   /* ---------------- 语音识别 ----------------
@@ -191,9 +279,11 @@
 
   window.HYSpeech = {
     tts: !!synth, stt: !!SR,
+    profiles: PROFILES,
     refreshVoices: refreshVoices,
     voices: function () { return voices; },
     pickVoice: pickVoice,
+    voiceInfo: voiceInfo,
     speak: speak, stopSpeak: stopSpeak,
     createSTT: createSTT,
     errorText: function (code) { return ERROR_TEXT[code] || ('语音识别出错（' + code + '），已切换为键盘输入。'); }

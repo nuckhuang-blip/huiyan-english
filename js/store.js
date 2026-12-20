@@ -5,7 +5,7 @@
     vocab: {},      // id -> { s: 0未学 / 1学习中 / 2已掌握, n: 练到次数, m: 答错次数 }
     sessions: [],   // 会议练习记录
     drills: [],     // 词汇训练记录
-    settings: { rate: 1, autoSpeak: true, showCn: false, hint: true, mode: 'guided', curWeek: 1, voice: '' },
+    settings: { rate: 1, autoSpeak: true, showCn: false, hint: true, mode: 'guided', curWeek: 1, voice: '', voiceProfile: 'yujie' },
     days: {}        // 'YYYY-MM-DD' -> { meeting, drill, words }
   };
 

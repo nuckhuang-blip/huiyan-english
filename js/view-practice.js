@@ -20,6 +20,7 @@
       rate: RATES.indexOf(S.rate) >= 0 ? S.rate : 1,
       autoSpeak: !!S.autoSpeak,
       showCn: !!S.showCn,
+      profile: (S.voiceProfile === 'zhixing' || S.voiceProfile === 'nansheng') ? S.voiceProfile : 'yujie',
       cur: 0, results: {}, listening: false, interim: '', kb: false, kbText: '', errMsg: '',
       startedAt: 0, saved: false
     };
@@ -37,8 +38,21 @@
     function scrollBottom() {
       if (refs.chat) refs.chat.scrollTop = refs.chat.scrollHeight;
     }
-    function speakText(text) {
-      HYSpeech.speak(text, { rate: st.rate });
+    function speakText(text, ai) {
+      HYSpeech.speak(text, ai ? { rate: st.rate, profile: st.profile } : { rate: st.rate });
+    }
+
+    function voiceInfoHtml() {
+      var p = HYSpeech.profiles[st.profile] || HYSpeech.profiles.yujie;
+      if (!HYSpeech.tts) return '<span class="vi-dot bad"></span>当前浏览器不支持朗读，AI 台词只显示文字。';
+      var info = HYSpeech.voiceInfo(st.profile);
+      if (!info.name) return '<span class="vi-dot wait"></span>正在加载本机语音…（' + p.label + '）';
+      if (info.natural) return '<span class="vi-dot ok"></span>AI 声线：<b>' + p.label + '</b> · ' + esc(info.name) + '（神经语音）';
+      return '<span class="vi-dot warn"></span>AI 声线：<b>' + p.label + '</b> · ' + esc(info.name) + '（基础语音，偏机械；用 <b>Edge</b> 打开可解锁自然神经语音）';
+    }
+    function refreshVoiceInfo() {
+      var vi = el.querySelector('#voice-info');
+      if (vi) vi.innerHTML = voiceInfoHtml();
     }
 
     /* ------------------------------------------------ 开场页 */
@@ -73,6 +87,12 @@
             '<button class="seg-btn' + (st.mode === 'guided' ? ' on' : '') + '" data-act="setmode" data-m="guided">引导模式<small>有提示句</small></button>' +
             '<button class="seg-btn' + (st.mode === 'challenge' ? ' on' : '') + '" data-act="setmode" data-m="challenge">挑战模式<small>无提示句</small></button>' +
           '</div></div>' +
+          '<div class="opt"><label>AI 声线</label><div class="seg seg-voice" role="group">' +
+            ['yujie', 'zhixing', 'nansheng'].map(function (k) {
+              var p = HYSpeech.profiles[k];
+              return '<button class="seg-btn slim' + (st.profile === k ? ' on' : '') + '" data-act="setvoice" data-v="' + k + '" title="' + esc(p.label) + '">' + esc(p.label) + '</button>';
+            }).join('') +
+          '</div></div>' +
           '<div class="opt"><label>AI 语速</label><div class="seg" role="group">' +
             [0.9, 1, 1.15].map(function (r) { return '<button class="seg-btn slim' + (st.rate === r ? ' on' : '') + '" data-act="setrate" data-r="' + r + '">' + rateLabel(r) + '</button>'; }).join('') +
           '</div></div>' +
@@ -82,6 +102,7 @@
             '<button class="seg-btn slim" data-act="testvoice">' + icon('play', 13) + ' 试听 AI 声音</button>' +
           '</div></div>' +
         '</div>' +
+        '<div class="voice-info" id="voice-info">' + voiceInfoHtml() + '</div>' +
 
         '<div class="intro-cta">' +
           '<button class="btn btn-primary btn-lg" data-act="start">' + icon('play', 16) + ' 开始会议</button>' +
@@ -164,7 +185,7 @@
         '<div class="msg-ava" style="--h:' + r.hue + '">' + esc(r.initial) + '</div>' +
         '<div class="msg-body">' +
           '<div class="msg-meta"><b>' + esc(r.name) + '</b><span>' + esc(r.role) + '</span>' +
-            '<button class="msg-act" data-say="' + esc(t.t) + '" title="重播这一句">' + icon('volume', 14) + '</button></div>' +
+            '<button class="msg-act" data-say="' + esc(t.t) + '" data-say-ai="1" title="重播这一句">' + icon('volume', 14) + '</button></div>' +
           '<div class="bubble">' + esc(t.t) + '</div>' +
           (t.cn ? '<div class="msg-cn">' + esc(t.cn) + '</div>' : '') +
         '</div>';
@@ -313,7 +334,7 @@
         }
         appendAi(t, st.cur);
         if (st.autoSpeak) {
-          HYSpeech.speak(t.t, { rate: st.rate });
+          HYSpeech.speak(t.t, { rate: st.rate, profile: st.profile });
         }
         st.cur++;
       }
@@ -545,6 +566,7 @@
     function mountIntro() {
       el.innerHTML = introHtml();
       st.phase = 'intro';
+      [250, 700, 1500].forEach(function (d) { setTimeout(function () { if (st.phase === 'intro') refreshVoiceInfo(); }, d); });
     }
 
     /* ------------------------------------------------ 事件 */
@@ -552,7 +574,7 @@
       var say = e.target.closest('[data-say]');
       if (say) {
         e.stopPropagation();
-        speakText(say.getAttribute('data-say'));
+        speakText(say.getAttribute('data-say'), say.hasAttribute('data-say-ai'));
         return;
       }
       var b = e.target.closest('[data-act]');
@@ -596,8 +618,17 @@
         if (!st.autoSpeak) HYSpeech.stopSpeak();
         return;
       }
+      if (act === 'setvoice') {
+        var pv = b.getAttribute('data-v');
+        st.profile = (pv === 'zhixing' || pv === 'nansheng') ? pv : 'yujie';
+        HYStore.setSetting('voiceProfile', st.profile);
+        el.querySelectorAll('[data-act="setvoice"]').forEach(function (x) { x.classList.toggle('on', x === b); });
+        refreshVoiceInfo();
+        HYSpeech.speak("Hi, thanks for making time today. Let's get started.", { rate: st.rate, profile: st.profile });
+        return;
+      }
       if (act === 'testvoice') {
-        HYSpeech.speak("Thanks for joining. Let's get started.", { rate: st.rate });
+        HYSpeech.speak("Thanks for joining. Let's get started. I'd like to walk you through the numbers first.", { rate: st.rate, profile: st.profile });
         return;
       }
       if (act === 'rate') {
