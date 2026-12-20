@@ -52,8 +52,12 @@ button, input, select, textarea { font-family: inherit; }
   position: fixed; inset: 0 auto 0 0; width: var(--side-w); z-index: 30;
   display: flex; flex-direction: column; padding: 26px 16px 18px;
   background: linear-gradient(180deg, #11301F 0%, #0C2417 100%);
-  color: #D8E4DA;
+  color: #D8E4DA; overflow-y: auto; overflow-x: hidden;
+  scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .18) transparent;
 }
+.sidebar::-webkit-scrollbar { width: 6px; }
+.sidebar::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, .16); border-radius: 99px; }
+.sidebar::-webkit-scrollbar-track { background: transparent; }
 .main { margin-left: var(--side-w); min-width: 0; }
 .view { max-width: 1120px; margin: 0 auto; padding: 30px 34px 72px; }
 
@@ -70,7 +74,7 @@ button, input, select, textarea { font-family: inherit; }
 }
 .nav-item:hover { background: rgba(255, 255, 255, .06); color: #fff; }
 .nav-item.on { background: #F6F3EC; color: #143321; font-weight: 700; }
-.side-foot { margin-top: auto; }
+.side-foot { margin-top: auto; padding-top: 18px; }
 .side-streak {
   display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 14px;
   background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .08);
@@ -935,6 +939,31 @@ button.sw:hover, .sw[data-say]:hover { border-color: #9DC2A8; transform: transla
 }
 @media (max-width: 420px) {
   .acc-sync-row { grid-template-columns: 1fr; }
+}
+
+/* 首页云同步入口条 */
+.cloud-strip { display: flex; align-items: center; gap: 10px; margin-top: 14px; padding: 10px 14px; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-sm); text-decoration: none; color: var(--ink); transition: border-color .15s, background .15s; }
+.cloud-strip:hover { border-color: #C9DCCB; background: #FCFDFB; }
+.cloud-strip .cs-ico { width: 32px; height: 32px; border-radius: 10px; background: var(--primary-soft); color: var(--primary); display: flex; align-items: center; justify-content: center; flex: none; }
+.cloud-strip .cs-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.cloud-strip b { font-size: 13px; color: var(--ink); }
+.cloud-strip small { font-size: 12px; color: var(--muted); }
+.cloud-strip .cs-go { display: inline-flex; align-items: center; gap: 2px; font-size: 12.5px; font-weight: 700; color: var(--primary); white-space: nowrap; }
+.cloud-strip.on .cs-ico { background: #E9F4EC; color: #1C6B43; }
+.cloud-strip.err .cs-ico { background: #FDECE7; color: #A8432B; }
+.cloud-strip.err b { color: #9B2C14; }
+
+/* 矮窗口：侧栏收紧，避免底部云同步与打卡块被裁掉 */
+@media (max-height: 720px) and (min-width: 961px) {
+  .sidebar { padding: 16px 14px 12px; }
+  .brand { margin-bottom: 14px; }
+  .brand-mark { width: 34px; height: 34px; }
+  .brand-text strong { font-size: 19px; }
+  .nav { gap: 2px; }
+  .nav-item { height: 36px; font-size: 13.5px; }
+  .side-foot { padding-top: 10px; }
+  .side-cloud { padding: 8px 10px; margin-bottom: 8px; }
+  .side-streak { padding: 9px 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

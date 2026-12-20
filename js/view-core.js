@@ -35,6 +35,29 @@
 
   var GROUP_LABEL = { internal: '内部会议', client: '客户沟通', ops: '异常与谈判', data: '数据与项目' };
 
+  /* 首页：云同步入口条（未登录引导开启，已登录显示同步状态） */
+  function cloudStrip() {
+    var c = window.HYCloud;
+    if (!c) return '';
+    if (!c.signedIn) {
+      var online = !c.isPublishedOrigin || c.isPublishedOrigin();
+      var tip = online ? '用 WorkBuddy 账号登录，换电脑、换浏览器也能接着练' : '在线上地址打开才能登录同步；本机进度不受影响';
+      return '<a class="cloud-strip" id="cloud-strip" href="#/account">' +
+        '<span class="cs-ico">' + icon('cloud', 17) + '</span>' +
+        '<span class="cs-txt"><b>开启云同步</b><small>' + esc(tip) + '</small></span>' +
+        '<span class="cs-go">去登录 ' + icon('chevronRight', 13) + '</span></a>';
+    }
+    var u = c.user || {};
+    var label = c.statusLabel ? c.statusLabel() : '已开启';
+    var err = c.status === 'error' ? ' err' : '';
+    return '<a class="cloud-strip on' + err + '" id="cloud-strip" href="#/account">' +
+      '<span class="cs-ico">' + icon('cloud', 17) + '</span>' +
+      '<span class="cs-txt"><b>云同步 · ' + esc(label) + '</b><small>' + esc(u.name || '已登录') + ' · 学习进度自动保存到云端</small></span>' +
+      '<span class="cs-go">查看 ' + icon('chevronRight', 13) + '</span></a>';
+  }
+
+  U.cloudStrip = cloudStrip;
+
   function statCell(iconName, num, unit, label, sub) {
     return '<div class="stat card">' +
       '<div class="stat-ico">' + icon(iconName, 18) + '</div>' +
@@ -102,6 +125,7 @@
     el.innerHTML =
       '<div class="home">' +
         '<div class="hero" id="hero">' + heroHtml() + '</div>' +
+        cloudStrip() +
         '<div class="stats">' +
           statCell('book', mastered, '<span class="of">/2000</span>', '已掌握词汇', '学习中 ' + HYStore.learningCount() + ' 个') +
           statCell('chat', sess.length, '<span class="of">场</span>', '已练会议', bestAll ? '最佳单场 ' + bestAll + ' 分' : '还没开始第一场') +

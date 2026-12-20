@@ -84,6 +84,18 @@
     if (window.HY && window.HY.app && typeof window.HY.app.refreshSide === 'function') {
       try { window.HY.app.refreshSide(); } catch (e) { }
     }
+    /* 首页云同步入口条随登录/同步状态刷新 */
+    if (window.HY && window.HY.util && typeof window.HY.util.cloudStrip === 'function') {
+      try {
+        var old = document.getElementById('cloud-strip');
+        if (old) {
+          var tmp = document.createElement('div');
+          tmp.innerHTML = window.HY.util.cloudStrip();
+          var nw = tmp.firstChild;
+          if (nw) old.parentNode.replaceChild(nw, old);
+        }
+      } catch (e) { }
+    }
   }
 
   function onChange(fn) {
