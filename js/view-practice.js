@@ -215,6 +215,36 @@
       return out;
     }
 
+    function missPanelHtml(t, res) {
+      var mm = res.mustMiss || [], nm = res.niceMiss || [];
+      if (!mm.length && !nm.length) {
+        return '<div class="fb-miss all"><span class="fm-ico ok">' + icon('check', 13) + '</span>' +
+          '<b>关键词全部说出来了</b><span class="fm-sub">必须词和加分表达都用上了</span></div>';
+      }
+      var out = '<div class="fb-miss">' +
+        '<div class="fm-head"><span class="fm-ico">!</span><b>你还没说出来的关键词</b><span class="fm-count">' + (mm.length + nm.length) + ' 个</span></div>';
+      if (mm.length) {
+        out += '<div class="fm-row"><span class="fm-tag must">必须说到 · 缺 ' + mm.length + ' 个</span>' +
+          mm.map(function (k) {
+            var i = U.keyInfo(k);
+            return '<span class="kchip must miss">✗ ' + esc(i.label) + '<i>' + esc(i.cn) + '</i></span>';
+          }).join('') + '</div>';
+      } else {
+        out += '<div class="fm-row"><span class="fm-tag ok">必须说到</span><span class="fm-ok">' + icon('check', 12) + ' 全部说到了</span></div>';
+      }
+      if (nm.length) {
+        out += '<div class="fm-row"><span class="fm-tag bonus">加分表达 · 缺 ' + nm.length + ' 个</span>' +
+          nm.map(function (k) {
+            var i = U.keyInfo(k);
+            return '<span class="kchip bonus miss">+ ' + esc(i.label) + '<i>' + esc(i.cn) + '</i></span>';
+          }).join('') + '</div>';
+      }
+      out += '<div class="fm-tip">' + (mm.length
+        ? '点下方「重说一次」，把上面这些词补进句子里再说一遍。'
+        : '必须词都到了。想更地道，可以点「重说一次」把加分表达也用上。') + '</div></div>';
+      return out;
+    }
+
     function sampleBlocks(t) {
       var out = '<div class="fb-sample"><div class="fs-head"><span>示范答案 ①</span><button class="msg-act" data-say="' + esc(t.sample) + '" title="听示范 ①">' + icon('volume', 14) + '</button></div>' +
         '<p>' + esc(t.sample) + '</p></div>';
@@ -238,7 +268,8 @@
           '<div class="fb-mid">' + U.stars(res.stars, 14) + '<div class="fb-verdict">' + esc(verdictFor(res.stars, res)) + '</div></div>' +
           '<div class="fb-stat">关键词 ' + res.mustHits.length + '/' + res.mustTotal + '<br>加分 ' + res.niceHits.length + '/' + res.niceTotal + '</div>' +
         '</div>' +
-        '<div class="fb-keys">' + keysHtml(t, res) + '</div>' +
+        missPanelHtml(t, res) +
+        '<div class="fb-keys"><span class="fk-label">全部关键词</span>' + keysHtml(t, res) + '</div>' +
         sampleBlocks(t) +
       '</div>';
     }
@@ -422,11 +453,20 @@
       var mm = Math.floor(secs / 60), ss = secs % 60;
       var verdict = sm.score >= 85 ? '可以上会了！关键词和表达都很到位。' : sm.score >= 70 ? '表现稳健，再刷一遍把漏掉的词补上就很好。' : sm.score >= 50 ? '基本能开口了，重点把标黄关键词练熟再来一次。' : '已经迈出第一步，先看示范跟读，再挑战一次。';
       var rowsHtml = sm.rows.map(function (r) {
-        var miss = r.res.mustMiss || [];
+        var miss = r.res.mustMiss || [], nmiss = r.res.niceMiss || [];
+        var missHtml = '';
+        if (!r.res.skipped) {
+          missHtml += miss.length
+            ? '<span class="rp-miss"><b>还没说出</b>' + miss.map(function (k) { var i = U.keyInfo(k); return '<em>' + esc(i.label) + '<small>' + esc(i.cn) + '</small></em>'; }).join('') + '</span>'
+            : '<span class="rp-ok">必须关键词全部命中</span>';
+          if (nmiss.length) {
+            missHtml += '<span class="rp-miss bonus"><b>加分没用上</b>' + nmiss.map(function (k) { var i = U.keyInfo(k); return '<em>' + esc(i.label) + '<small>' + esc(i.cn) + '</small></em>'; }).join('') + '</span>';
+          }
+        }
         return '<div class="rp-row">' +
           '<div class="rp-row-h"><span class="rp-row-n">第 ' + r.k + ' 轮</span>' +
             (r.res.skipped ? '<span class="hd-skip">看了示范</span>' : '<span class="rp-row-sc band-' + (r.res.score >= 85 ? 'a' : r.res.score >= 65 ? 'b' : 'c') + '">' + r.res.score + ' 分</span>') +
-            (miss.length ? '<span class="rp-miss">未用上：' + miss.map(function (k) { var i = U.keyInfo(k); return '<em>' + esc(i.label) + '<small>' + esc(i.cn) + '</small></em>'; }).join('') + '</span>' : (r.res.skipped ? '' : '<span class="rp-ok">关键词全部命中</span>')) +
+            missHtml +
           '</div>' +
           (r.res.text ? '<div class="rp-said">' + esc(r.res.text) + '</div>' : '') +
           '<details class="hd-sample"><summary>示范答案 ①</summary><p>' + esc(r.t.sample) + '</p><div class="fs-cn">' + esc(r.t.cn || '') + '</div></details>' +
