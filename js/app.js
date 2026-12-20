@@ -7,9 +7,10 @@
     { r: 'drill', label: '词汇训练', icon: 'bolt' },
     { r: 'phrases', label: '会议句型', icon: 'quote' },
     { r: 'plan', label: '8 周计划', icon: 'calendar' },
-    { r: 'history', label: '练习记录', icon: 'clock' }
+    { r: 'history', label: '练习记录', icon: 'clock' },
+    { r: 'account', label: '云同步', icon: 'cloud' }
   ];
-  var TABS = ['home', 'meetings', 'vocab', 'drill', 'phrases'];
+  var TABS = ['home', 'meetings', 'vocab', 'drill', 'phrases', 'account'];
   var views = window.HY.views = window.HY.views || {};
   var cleanup = null;
   var current = 'home';
@@ -47,7 +48,8 @@
     var foot = document.getElementById('side-foot');
     if (!foot) return;
     var st = HYStore.settings;
-    foot.innerHTML =
+    var cloud = (window.HYCloud && HYCloud.sideChip) ? HYCloud.sideChip() : '';
+    foot.innerHTML = cloud +
       '<div class="side-streak"><span class="flame">' + HY.util.icon('flame', 16) + '</span>' +
       '<div><b>连续打卡 ' + HYStore.streak() + ' 天</b><small>第 ' + st.curWeek + ' / 8 周 · 已掌握 ' + HYStore.masteredCount() + ' 词</small></div></div>';
   }

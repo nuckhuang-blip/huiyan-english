@@ -31,7 +31,9 @@
     trophy: '<path d="M8 4h8v5a4 4 0 0 1-8 0V4z"/><path d="M8 6H5v1.5A2.5 2.5 0 0 0 7.5 10M16 6h3v1.5A2.5 2.5 0 0 1 16.5 10"/><path d="M12 13v4M8.5 20h7M10 17h4v3h-4z"/>',
     menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
     users: '<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.2 2.7-5.5 6-5.5s6 2.3 6 5.5"/><path d="M16 5.2a3 3 0 0 1 0 5.6M17.5 14.8c2 .7 3.5 2.6 3.5 5.2"/>',
-    note: '<path d="M5 3.5h10l4 4V20.5H5V3.5z"/><path d="M15 3.5v4h4M8.5 12h7M8.5 15.5h5"/>'
+    note: '<path d="M5 3.5h10l4 4V20.5H5V3.5z"/><path d="M15 3.5v4h4M8.5 12h7M8.5 15.5h5"/>',
+    cloud: '<path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96 6 6 0 0 1 11.5 1.1A4 4 0 0 1 17.5 18.5H7z"/>',
+    user: '<circle cx="12" cy="8" r="3.6"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/>'
   };
 
   function icon(name, size) {

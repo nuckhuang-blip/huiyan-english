@@ -6,33 +6,48 @@
     sessions: [],   // 会议练习记录
     drills: [],     // 词汇训练记录
     settings: { rate: 1, autoSpeak: true, showCn: false, hint: true, mode: 'guided', curWeek: 1, voice: '', voiceProfile: 'yujie' },
-    days: {}        // 'YYYY-MM-DD' -> { meeting, drill, words }
+    days: {},       // 'YYYY-MM-DD' -> { meeting, drill, words }
+    meta: { updatedAt: 0 }  // 最近一次本机改动时间（用于云端合并时判断哪边的设置更新）
   };
 
   function clone(o) { return JSON.parse(JSON.stringify(o)); }
 
-  function load() {
+  function normalize(d) {
     var s = clone(DEFAULTS);
+    if (d && typeof d === 'object') {
+      s.vocab = d.vocab && typeof d.vocab === 'object' ? d.vocab : {};
+      s.sessions = Array.isArray(d.sessions) ? d.sessions : [];
+      s.drills = Array.isArray(d.drills) ? d.drills : [];
+      s.days = d.days && typeof d.days === 'object' ? d.days : {};
+      s.settings = Object.assign(s.settings, d.settings || {});
+      s.meta = Object.assign(s.meta, d.meta || {});
+    }
+    return s;
+  }
+
+  function load() {
     try {
       var raw = localStorage.getItem(KEY);
-      if (raw) {
-        var d = JSON.parse(raw);
-        if (d && typeof d === 'object') {
-          s.vocab = d.vocab || {};
-          s.sessions = d.sessions || [];
-          s.drills = d.drills || [];
-          s.days = d.days || {};
-          s.settings = Object.assign(s.settings, d.settings || {});
-        }
-      }
+      if (raw) return normalize(JSON.parse(raw));
     } catch (e) { /* 隐私模式或 file:// 限制时退回内存态 */ }
-    return s;
+    return normalize(null);
   }
 
   var state = load();
 
-  function save() {
+  function save(silent) {
+    if (!silent) state.meta.updatedAt = Date.now();
     try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { }
+    /* 已登录云服务时，任何本机改动都会触发一次防抖同步；未登录时 HYCloud 不做事 */
+    if (!silent && window.HYCloud && window.HYCloud.onLocalChange) {
+      try { window.HYCloud.onLocalChange(); } catch (e) { }
+    }
+  }
+
+  /* 云端合并/切换账号后整体替换本机状态（不触发上传，由云端同步流程负责写回） */
+  function replaceState(data) {
+    state = normalize(data);
+    save(true);
   }
 
   function pad(n) { return String(n).padStart(2, '0'); }
@@ -171,7 +186,7 @@
   window.HYStore = {
     get state() { return state; },
     get settings() { return state.settings; },
-    save: save, dayKey: dayKey, day: day,
+    save: save, replaceState: replaceState, dayKey: dayKey, day: day,
     vget: vget, vset: vset, toggleMastered: toggleMastered, setStatus: setStatus,
     hitPractice: hitPractice, drillAnswer: drillAnswer,
     addSession: addSession, addDrill: addDrill,
