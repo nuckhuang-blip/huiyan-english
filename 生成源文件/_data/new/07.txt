@@ -1,0 +1,157 @@
+booking space|n.|订舱位|We need to book space for next week's sailing.|b|booking-space
+waitlist|n.|候补名单|Could you put us on the waitlist for the Friday sailing?|b|booking-space
+rollover|n.|甩柜|The carrier told us about a rollover this morning.|b|booking-space
+rolled|adj.|被甩柜的|Three of our containers were rolled to the next vessel.|b|booking-space
+blank sailing|n.|停航|There is a blank sailing at the end of the month.|b|booking-space
+extra loader|n.|加班船|The carrier added an extra loader for peak season.|b|booking-space
+quota|n.|配额|Our weekly quota with this carrier is ten containers.|b|booking-space
+push for|phr.|争取|We need to push for more space this week.|b|booking-space
+routing|n.|路线安排|Maybe we can change the routing to Ningbo.|b|booking-space
+GRI|n.|综合费率上涨|The GRI will start on the first of next month.|b|booking-space
+PSS|n.|旺季附加费|The PSS is 200 dollars per container.|b|booking-space
+equipment shortage|n.|缺柜|Equipment shortage is a big problem this month.|b|booking-space
+inland|adj.|内陆的|We can move the cargo to an inland depot.|b|booking-space
+rail|n.|铁路|Rail to Chicago takes about twelve days.|b|booking-space
+booking desk|n.|订舱部；订舱柜台|Let me call the carrier's booking desk.|b|booking-space
+space release|n.|放舱|We are waiting for the space release from the carrier.|b|booking-space
+space confirmation|n.|舱位确认|Have you received the space confirmation?|b|booking-space
+booking request|n.|订舱申请|I sent the booking request this morning.|b|booking-space
+booking window|n.|订舱窗口期|The booking window opens two weeks before sailing.|b|booking-space
+weight limit|n.|限重|The road weight limit is 28 tons.|b|booking-space
+overweight|adj.|超重的|This container is overweight for the road.|b|booking-space
+premium|n./adj.|溢价；优先的|We paid a premium to secure the space.|b|booking-space
+split shipment|n.|分批装运|We can arrange a split shipment for part of the cargo.|b|booking-space
+carrier sales|n.|船公司销售|I'll call the carrier sales for help.|b|booking-space
+guaranteed space|n.|保证舱位|With a contract, we get guaranteed space.|b|booking-space
+congestion surcharge|n.|拥堵附加费|The congestion surcharge is 80 dollars per TEU.|b|booking-space
+rollover fee|n.|甩柜费|The carrier will not charge a rollover fee.|b|booking-space
+confirmed booking|n.|已确认订舱|We got a confirmed booking on the Tuesday vessel.|b|booking-space
+quarter end|n.|季末|Space gets tight at quarter end.|b|booking-space
+month end|n.|月末|Month end is always busy for bookings.|b|booking-space
+cargo rush|n.|出货高峰|The cargo rush starts after the holiday.|b|booking-space
+early booking|n.|提前订舱|Early booking is the best way to get space.|b|booking-space
+book ahead|phr.|提前预订|We should book ahead for the next two weeks.|b|booking-space
+plan ahead|phr.|提前规划|We need to plan ahead for the peak.|b|booking-space
+sales rep|n.|销售代表|Our sales rep at the carrier is very helpful.|b|booking-space
+hotline|n.|热线|I called the carrier hotline three times today.|b|booking-space
+unavailable|adj.|不可用的；没空的|The Tuesday sailing is unavailable now.|b|booking-space
+expedite|v.|加急处理|Could you expedite our booking request?|b|booking-space
+top priority|n.|最优先事项|This booking is our top priority today.|b|booking-space
+finalized|adj.|最终确定的|The space is finalized for Wednesday.|b|booking-space
+locked|adj.|锁定的|The rate is locked for this booking.|b|booking-space
+empty return|n.|还空柜|The empty return must be done within seven days.|b|booking-space
+vessel delay|n.|船期延误|The vessel delay added two days to the transit.|b|booking-space
+schedule change|n.|船期变动|There is a schedule change for next week's sailing.|b|booking-space
+port omission|n.|跳港|A port omission can add a week to the transit time.|b|booking-space
+sailing schedule|n.|船期表|Please send me the latest sailing schedule.|b|booking-space
+booking deadline|n.|订舱截止时间|The booking deadline is Thursday noon.|b|booking-space
+KPI|n.|关键绩效指标|Our KPI for this quarter is on-time delivery.|b|quarterly-review
+business review|n.|业务回顾|Let me start the quarterly business review.|b|quarterly-review
+fiscal year|n.|财年|Our fiscal year starts in April.|b|quarterly-review
+quarter on quarter|phr.|环比（季）|Quarter on quarter, revenue grew by six percent.|b|quarterly-review
+gross profit|n.|毛利|Our gross profit reached two million dollars.|b|quarterly-review
+net profit|n.|净利|Net profit is slightly below target.|b|quarterly-review
+profit margin|n.|利润率|The profit margin improved by two points.|b|quarterly-review
+operating cost|n.|运营成本|We reduced our operating cost by five percent.|b|quarterly-review
+cost saving|n.|成本节约|The new trucking contract brought a big cost saving.|b|quarterly-review
+revenue growth|n.|营收增长|Revenue growth is mainly from the Vietnam route.|b|quarterly-review
+full year|n.|全年|We expect a strong full year.|b|quarterly-review
+first half|n.|上半年|The first half was slower than expected.|b|quarterly-review
+second half|n.|下半年|We expect strong growth in the second half.|b|quarterly-review
+market share|n.|市场份额|Our market share in Thailand grew by three percent.|b|quarterly-review
+new client|n.|新客户|We signed eight new clients this quarter.|b|quarterly-review
+client retention|n.|客户留存|Client retention is above ninety percent.|b|quarterly-review
+win rate|n.|中标率|Our win rate on tenders is improving.|b|quarterly-review
+staff cost|n.|人力成本|Staff cost is under control.|b|quarterly-review
+productivity|n.|人均效率；生产力|Productivity per person went up by ten percent.|b|quarterly-review
+utilization|n.|利用率|Warehouse utilization reached ninety percent.|b|quarterly-review
+contribution|n.|贡献|The US West Coast route is our biggest contribution to profit.|b|quarterly-review
+strategic|adj.|战略性的|We need a strategic plan for the next quarter.|b|quarterly-review
+next quarter|n.|下季度|Our focus for next quarter is cost control.|b|quarterly-review
+key focus|n.|重点|Our key focus is to grow the North America business.|b|quarterly-review
+roadmap|n.|路线图|We have a clear roadmap for the next twelve months.|b|quarterly-review
+recommendation|n.|建议|My recommendation is to add one more team in Vietnam.|b|quarterly-review
+North America|n.|北美|North America is our largest market.|b|quarterly-review
+Southeast Asia|n.|东南亚|Southeast Asia is a fast-growing region for us.|b|quarterly-review
+inflation|n.|通胀|Inflation raised our trucking cost this year.|b|quarterly-review
+fuel price|n.|油价|Fuel price is higher than last quarter.|b|quarterly-review
+quarterly target|n.|季度目标|We hit our quarterly target ahead of time.|b|quarterly-review
+exceed target|phr.|超额完成|We exceeded the target by five percent.|b|quarterly-review
+double-digit|adj.|两位数的|We achieved double-digit growth in Southeast Asia.|b|quarterly-review
+under budget|phr.|低于预算|The warehouse project finished under budget.|b|quarterly-review
+momentum|n.|势头|We have good momentum in the US market.|b|quarterly-review
+sales target|n.|销售目标|The sales team beat their target again.|b|quarterly-review
+cost control|n.|成本控制|Cost control is our top priority next quarter.|b|quarterly-review
+automation|n.|自动化|Automation saved us two hours a day.|b|quarterly-review
+process improvement|n.|流程改进|The process improvement saved eight percent of cost.|b|quarterly-review
+profit target|n.|利润目标|We are ten percent below the profit target.|b|quarterly-review
+board meeting|n.|董事会会议|The board meeting is next Thursday.|b|quarterly-review
+executive summary|n.|执行摘要|Let me start with the executive summary.|b|quarterly-review
+key message|n.|核心信息|Our key message is steady growth.|b|quarterly-review
+customer satisfaction|n.|客户满意度|Customer satisfaction improved to 92 percent.|b|quarterly-review
+close the gap|phr.|缩小差距|We need to close the gap before year end.|b|quarterly-review
+turn around|phr.|扭转|We turned around the Vietnam office in one quarter.|b|quarterly-review
+break even|phr.|盈亏平衡|The new branch broke even in June.|b|quarterly-review
+roll out|phr.|推广|We rolled out the new system in three offices.|b|quarterly-review
+damage claim|n.|索赔|The client sent us a damage claim today.|b|claim-damage
+stain|n./v.|污渍；弄脏|There is an oil stain on five cartons.|b|claim-damage
+moldy|adj.|发霉的|Some bags were moldy on arrival.|b|claim-damage
+rust|n.|锈|The machine parts have rust on them.|b|claim-damage
+leak|v./n.|泄漏|One drum started to leak during unloading.|b|claim-damage
+surveyor|n.|验货师；公证行|The surveyor will visit the warehouse tomorrow.|b|claim-damage
+damage report|n.|货损报告|Please send us the damage report with photos.|b|claim-damage
+survey report|n.|公证报告|The survey report shows the cargo was damaged before loading.|b|claim-damage
+delivery receipt|n.|签收单|The driver got a signed delivery receipt.|b|claim-damage
+liability|n.|责任；赔偿责任|The carrier accepted liability for the damage.|b|claim-damage
+insurer|n.|保险公司|Our insurer needs the survey report.|b|claim-damage
+excess|n.|免赔额|The policy has a 500-dollar excess.|b|claim-damage
+deductible|n.|免赔额|The deductible is 200 dollars per claim.|b|claim-damage
+claim form|n.|索赔申请表|Please fill in the claim form.|b|claim-damage
+invoice value|n.|发票货值|The claim is based on the invoice value.|b|claim-damage
+repair cost|n.|维修费|The repair cost is 800 dollars.|b|claim-damage
+replacement cost|n.|重置成本|The replacement cost is higher than the repair cost.|b|claim-damage
+settle a claim|phr.|理赔|We hope to settle the claim within two weeks.|b|claim-damage
+reject a claim|phr.|拒赔|The insurer may reject the claim.|b|claim-damage
+repack|v.|重新包装|We need to repack the damaged cartons.|b|claim-damage
+replacement|n.|替换品|The factory will send a replacement next week.|b|claim-damage
+moisture|n.|湿气；水分|Moisture inside the container caused the damage.|b|claim-damage
+humidity|n.|湿度|High humidity can damage paper cartons.|b|claim-damage
+condensation|n.|冷凝水；结露|Container rain is caused by condensation.|b|claim-damage
+improper|adj.|不当的|Improper loading caused the damage.|b|claim-damage
+careless|adj.|粗心的|Careless handling at the dock caused the broken boxes.|b|claim-damage
+liability limit|n.|赔偿限额|The liability limit is set by the contract.|b|claim-damage
+declared value|n.|申报货值|The declared value is 20,000 dollars.|b|claim-damage
+claim amount|n.|索赔金额|The claim amount is 3,500 dollars.|b|claim-damage
+reassure|v.|安抚；让……放心|Let me reassure the client that we are on it.|b|claim-damage
+quality issue|n.|质量问题|This is a quality issue, not a transport issue.|b|claim-damage
+claim notice|n.|索赔通知|Please send a claim notice within seven days.|b|claim-damage
+time limit|n.|时限|There is a time limit for cargo claims.|b|claim-damage
+investigation|n.|调查|Our investigation shows the damage happened at the port.|b|claim-damage
+third party|n.|第三方|A third party may have caused the damage.|b|claim-damage
+claim letter|n.|索赔函|I'll draft a claim letter to the carrier.|b|claim-damage
+claim deadline|n.|索赔期限|The claim deadline is thirty days after delivery.|b|claim-damage
+in full|phr.|全额|The carrier agreed to pay in full.|b|claim-damage
+claim process|n.|索赔流程|Let me explain the claim process to you.|b|claim-damage
+claim reference|n.|索赔编号|Please quote your claim reference in all emails.|b|claim-damage
+joint inspection|n.|联合检验|We need a joint inspection with the consignee.|b|claim-damage
+on arrival|phr.|到货时|Five cartons were broken on arrival.|b|claim-damage
+in good condition|phr.|状况良好|The container arrived in good condition.|b|claim-damage
+claim against|phr.|向……索赔|We will claim against the carrier.|b|claim-damage
+file a claim|phr.|提出索赔|We will file a claim with the insurer this week.|b|claim-damage
+cargo owner|n.|货主|The cargo owner wants a full refund.|b|claim-damage
+video call|n.|视频通话|Let's have a short video call at four.|b|timezone-meeting
+follow-up email|n.|跟进邮件|I'll send a follow-up email after the meeting.|b|morning-checkin
+meeting notes|n.|会议记录|I'll share the meeting notes in the group chat.|b|morning-checkin
+on the phone|phr.|在通话中|I'm on the phone with the carrier now.|g|morning-checkin
+run late|phr.|迟到；延误|The vessel is running late by one day.|g|morning-checkin
+on my way|phr.|在路上；马上到|I'm on my way to the warehouse.|g|morning-checkin
+I'm afraid|phr.|恐怕|I'm afraid the space is already full.|g|ask-favor
+as usual|phr.|像往常一样|As usual, I'll send the report on Friday.|g|weekly-report
+so far|phr.|到目前为止|So far, everything is on schedule.|g|weekly-report
+at least|phr.|至少|We need at least two more days.|g|ask-favor
+a couple of|phr.|几个|I have a couple of questions about the invoice.|g|ask-favor
+take your time|phr.|别着急|Take your time, there is no rush.|g|ask-favor
+no rush|phr.|不着急|No rush, tomorrow is fine.|g|ask-favor
+as soon as|phr.|一……就……|I'll call you as soon as I get the update.|g|morning-checkin
+say hello|phr.|问好|Please say hello to your family for me.|g|small-talk
+take care|phr.|保重|Take care, and see you next week.|g|small-talk

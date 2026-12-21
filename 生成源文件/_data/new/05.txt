@@ -1,0 +1,132 @@
+workshop|n.|车间|The workshop is on the second floor.|b|factory-visit
+production line|n.|生产线|This is their main production line.|b|factory-visit
+machine|n.|机器|The machines are running at full speed.|g|factory-visit
+raw material|n.|原材料|The raw materials are stored in this area.|b|factory-visit
+daily output|n.|日产量|What is the daily output of this factory?|b|factory-visit
+operator|n.|操作工|The machine operator will show us the process.|b|factory-visit
+technician|n.|技术员|A technician checks the machines every morning.|b|factory-visit
+QC|n.|质检|QC checks every batch before packing.|b|factory-visit
+inspector|n.|检验员|The inspector will check ten samples.|b|factory-visit
+permit|n.|许可证|Does the factory have an export permit?|b|factory-visit
+mask|n.|口罩|Please wear a mask in the workshop.|g|factory-visit
+tidy|adj.|整洁的|The warehouse is very tidy.|g|factory-visit
+helmet|n.|安全帽|Please wear a helmet in the workshop.|g|factory-visit
+toll|n.|过路费|The toll from Shenzhen to the factory is about sixty yuan.|g|factory-visit
+traffic jam|n.|堵车|Sorry, we are late because of a traffic jam.|g|factory-visit
+plastic|n./adj.|塑料；塑料的|The parts are packed in plastic bags.|g|factory-visit
+metal|n.|金属|The frames are made of metal.|g|factory-visit
+wood|n.|木头|The pallets are made of wood.|g|factory-visit
+fumigation|n.|熏蒸|Wooden pallets need fumigation before export.|b|factory-visit
+automatic|adj.|自动的|The new machine is fully automatic.|g|factory-visit
+stable|adj.|稳定的|The quality is stable across all batches.|b|factory-visit
+overseas|adj./adv.|海外的|Most of their products are for overseas markets.|b|factory-visit
+site visit|n.|实地考察|Thank you for arranging this site visit.|b|factory-visit
+face to face|phr.|面对面|It's good to meet face to face.|g|factory-visit
+in person|phr.|亲自|I'd like to see the production line in person.|g|factory-visit
+factory floor|n.|车间现场|Let's go to the factory floor.|b|factory-visit
+production capacity|n.|产能|What is their monthly production capacity?|b|factory-visit
+delivery schedule|n.|交货排期|We checked the delivery schedule with the factory.|b|factory-visit
+production plan|n.|生产计划|The factory shared their production plan with us.|b|factory-visit
+assembly line|n.|流水线|The assembly line runs twenty hours a day.|b|factory-visit
+packing line|n.|包装线|This is the packing line for export orders.|b|factory-visit
+storage area|n.|存放区|The finished goods are in the storage area.|b|factory-visit
+finished goods|n.|成品|The finished goods are ready for pickup.|b|factory-visit
+spare parts|n.|备件|They keep spare parts for the machines.|b|factory-visit
+safety rules|n.|安全规定|Please follow the safety rules in the workshop.|b|factory-visit
+gift|n.|礼物|We prepared a small gift for the client.|g|factory-visit
+findings|n.|检查结果|Let me share our findings after the visit.|b|factory-visit
+defect rate|n.|不良率|What is the defect rate of this line?|b|factory-visit
+inspection report|n.|检验报告|Could you share the inspection report?|b|factory-visit
+sample room|n.|样品间|Let's look at the sample room first.|b|factory-visit
+showroom|n.|展厅|They have a showroom near the office.|b|factory-visit
+loading area|n.|装货区|The loading area is at the back of the factory.|b|factory-visit
+ID card|n.|身份证|Please bring your ID card for the factory entrance.|g|factory-visit
+distance|n.|距离|The distance from the hotel to the factory is one hour.|g|factory-visit
+kilometer|n.|公里|The factory is about fifty kilometers from the hotel.|g|factory-visit
+shift handover|n.|交接班|Let's start the shift handover now.|b|shift-handover
+handover note|n.|交接记录|I wrote everything in the handover note.|b|shift-handover
+open items|n.|未完成事项|These are the open items for your shift.|b|shift-handover
+in transit|phr.|在途|We have six shipments in transit.|b|shift-handover
+status update|n.|状态更新|Here is the status update for each shipment.|b|shift-handover
+customs hold|n.|海关扣货|The customs hold is still open.|b|shift-handover
+exam|n.|查验|The container is waiting for a customs exam.|b|shift-handover
+overseas agent|n.|海外代理|Our overseas agent will handle the destination charges.|b|shift-handover
+customs broker|n.|报关行|I'll call the customs broker after the shift.|b|shift-handover
+broker|n.|报关行；经纪人|The broker is waiting for our documents.|b|shift-handover
+overnight|adv./adj.|过夜的；一夜之间|The vessel moved overnight.|g|shift-handover
+team lead|n.|组长|The team lead will take over in the morning.|b|shift-handover
+shift change|n.|换班|Shift change is at ten o'clock.|b|shift-handover
+pass on|phr.|转交；传达|Please pass on this message to the day shift.|g|shift-handover
+deal with|phr.|处理|I'll deal with the customs hold tomorrow morning.|g|shift-handover
+look into|phr.|调查；了解|Can you look into the missing seal number?|g|shift-handover
+flag|v.|标记；提醒注意|I want to flag one urgent item.|b|shift-handover
+stuck|adj.|卡住的|The truck is stuck at the port gate.|g|shift-handover
+air waybill|n.|空运单|The air waybill number is on the top right.|b|shift-handover
+AWB|n.|空运单|Please send me the AWB copy.|b|shift-handover
+chargeable weight|n.|计费重量|The chargeable weight is 320 kilograms.|b|shift-handover
+volumetric weight|n.|体积重量|For air freight, we use volumetric weight.|b|shift-handover
+airline|n.|航空公司|The airline moved our cargo to the next flight.|b|shift-handover
+screening|n.|安检|The cargo is going through security screening.|b|shift-handover
+security check|n.|安检|Please allow two hours for the security check.|b|shift-handover
+dangerous goods|n.|危险品|Dangerous goods need a special declaration.|b|shift-handover
+perishable|adj.|易腐的|Perishable cargo needs a direct flight.|b|shift-handover
+courier|n.|快递员；快递|A courier picked up the documents this morning.|g|shift-handover
+lost|adj.|丢失的|One carton is lost at the transit warehouse.|b|shift-handover
+shift schedule|n.|排班表|The new shift schedule starts next Monday.|b|shift-handover
+on call|phr.|待命|I'm on call this weekend for urgent shipments.|b|shift-handover
+standby|n.|待命；备用|The backup driver is on standby.|b|shift-handover
+contact list|n.|联系清单|The contact list is at the top of the handover note.|b|shift-handover
+emergency contact|n.|紧急联系人|Please add the customer's emergency contact.|b|shift-handover
+key contact|n.|关键联系人|Who is the key contact at the destination?|b|shift-handover
+alert|v./n.|提醒；警报|Please alert the warehouse about the late arrival.|b|shift-handover
+heads-up|n.|提前告知|Thanks for the heads-up about the delay.|g|shift-handover
+in case|phr.|以防万一|Keep the file open in case the carrier calls.|g|shift-handover
+just in case|phr.|以防万一|I've noted everything just in case.|g|shift-handover
+on hold|phr.|暂缓；等待中|The booking is on hold until payment.|b|shift-handover
+hold up|phr.|耽搁|The rain held up the loading for an hour.|g|shift-handover
+set off|phr.|出发|The truck set off at six this morning.|g|shift-handover
+en route|phr.|在途中|The cargo is en route to Los Angeles.|b|shift-handover
+on the way|phr.|在路上|The truck is on the way to the warehouse.|g|shift-handover
+due to arrive|phr.|预计到达|The vessel is due to arrive on Friday.|b|shift-handover
+freight rate|n.|运价|Let me check the latest freight rate for you.|b|quote-inquiry
+local charges|n.|本地费用|The local charges are listed below.|b|quote-inquiry
+BAF|n.|燃油附加费|The BAF is twenty dollars per TEU.|b|quote-inquiry
+THC|n.|码头操作费|The THC at both ends is included.|b|quote-inquiry
+DOC fee|n.|文件费|The DOC fee is thirty dollars per B/L.|b|quote-inquiry
+CFS charge|n.|拼箱费|The CFS charge is five dollars per CBM.|b|quote-inquiry
+telex fee|n.|电放费|The telex fee is waived for this shipment.|b|quote-inquiry
+all in|phr.|全包价|Is this rate all in?|b|quote-inquiry
+validity|n.|有效期|The validity of this rate is fourteen days.|b|quote-inquiry
+expire|v.|到期|This rate will expire on Friday.|b|quote-inquiry
+subject to|phr.|取决于；以……为准|The rate is subject to space at the time of booking.|b|quote-inquiry
+direct sailing|n.|直达航次|We have a direct sailing every Wednesday.|b|quote-inquiry
+transshipment|n.|转运|This route needs one transshipment in Singapore.|b|quote-inquiry
+port to port|phr.|港到港|The port-to-port rate is cheaper.|b|quote-inquiry
+container type|n.|箱型|Which container type do you need, 20GP or 40HQ?|b|quote-inquiry
+20GP|n.|20尺普柜|The 20GP rate is 800 dollars.|b|quote-inquiry
+40HQ|n.|40尺高柜|A 40HQ can carry about 68 CBM.|b|quote-inquiry
+monthly volume|n.|月货量|What is your monthly volume?|b|quote-inquiry
+contract rate|n.|合约价|We can offer you a contract rate for six months.|b|quote-inquiry
+spot rate|n.|即期运价|The spot rate changes every week.|b|quote-inquiry
+market rate|n.|市场价|The market rate is going up this month.|b|quote-inquiry
+competitor|n.|竞争对手|Another forwarder offered them a lower rate.|b|quote-inquiry
+best rate|n.|最优惠运价|I'll try to get you the best rate.|b|quote-inquiry
+target price|n.|目标价|What is your target price?|b|quote-inquiry
+trucking|n.|拖车|Trucking to the warehouse is not included.|b|quote-inquiry
+customs clearance|n.|清关|Customs clearance is included in the DDP rate.|b|quote-inquiry
+slightly|adv.|稍微|The rate is slightly higher than last month.|g|quote-inquiry
+rate request|n.|询价|I received a rate request from a new client in Manila.|b|quote-inquiry
+feeder|n.|支线船|A feeder will carry the cargo to Bangkok.|b|quote-inquiry
+port congestion|n.|港口拥堵|Port congestion may add two days to the transit time.|b|quote-inquiry
+rate increase|n.|涨价|We heard about a rate increase next month.|b|quote-inquiry
+low season|n.|淡季|The low season is from March to June.|b|quote-inquiry
+peak season|n.|旺季|Peak season usually starts in August.|b|quote-inquiry
+Chinese New Year|n.|春节|Space is tight before Chinese New Year.|g|quote-inquiry
+hidden cost|n.|隐藏费用|There are no hidden costs in our quote.|b|quote-inquiry
+exclude|v.|不含|The rate excludes destination charges.|b|quote-inquiry
+destination charges|n.|目的港费用|Destination charges are paid by the consignee.|b|quote-inquiry
+origin charges|n.|起运港费用|Origin charges are included in our rate.|b|quote-inquiry
+attractive|adj.|有吸引力的|That sounds like an attractive rate.|b|quote-inquiry
+price list|n.|价目表|Please find our price list attached.|b|quote-inquiry
+minimum charge|n.|最低收费|There is a minimum charge for LCL cargo.|b|quote-inquiry
+both ends|phr.|起运港和目的港|The THC is charged at both ends.|b|quote-inquiry

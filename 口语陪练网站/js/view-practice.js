@@ -60,7 +60,7 @@
       return '<div class="intro-wrap"><div class="intro card">' +
         '<div class="intro-top">' +
           '<div class="intro-head">' +
-            '<div class="eyebrow">MEETING ' + sc.no + ' · ' + esc(GROUP(sc.group)) + ' · ' + U.levelLabel(sc.level) + '</div>' +
+            '<div class="eyebrow">SCENE ' + sc.no + ' · ' + esc(GROUP(sc.group)) + ' · ' + U.levelLabel(sc.level) + '</div>' +
             '<h1 class="intro-title">' + esc(sc.title) + '</h1>' +
             '<div class="intro-en">' + esc(sc.en) + '</div>' +
           '</div>' +
@@ -69,7 +69,7 @@
         '<p class="intro-bg">' + esc(sc.bg) + '</p>' +
 
         '<div class="intro-grid">' +
-          '<div class="intro-sec"><h4>' + icon('target', 15) + ' 会议目标</h4><ul class="goal-list">' + sc.goals.map(function (g) { return '<li>' + esc(g) + '</li>'; }).join('') + '</ul></div>' +
+          '<div class="intro-sec"><h4>' + icon('target', 15) + ' 本场目标</h4><ul class="goal-list">' + sc.goals.map(function (g) { return '<li>' + esc(g) + '</li>'; }).join('') + '</ul></div>' +
           '<div class="intro-sec"><h4>' + icon('users', 15) + ' 参会角色</h4><div class="role-list">' +
             sc.roles.map(function (r) {
               return '<div class="role-row">' + U.roleAvatar(r, 34) + '<div><b>' + esc(r.name) + (r.id === 'you' ? '<span class="you-tag">你</span>' : '') + '</b><small>' + esc(r.role) + '</small></div></div>';
@@ -105,20 +105,20 @@
         '<div class="voice-info" id="voice-info">' + voiceInfoHtml() + '</div>' +
 
         '<div class="intro-cta">' +
-          '<button class="btn btn-primary btn-lg" data-act="start">' + icon('play', 16) + ' 开始会议</button>' +
+          '<button class="btn btn-primary btn-lg" data-act="start">' + icon('play', 16) + ' 开始练习</button>' +
           '<button class="btn btn-ghost" data-act="exit">' + icon('arrowLeft', 15) + ' 返回列表</button>' +
           '<span class="intro-note">' + icon('info', 14) + (HYSpeech.stt ? '点击麦克风或按空格键开始说，再按一次结束；不方便开口时随时切换键盘输入' : '当前浏览器不支持语音识别，可用键盘输入作答（推荐 Edge / Chrome）') + '</span>' +
         '</div>' +
       '</div></div>';
     }
 
-    function GROUP(g) { return { internal: '内部会议', client: '客户沟通', ops: '异常与谈判', data: '数据与项目' }[g] || '会议'; }
+    function GROUP(g) { return { internal: '内部会议', client: '客户沟通', ops: '异常与谈判', data: '数据与项目', daily: '日常沟通', visit: '访客接待' }[g] || '场景'; }
 
     /* ------------------------------------------------ 练习界面骨架 */
     function runHtml() {
       return '<div class="practice' + (st.showCn ? ' show-cn' : '') + '">' +
         '<header class="pr-top">' +
-          '<button class="pr-back" data-act="exit" title="退出会议">' + icon('arrowLeft', 18) + '</button>' +
+          '<button class="pr-back" data-act="exit" title="退出练习">' + icon('arrowLeft', 18) + '</button>' +
           '<div class="pr-title"><b>' + esc(sc.title) + '</b><span>' + esc(sc.en) + '</span></div>' +
           '<div class="pr-progress"><div class="pr-dots" id="pr-dots"></div><span class="pr-count" id="pr-count"></span></div>' +
           '<div class="pr-tools">' +
@@ -343,7 +343,7 @@
 
     function renderPostDock(res, idx) {
       var last = isLastUserTurn(idx);
-      var nextLabel = last ? '完成会议 · 查看报告' : '下一句';
+      var nextLabel = last ? '完成练习 · 查看报告' : '下一句';
       var msg;
       if (res.skipped) msg = '本场已看示范 · 本轮不计分';
       else if (res.mustMiss.length === 0) msg = '必须的关键词全部命中' + (res.niceMiss.length ? '，还能再加 ' + res.niceMiss.length + ' 个加分表达' : '，加分表达也全中！');
@@ -477,9 +477,9 @@
       if (!usedWords) usedWords = '<span class="sb-tip">这一场没有命中关键词，重说一次试试。</span>';
       return '<div class="report card">' +
         '<div class="rp-top">' +
-          '<div class="rp-ring">' + U.ring(sm.score, 118, 10) + '<div class="ring-txt"><b>' + sm.score + '</b><small>会议总分</small></div></div>' +
+          '<div class="rp-ring">' + U.ring(sm.score, 118, 10) + '<div class="ring-txt"><b>' + sm.score + '</b><small>本场总分</small></div></div>' +
           '<div class="rp-main">' +
-            '<div class="eyebrow">MEETING REPORT · 会议报告</div>' +
+            '<div class="eyebrow">PRACTICE REPORT · 练习报告</div>' +
             '<h2>' + esc(sc.title) + '</h2>' +
             '<div class="rp-stars">' + U.stars(sm.stars, 17) + '<span>' + esc(verdict) + '</span></div>' +
             '<div class="rp-stats">' +
@@ -491,7 +491,7 @@
           '</div>' +
         '</div>' +
         '<div class="rp-sec"><h4>逐轮回顾</h4>' + rowsHtml + '</div>' +
-        '<div class="rp-sec"><h4>本次练到的词 <small>已自动记入 2000 词库进度</small></h4><div class="side-words">' + usedWords + '</div></div>' +
+        '<div class="rp-sec"><h4>本次练到的词 <small>已自动记入 3000 词库进度</small></h4><div class="side-words">' + usedWords + '</div></div>' +
         '<div class="rp-note">' + icon('lightbulb', 15) + '<span>建议：先听一遍自己的回答，再点「再练一次」。第二遍把模式切到「挑战模式」，不看提示句完整说下来，这一场才算真正拿下。</span></div>' +
       '</div>';
     }
@@ -633,7 +633,7 @@
 
       if (act === 'exit') {
         if (st.phase === 'run' && !st.saved && uTurns.some(function (x) { return st.results[x.i]; })) {
-          if (!window.confirm('会议还没结束，退出后本场进度不会保存。确定退出吗？')) return;
+          if (!window.confirm('练习还没结束，退出后本场进度不会保存。确定退出吗？')) return;
         }
         if (stt) stt.abort();
         HYSpeech.stopSpeak();

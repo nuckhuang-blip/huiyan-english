@@ -1,0 +1,134 @@
+loading|n.|装货|The loading will start at ten.|b|warehouse-tour
+unloading|n.|卸货|Unloading takes about two hours.|b|warehouse-tour
+loading dock|n.|装卸月台|The truck is waiting at the loading dock.|b|warehouse-tour
+forklift|n.|叉车|A forklift is moving the pallets now.|b|warehouse-tour
+pallet|n.|托盘|Each pallet has forty cartons.|b|warehouse-tour
+palletize|v.|打托|We can palletize the cartons for you.|b|warehouse-tour
+stack|v.|堆叠|Please do not stack the cartons too high.|b|warehouse-tour
+stuff|v.|装柜|We will stuff the container this afternoon.|b|warehouse-tour
+devan|v.|拆柜|We need to devan the container at the warehouse.|b|warehouse-tour
+lashing|n.|绑扎|Check the lashing before the truck leaves.|b|warehouse-tour
+strap|n.|绑带|Use two straps to fix the pallets.|b|warehouse-tour
+wrap|v.|包裹；缠绕|Please wrap the pallets before loading.|b|warehouse-tour
+shrink wrap|n.|缠绕膜|We need more shrink wrap for the cargo.|b|warehouse-tour
+tape|n.|胶带|Use tape to close each carton.|g|warehouse-tour
+barcode|n.|条形码|Please scan the barcode on each carton.|b|warehouse-tour
+seal|n.|封条|The seal number must match the B/L.|b|warehouse-tour
+empty container|n.|空柜|The empty container will arrive at eight.|b|warehouse-tour
+gate|n.|闸口；大门|The driver is waiting at gate two.|b|warehouse-tour
+gate in|phr.|进闸|The truck will gate in before ten.|b|warehouse-tour
+yard|n.|堆场|The empty container is in the yard.|b|warehouse-tour
+depot|n.|堆场；车场|Please return the empty to the depot.|b|warehouse-tour
+truck|n.|卡车|The truck will leave the warehouse at four.|g|warehouse-tour
+trailer|n.|拖车；挂车|The trailer is already at the loading dock.|b|warehouse-tour
+chassis|n.|拖车底盘|The truck needs a chassis for the container.|b|warehouse-tour
+haulage|n.|拖车运输|Haulage from the port to the warehouse takes two hours.|b|warehouse-tour
+crane|n.|吊机|The crane will finish loading by noon.|b|warehouse-tour
+berth|n.|泊位|The vessel is now at berth five.|b|warehouse-tour
+quay|n.|码头|The crane is working on the quay.|b|warehouse-tour
+safety vest|n.|反光背心|Please put on a safety vest first.|b|warehouse-tour
+gloves|n.|手套|Put on gloves before you touch the cargo.|g|warehouse-tour
+fire exit|n.|消防通道|Do not block the fire exit.|b|warehouse-tour
+first aid|n.|急救|The first aid box is on the wall.|g|warehouse-tour
+inspect|v.|检查|Let's inspect the cartons before loading.|b|warehouse-tour
+damaged|adj.|破损的|Two cartons were damaged in the truck.|b|warehouse-tour
+wet|adj.|湿的|The cartons are wet, so we rejected them.|g|warehouse-tour
+torn|adj.|撕破的|One bag was torn during unloading.|g|warehouse-tour
+crushed|adj.|压坏的|Three boxes were crushed at the bottom.|g|warehouse-tour
+photo|n.|照片|Please take a photo of the damaged carton.|g|warehouse-tour
+rack|n.|货架|The goods are on the third rack.|g|warehouse-tour
+shelf|n.|架子|Put the spare parts on this shelf.|g|warehouse-tour
+packing|n.|包装|The packing looks strong enough.|b|warehouse-tour
+reefer|n.|冷藏柜|A reefer keeps the temperature low.|b|warehouse-tour
+cold chain|n.|冷链|Cold chain cargo needs special handling.|b|warehouse-tour
+frozen|adj.|冷冻的|The frozen food must stay at minus eighteen degrees.|g|warehouse-tour
+loading plan|n.|装柜方案|Let me show you the loading plan.|b|warehouse-tour
+pardon|int.|请再说一遍|Pardon? Could you say that again?|g|clarify-call
+say again|phr.|再说一遍|Sorry, could you say that again?|g|clarify-call
+speak up|phr.|大声点说|Could you speak up a little? The line is bad.|g|clarify-call
+signal|n.|信号|The signal is weak on my side.|g|clarify-call
+loud|adj.|大声的|You sound loud and clear now.|g|clarify-call
+slowly|adv.|慢慢地|Could you speak more slowly, please?|g|clarify-call
+accent|n.|口音|I like your accent, but please slow down a bit.|g|clarify-call
+spell|v.|拼写|Could you spell the name for me?|g|clarify-call
+digit|n.|数字位|Could you read the number digit by digit?|g|clarify-call
+put through|phr.|转接|Could you put me through to the operations team?|g|clarify-call
+speak to|phr.|和……通话|May I speak to Mai, please?|g|clarify-call
+speaking|phr.|我就是（电话用语）|Speaking. How can I help you?|g|clarify-call
+this is|phr.|我是（电话用语）|Hi Mai, this is Tom from Shenzhen.|g|clarify-call
+calling about|phr.|打电话是为了|I'm calling about the email you sent yesterday.|b|clarify-call
+regarding|prep.|关于|I'm calling regarding the booking number.|b|clarify-call
+refer to|phr.|指的是|What does "CFS" refer to in this email?|b|clarify-call
+attached|adj.|附上的|The file attached to your email is unreadable.|b|clarify-call
+mismatch|n.|不一致|There is a mismatch between the invoice and the PO.|b|clarify-call
+inconsistent|adj.|不一致的|The dates are inconsistent in the two files.|b|clarify-call
+out of date|phr.|过期；过时|This rate is out of date.|b|clarify-call
+spam|n.|垃圾邮件|The quotation landed in my spam folder.|g|clarify-call
+tab|n.|标签页|Please look at the second tab.|g|clarify-call
+check with|phr.|和……核实|Let me check with the warehouse and call you back.|b|clarify-call
+get back to you|phr.|回复你|I'll get back to you within ten minutes.|b|clarify-call
+misunderstand|v.|误解|Maybe I misunderstood your question.|g|clarify-call
+misunderstanding|n.|误会|I think there is a small misunderstanding.|g|clarify-call
+make sure|phr.|确保|Let me make sure I got it right.|g|clarify-call
+I see|phr.|我明白了|I see, so the total is before tax.|g|clarify-call
+absolutely|adv.|完全正确；当然|Absolutely, that's the correct number.|g|clarify-call
+read back|phr.|复述核对|Let me read back the numbers to you.|b|clarify-call
+go over|phr.|过一遍|Can we go over the details together?|b|clarify-call
+walk through|phr.|逐步讲解|Let me walk you through the figures.|b|clarify-call
+point out|phr.|指出|I'd like to point out one error.|g|clarify-call
+hang up|phr.|挂电话|Please don't hang up.|g|clarify-call
+cut off|phr.|断线|Sorry, we got cut off.|g|clarify-call
+break up|phr.|声音断续|Your voice is breaking up.|g|clarify-call
+loud and clear|phr.|清楚响亮|You're loud and clear now.|g|clarify-call
+on speaker|phr.|开免提|You are on speaker now.|g|clarify-call
+background noise|n.|背景噪音|Sorry, there is background noise here.|g|clarify-call
+wait a second|phr.|等一下|Wait a second, I'll open the file.|g|clarify-call
+one moment|phr.|稍等片刻|One moment, please.|g|clarify-call
+soft copy|n.|电子版|Please send me a soft copy.|b|clarify-call
+hard copy|n.|纸质版|Do you need a hard copy?|b|clarify-call
+voicemail|n.|语音信箱|I left a voicemail on your office phone.|g|clarify-call
+dial|v.|拨号|Let me dial the number again.|g|clarify-call
+wrong number|n.|打错的号码|Sorry, I think I have the wrong number.|g|clarify-call
+booking confirmation|n.|订舱确认|I'll send you the booking confirmation today.|b|order-confirm
+shipping order|n.|订舱单；装货单|The shipping order will come from the carrier tomorrow.|b|order-confirm
+S/O|n.|订舱单|Please check the S/O from the carrier.|b|order-confirm
+voyage|n.|航次|The vessel and voyage are updated on the S/O.|b|order-confirm
+closing time|n.|截关时间|The closing time is Wednesday noon.|b|order-confirm
+VGM|n.|核实总重|Please submit the VGM before the cutoff.|b|order-confirm
+telex release|n.|电放|We can arrange telex release after payment.|b|order-confirm
+original B/L|n.|正本提单|Do you need the original B/L?|b|order-confirm
+surrender|v.|电放；交出|We will surrender the B/L after payment.|b|order-confirm
+notify party|n.|通知人|Please confirm the notify party.|b|order-confirm
+description of goods|n.|品名|The description of goods should match the invoice.|b|order-confirm
+amendment|n.|改单|We need an amendment to the B/L.|b|order-confirm
+draft check|n.|草稿核对|Please do a draft check before noon.|b|order-confirm
+co-loader|n.|同行；拼箱合作方|The co-loader confirmed our space.|b|order-confirm
+booking note|n.|订舱委托书|Please send us the booking note today.|b|order-confirm
+cargo details|n.|货物信息|Check the cargo details on the draft.|b|order-confirm
+measurement|n.|体积尺寸|The measurement is twenty-five CBM.|b|order-confirm
+packages|n.|件数|The invoice shows 500 packages.|b|order-confirm
+notify|v.|通知|Please notify us before the vessel sails.|b|order-confirm
+arrival notice|n.|到货通知|The agent will send an arrival notice to the consignee.|b|order-confirm
+delivery order|n.|提货单|The consignee needs a delivery order to pick up the cargo.|b|order-confirm
+packing list|n.|装箱单|Please send the packing list with the invoice.|b|order-confirm
+commercial invoice|n.|商业发票|The commercial invoice must match the B/L.|b|order-confirm
+certificate of origin|n.|原产地证|Do you need a certificate of origin?|b|order-confirm
+docs|n.|单据|Please send all the docs to me by email.|b|order-confirm
+paperwork|n.|文书工作；单据|I'll finish the paperwork this afternoon.|b|order-confirm
+issue date|n.|签发日期|What is the issue date of the B/L?|b|order-confirm
+on board|phr.|已装船|The B/L must show "on board".|b|order-confirm
+freight collect|phr.|运费到付|Is it freight prepaid or freight collect?|b|order-confirm
+freight prepaid|phr.|运费预付|The B/L should show freight prepaid.|b|order-confirm
+free time|n.|免用箱期|How many days of free time do we have at the destination?|b|order-confirm
+EIR|n.|设备交接单|The driver will get the EIR at the gate.|b|order-confirm
+empty pickup|n.|提空柜|The empty pickup is scheduled for Monday.|b|order-confirm
+BL draft|n.|提单草稿|Please check the BL draft carefully.|b|order-confirm
+confirm with|phr.|与……确认|Let me confirm with the carrier first.|b|order-confirm
+in order|phr.|无误；正常|Everything is in order.|g|order-confirm
+updated|adj.|更新后的|Please send me the updated draft.|b|order-confirm
+before departure|phr.|开船前|We must finish the VGM before departure.|b|order-confirm
+before sailing|phr.|开航前|Please confirm the draft before sailing.|b|order-confirm
+shipping line|n.|船公司|The shipping line changed the sailing schedule.|b|order-confirm
+sailing|n.|航次；开航|The next sailing is on Friday.|b|order-confirm
+cutoff time|n.|截止时间|The cutoff time for SI is Tuesday.|b|order-confirm
+confirm receipt|phr.|确认收到|Please confirm receipt of the draft.|b|order-confirm

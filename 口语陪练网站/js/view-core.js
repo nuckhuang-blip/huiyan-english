@@ -33,7 +33,7 @@
     });
   };
 
-  var GROUP_LABEL = { internal: '内部会议', client: '客户沟通', ops: '异常与谈判', data: '数据与项目' };
+  var GROUP_LABEL = { internal: '内部会议', client: '客户沟通', ops: '异常与谈判', data: '数据与项目', daily: '日常沟通', visit: '访客接待' };
 
   /* 首页：云同步入口条（未登录引导开启，已登录显示同步状态） */
   function cloudStrip() {
@@ -88,7 +88,7 @@
       var sc = curSc;
       var uTurns = U.scenUserCount(sc);
       return '<div class="hero-l">' +
-        '<div class="eyebrow">TODAY · 今日会议</div>' +
+        '<div class="eyebrow">TODAY · 今日场景</div>' +
         '<h1 class="hero-title">' + esc(sc.title) + '</h1>' +
         '<div class="hero-en">' + esc(sc.en) + '</div>' +
         '<p class="hero-desc">' + esc(sc.bg) + '</p>' +
@@ -99,7 +99,7 @@
           '<span class="glass-chip">难度 · ' + U.levelLabel(sc.level) + '</span>' +
         '</div>' +
         '<div class="hero-cta">' +
-          '<a class="btn btn-cream" href="#/meeting/' + sc.id + '">' + icon('play', 15) + ' 开始这场会议</a>' +
+          '<a class="btn btn-cream" href="#/meeting/' + sc.id + '">' + icon('play', 15) + ' 开始这场练习</a>' +
           '<button class="btn btn-glass" data-act="another">' + icon('refresh', 15) + ' 换一个</button>' +
         '</div>' +
       '</div>' +
@@ -110,7 +110,7 @@
         '</div>' +
         '<div class="today-list">' +
           '<a class="task' + (tasks.drill ? ' on' : '') + '" href="#/drill"><span class="tk">' + icon(tasks.drill ? 'check' : 'bolt', 14) + '</span><span>学 10 个新词</span><small>约 3 分钟</small></a>' +
-          '<a class="task' + (tasks.meeting ? ' on' : '') + '" href="#/meeting/' + sc.id + '"><span class="tk">' + icon(tasks.meeting ? 'check' : 'chat', 14) + '</span><span>开口练 1 场会议</span><small>约 ' + sc.minutes + ' 分钟</small></a>' +
+          '<a class="task' + (tasks.meeting ? ' on' : '') + '" href="#/meeting/' + sc.id + '"><span class="tk">' + icon(tasks.meeting ? 'check' : 'chat', 14) + '</span><span>开口练 1 场场景</span><small>约 ' + sc.minutes + ' 分钟</small></a>' +
           '<a class="task' + (tasks.review ? ' on' : '') + '" href="#/drill/due"><span class="tk">' + icon(tasks.review ? 'check' : 'refresh', 14) + '</span><span>复盘 5 个生词</span><small>约 2 分钟</small></a>' +
         '</div>' +
       '</div>';
@@ -127,9 +127,9 @@
         '<div class="hero" id="hero">' + heroHtml() + '</div>' +
         cloudStrip() +
         '<div class="stats">' +
-          statCell('book', mastered, '<span class="of">/2000</span>', '已掌握词汇', '学习中 ' + HYStore.learningCount() + ' 个') +
-          statCell('chat', sess.length, '<span class="of">场</span>', '已练会议', bestAll ? '最佳单场 ' + bestAll + ' 分' : '还没开始第一场') +
-          statCell('target', avg || '—', avg ? '<span class="of">分</span>' : '', '平均得分', sess.length ? '按全部练习记录计算' : '完成会议后自动统计') +
+          statCell('book', mastered, '<span class="of">/' + (window.HY_VOCAB || []).length + '</span>', '已掌握词汇', '学习中 ' + HYStore.learningCount() + ' 个') +
+          statCell('chat', sess.length, '<span class="of">场</span>', '已练场景', bestAll ? '最佳单场 ' + bestAll + ' 分' : '还没开始第一场') +
+          statCell('target', avg || '—', avg ? '<span class="of">分</span>' : '', '平均得分', sess.length ? '按全部练习记录计算' : '完成练习后自动统计') +
           statCell('flame', streak, '<span class="of">天</span>', '连续打卡', streak ? '保持住，今天别断' : '今天练一场就开始了') +
         '</div>' +
         '<div class="home-grid">' +
@@ -150,7 +150,7 @@
                 '<span class="ri-main"><b>' + esc(s.title) + '</b><small>' + U.fmtWhen(s.ts) + ' · ' + s.turns.length + ' 轮 · 关键词 ' + s.hits + '/' + s.total + '</small></span>' +
                 U.stars(s.stars, 12) + '</a>';
             }).join('') + '</div>'
-              : '<div class="empty-mini"><div class="em-ico">' + icon('mic', 22) + '</div><b>还没有练习记录</b><p>选一场会议，开口说第一句，评分和复盘会出现在这里。</p><a class="btn btn-primary btn-sm" href="#/meetings">去选一场会议</a></div>') +
+              : '<div class="empty-mini"><div class="em-ico">' + icon('mic', 22) + '</div><b>还没有练习记录</b><p>选一个场景，开口说第一句，评分和复盘会出现在这里。</p><a class="btn btn-primary btn-sm" href="#/meetings">去选一个场景</a></div>') +
           '</section>' +
         '</div>' +
       '</div>';
@@ -183,7 +183,7 @@
       var you = sc.roles.filter(function (r) { return r.id === 'you'; })[0];
       var ai = sc.roles.filter(function (r) { return r.id !== 'you'; });
       return '<article class="sc-card card" data-group="' + sc.group + '" data-go="' + sc.id + '" tabindex="0" role="button">' +
-        '<div class="sc-top"><span class="sc-no">MEETING ' + sc.no + '</span><span class="sc-badge">' + esc(sc.category) + '</span>' +
+        '<div class="sc-top"><span class="sc-no">SCENE ' + sc.no + '</span><span class="sc-badge">' + esc(sc.category) + '</span>' +
           '<span class="sc-lvl">L' + sc.level + ' · ' + U.levelLabel(sc.level) + '</span>' + (best ? '<span class="sc-best">' + icon('trophy', 13) + ' 最佳 ' + best + '</span>' : '') + '</div>' +
         '<div><h3 class="sc-title">' + esc(sc.title) + '</h3><div class="sc-en">' + esc(sc.en) + '</div></div>' +
         '<p class="sc-bg">' + esc(sc.bg) + '</p>' +
@@ -203,10 +203,10 @@
     }
 
     el.innerHTML =
-      '<header class="page-head"><div><div class="eyebrow">ROLEPLAY · 会议模拟</div><h1 class="page-title">把会议开成英文</h1>' +
-        '<p class="page-sub">选一场会议，你扮演其中一个角色，对手戏由 AI 用语音演出来。你说英文，系统实时标出命中的关键词并打分。</p></div></header>' +
+      '<header class="page-head"><div><div class="eyebrow">ROLEPLAY · 场景模拟</div><h1 class="page-title">把工作场景说成英文</h1>' +
+        '<p class="page-sub">30 个接地气的货代工作场景：开会、接机、带客户看仓库、日常跟进、交接任务、接单报价……你扮演其中一个角色，对手戏由 AI 用语音演出来。</p></div></header>' +
       '<div class="filters">' +
-        ['all', 'internal', 'client', 'ops', 'data'].map(function (g) {
+        ['all', 'internal', 'client', 'ops', 'data', 'daily', 'visit'].map(function (g) {
           return '<button class="fchip' + (g === mFilter ? ' on' : '') + '" data-f="' + g + '">' + (g === 'all' ? '全部' : GROUP_LABEL[g]) + ' <i>' + (counts[g] || 0) + '</i></button>';
         }).join('') +
       '</div>' +
@@ -283,7 +283,7 @@
       return '<section class="wk-card card' + (p.wk === cur ? ' cur' : '') + '">' +
         '<div class="wk-left"><div class="wk-badge">W' + p.wk + '</div>' + (p.wk === cur ? '<div class="wk-cur">当前周</div>' : '') + '</div>' +
         '<div class="wk-body">' +
-          '<div class="wk-head"><h3>' + esc(p.theme) + '</h3><span class="wk-tag">' + esc(p.tag) + '</span><span class="wk-range">词表 ' + p.range + ' · 250 词 · 每天约 36 个</span></div>' +
+          '<div class="wk-head"><h3>' + esc(p.theme) + '</h3><span class="wk-tag">' + esc(p.tag) + '</span><span class="wk-range">词表 ' + p.range + ' · ' + ws.total + ' 词 · 每天约 ' + Math.round((ws.total || 375) / 7) + ' 个</span></div>' +
           '<p class="wk-focus">' + esc(p.focus) + '</p>' +
           '<div class="wc-words">' + p.words.slice(0, 10).map(function (w) {
             var e = U.byWord[w.toLowerCase()];
@@ -297,10 +297,10 @@
       '</section>';
     }
     el.innerHTML =
-      '<header class="page-head"><div><div class="eyebrow">8-WEEK PLAN · 学习计划</div><h1 class="page-title">八周，把 2000 词变成会议里的嘴替</h1>' +
-        '<p class="page-sub">按总表序号每 250 词一周：先过词，再用当周的词完成口语输出任务。点词可以听发音。</p></div></header>' +
+      '<header class="page-head"><div><div class="eyebrow">8-WEEK PLAN · 学习计划</div><h1 class="page-title">八周，把 3000 词练成开口的底气</h1>' +
+        '<p class="page-sub">每周 375 词（原 250 词 + 新增 125 个货代职场词）：先过词，再用当周的词完成口语输出任务。点词可以听发音。</p></div></header>' +
       '<div class="plan-list">' + HY_PLAN.map(wkHtml).join('') + '</div>' +
-      '<p class="plan-note">' + icon('info', 14) + ' 周次按总表序号（字母顺序）每 250 词一段划分；「本周重点」中的词全部取自本周词表。设为当前周后，首页和词汇训练都会以该周为重点。</p>';
+      '<p class="plan-note">' + icon('info', 14) + ' 每周包含原词表 250 词（按字母顺序分段）和 125 个新增货代职场词（2001–3000 号）；「本周重点」中的词全部取自本周词表。设为当前周后，首页和词汇训练都会以该周为重点。</p>';
 
     U.bindSay(el);
     el.addEventListener('click', function (e) {
@@ -342,12 +342,12 @@
       '</div>';
     }
     var sessList = sess.length ? sess.map(sessHtml).join('') :
-      '<div class="empty-mini card card-pad"><div class="em-ico">' + icon('mic', 24) + '</div><b>还没有会议练习记录</b><p>完成一场会议后，这里会保存每一轮的回答、关键词命中情况和示范答案，方便二刷对比。</p><a class="btn btn-primary btn-sm" href="#/meetings">去练第一场</a></div>';
+      '<div class="empty-mini card card-pad"><div class="em-ico">' + icon('mic', 24) + '</div><b>还没有场景练习记录</b><p>完成一场练习后，这里会保存每一轮的回答、关键词命中情况和示范答案，方便二刷对比。</p><a class="btn btn-primary btn-sm" href="#/meetings">去练第一场</a></div>';
 
     var drillHtml = drills.length ? '<div class="drill-log card card-pad"><div class="eyebrow">DRILL LOG · 词汇训练</div>' +
       drills.slice(0, 12).map(function (d) {
         var modeName = { flash: '闪卡记忆', listen: '听音选义', cloze: '例句填空' }[d.mode] || d.mode;
-        var scopeName = { week: '本周词', due: '生词本', biz: '商务会议词', random: '随机词' }[d.scope] || d.scope;
+        var scopeName = { week: '本周词', due: '生词本', biz: '货代职场词', random: '随机词' }[d.scope] || d.scope;
         return '<div class="dl-row"><span class="dl-mode">' + modeName + '</span><span class="dl-scope">' + scopeName + '</span><span class="dl-res">' + d.correct + ' / ' + d.total + ' 正确</span><span class="dl-time">' + U.fmtWhen(d.ts) + '</span></div>';
       }).join('') + '</div>' : '';
 

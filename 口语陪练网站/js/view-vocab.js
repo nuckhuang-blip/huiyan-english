@@ -1,4 +1,4 @@
-/* 视图：2000 词库 / 词汇训练 */
+/* 视图：3000 词库 / 词汇训练 */
 (function () {
   var U = HY.util, V = HY.views = HY.views || {};
   var icon = U.icon, esc = U.esc;
@@ -12,7 +12,7 @@
     return a;
   }
 
-  /* ======================================================= 2000 词库 */
+  /* ======================================================= 3000 词库 */
   V.vocab = function (el) {
     var f = { q: '', wk: '', cat: '', st: '', limit: 60 };
 
@@ -60,23 +60,24 @@
 
     function statsHtml() {
       var m = HYStore.masteredCount(), l = HYStore.learningCount(), p = HYStore.practicedCount();
-      var pct = Math.round(m / 2000 * 100);
-      return '<div class="vs-num"><b>' + m + '</b><small>已掌握 / 2000</small></div>' +
+      var VN = (window.HY_VOCAB || []).length || 3000;
+      var pct = Math.round(m / VN * 100);
+      return '<div class="vs-num"><b>' + m + '</b><small>已掌握 / ' + VN + '</small></div>' +
         '<div class="vs-num"><b>' + l + '</b><small>学习中</small></div>' +
         '<div class="vs-num"><b>' + p + '</b><small>练过的词</small></div>' +
         '<div class="vs-bar"><div class="bar"><i style="width:' + pct + '%"></i></div><span>' + pct + '%</span></div>';
     }
 
     el.innerHTML =
-      '<header class="page-head"><div><div class="eyebrow">VOCABULARY · 2000 词库</div><h1 class="page-title">两千个词，都是会议上真的会说的</h1>' +
-        '<p class="page-sub">1600 个通用高频词 + 400 个商务会议词条。每个词都有音标、释义和一句会议办公例句，点小喇叭听发音。</p></div></header>' +
+      '<header class="page-head"><div><div class="eyebrow">VOCABULARY · 3000 词库</div><h1 class="page-title">三千个词，都是货代工作里真的会说的</h1>' +
+        '<p class="page-sub">' + (window.HY_VOCAB || []).filter(function (v) { return v.cat === 'g'; }).length + ' 个通用高频词 + ' + (window.HY_VOCAB || []).filter(function (v) { return v.cat === 'b'; }).length + ' 个货代职场词条。每个词都有音标、释义和一句工作例句，点小喇叭听发音。</p></div></header>' +
       '<div class="vocab-stats card card-pad" id="v-stats">' + statsHtml() + '</div>' +
       '<div class="v-toolbar card">' +
         '<div class="search"><span class="s-ico">' + icon('search', 17) + '</span><input id="v-q" type="search" placeholder="搜索单词、释义或例句…" autocomplete="off"></div>' +
         '<select id="v-wk" class="sel" aria-label="按周次筛选"><option value="">全部周次</option>' +
           HY_PLAN.map(function (p) { return '<option value="' + p.wk + '">W' + p.wk + ' · ' + esc(p.theme) + '</option>'; }).join('') +
         '</select>' +
-        '<div class="v-seg" id="v-cat"><button class="on" data-cat="">全部</button><button data-cat="g">通用高频</button><button data-cat="b">商务会议</button></div>' +
+        '<div class="v-seg" id="v-cat"><button class="on" data-cat="">全部</button><button data-cat="g">通用高频</button><button data-cat="b">货代职场</button></div>' +
         '<select id="v-st" class="sel" aria-label="按掌握状态筛选"><option value="">全部状态</option><option value="0">未学</option><option value="1">学习中</option><option value="2">已掌握</option></select>' +
       '</div>' +
       '<div class="v-list" id="v-list"></div>' +
@@ -146,10 +147,10 @@
     };
     function scopeInfo(scope) {
       var wk = HYStore.settings.curWeek;
-      if (scope === 'week') return { name: '本周 W' + wk, words: window.HY_VOCAB.filter(function (v) { return v.wk === wk; }), hint: '第 ' + wk + ' 周词表，250 词' };
+      if (scope === 'week') { var ww = window.HY_VOCAB.filter(function (v) { return v.wk === wk; }); return { name: '本周 W' + wk, words: ww, hint: '第 ' + wk + ' 周词表，' + ww.length + ' 词' }; }
       if (scope === 'due') return { name: '生词本', words: HYStore.dueWords().map(function (id) { return U.byId[id]; }).filter(Boolean), hint: '会议和训练里没掌握的词' };
-      if (scope === 'biz') return { name: '商务会议', words: window.HY_VOCAB.filter(function (v) { return v.cat === 'b'; }), hint: '400 个会议高频词条' };
-      return { name: '随机词', words: window.HY_VOCAB, hint: '从 2000 词里随机抽' };
+      if (scope === 'biz') { var bw = window.HY_VOCAB.filter(function (v) { return v.cat === 'b'; }); return { name: '货代职场', words: bw, hint: bw.length + ' 个货代职场高频词条' }; }
+      return { name: '随机词', words: window.HY_VOCAB, hint: '从 ' + window.HY_VOCAB.length + ' 词里随机抽' };
     }
 
     /* ---------- 出题 ---------- */
@@ -196,9 +197,9 @@
           '<p class="page-sub">选范围和模式，10 题一组。答对的词自动标记为已掌握，答错的进入生词本，之后可以专门复盘。</p></div></div>' +
         '<div class="drill-setup card card-pad">' +
           '<div class="ds-sec"><div class="ds-label"><span>1</span>选择范围</div><div class="ds-opts">' +
-            scopeBtn('week', '本周词 W' + HYStore.settings.curWeek, '250 词') +
+            scopeBtn('week', '本周词 W' + HYStore.settings.curWeek, window.HY_VOCAB.filter(function (v) { return v.wk === HYStore.settings.curWeek; }).length + ' 词') +
             scopeBtn('due', '生词本', dueN ? dueN + ' 词待复盘' : '暂时是空的') +
-            scopeBtn('biz', '商务会议词', '400 词') +
+            scopeBtn('biz', '货代职场词', window.HY_VOCAB.filter(function (v) { return v.cat === 'b'; }).length + ' 词') +
             scopeBtn('random', '随机 100 词', '全词库混合') +
           '</div></div>' +
           '<div class="ds-sec"><div class="ds-label"><span>2</span>选择模式</div><div class="ds-opts">' +
@@ -241,7 +242,7 @@
     }
     function renderQuestion() {
       clearTimeout(timer);
-      var item = q.list[q.i], v = item.v, tag = 'W' + v.wk + ' · ' + (v.cat === 'b' ? '商务会议' : '通用高频');
+      var item = q.list[q.i], v = item.v, tag = 'W' + v.wk + ' · ' + (v.cat === 'b' ? '货代职场' : '通用高频');
       var body = '';
       if (q.mode === 'flash') {
         body = '<div class="flash-wrap"><div class="flash-card" id="flash-card" data-act="flip" role="button" tabindex="0" aria-label="点击翻转卡片">' +

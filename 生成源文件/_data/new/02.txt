@@ -1,0 +1,142 @@
+arrival|n.|到达|I'll wait for you at the arrival hall.|g|visitor-pickup
+arrival hall|n.|到达大厅|Let's meet at the arrival hall exit.|b|visitor-pickup
+flight number|n.|航班号|Could you send me your flight number?|b|visitor-pickup
+baggage claim|n.|行李提取处|I'll wait near the baggage claim.|b|visitor-pickup
+luggage|n.|行李|Do you have much luggage?|g|visitor-pickup
+suitcase|n.|行李箱|Let me help you with your suitcase.|g|visitor-pickup
+trolley|n.|手推车|I'll get a luggage trolley for you.|g|visitor-pickup
+airport pickup|n.|接机服务|We offer free airport pickup for VIP clients.|b|visitor-pickup
+greet|v.|迎接|I'll greet you at the gate with a name sign.|g|visitor-pickup
+name sign|n.|接机牌|I'll hold a name sign with your name on it.|b|visitor-pickup
+jet lag|n.|时差反应|You may feel jet lag after the long flight.|g|visitor-pickup
+hotel|n.|酒店|I've booked a hotel near our office.|g|visitor-pickup
+reservation|n.|预订|I made a reservation for you at the hotel.|g|visitor-pickup
+front desk|n.|前台|Please leave a message at the front desk.|g|visitor-pickup
+passport|n.|护照|Please keep your passport in a safe place.|g|visitor-pickup
+visa|n.|签证|Did you get your visa before the trip?|g|visitor-pickup
+ATM|n.|自动取款机|There is an ATM near the exit.|g|visitor-pickup
+SIM card|n.|电话卡|You can buy a SIM card at the airport.|g|visitor-pickup
+shuttle|n.|班车；摆渡车|A hotel shuttle will take us downtown.|g|visitor-pickup
+van|n.|面包车|Our company van is waiting outside.|g|visitor-pickup
+rush hour|n.|高峰时段|It's rush hour, so the drive may take an hour.|g|visitor-pickup
+highway|n.|高速公路|We'll take the highway to the hotel.|g|visitor-pickup
+welcome dinner|n.|欢迎晚宴|We'd like to invite you to a welcome dinner tonight.|b|visitor-pickup
+dinner|n.|晚餐|Let's have dinner at seven.|g|visitor-pickup
+restaurant|n.|餐厅|I know a good seafood restaurant nearby.|g|visitor-pickup
+seafood|n.|海鲜|This restaurant is famous for its seafood.|g|visitor-pickup
+menu|n.|菜单|Here is the menu.|g|visitor-pickup
+dish|n.|菜；一道菜|This dish is a local specialty.|g|visitor-pickup
+specialty|n.|特色菜|The roast duck is their specialty.|g|visitor-pickup
+spicy|adj.|辣的|Is this dish very spicy?|g|visitor-pickup
+vegetarian|n./adj.|素食者；素的|Are you vegetarian?|g|visitor-pickup
+allergy|n.|过敏|Do you have any food allergy?|g|visitor-pickup
+beef|n.|牛肉|Would you like beef or fish?|g|visitor-pickup
+pork|n.|猪肉|The pork ribs are very popular here.|g|visitor-pickup
+chicken|n.|鸡肉|I'd recommend the chicken soup.|g|visitor-pickup
+fish|n.|鱼|The fish is very fresh today.|g|visitor-pickup
+soup|n.|汤|The soup is light and tasty.|g|visitor-pickup
+dessert|n.|甜点|Would you like some dessert?|g|visitor-pickup
+juice|n.|果汁|Could I get you some fresh juice?|g|visitor-pickup
+chopsticks|n.|筷子|Do you know how to use chopsticks?|g|visitor-pickup
+cheers|int.|干杯|Cheers to a great cooperation!|g|visitor-pickup
+local time|n.|当地时间|It's already nine in the evening, local time.|g|visitor-pickup
+itinerary|n.|行程单|I'll send you the itinerary for tomorrow.|b|visitor-pickup
+interpreter|n.|口译员|We can arrange an interpreter if needed.|b|visitor-pickup
+local food|n.|当地菜|Would you like to try some local food?|g|visitor-pickup
+humid|adj.|潮湿的|The weather is hot and humid here.|g|visitor-pickup
+weather|n.|天气|The weather in Shenzhen is warm this week.|g|visitor-pickup
+temperature|n.|温度|The temperature is around twenty degrees.|g|visitor-pickup
+typhoon|n.|台风|Sometimes a typhoon hits the coast in summer.|b|visitor-pickup
+rain|n./v.|雨；下雨|It may rain this afternoon, so take an umbrella.|g|visitor-pickup
+umbrella|n.|雨伞|I brought an umbrella for you.|g|visitor-pickup
+jacket|n.|外套|You may need a light jacket in the evening.|g|visitor-pickup
+weekend|n.|周末|How was your weekend?|g|small-talk
+how about you|phr.|你呢|I had a quiet weekend. How about you?|g|small-talk
+by the way|phr.|顺便说一下|By the way, thanks for the file yesterday.|g|small-talk
+guess what|phr.|你猜怎么着|Guess what, we won the tender!|g|small-talk
+long time no see|phr.|好久不见|Hey Mike, long time no see!|g|small-talk
+speak of the devil|phr.|说曹操曹操到|Speak of the devil, I was just calling you.|g|small-talk
+sunny|adj.|晴朗的|It's sunny and warm in Shenzhen today.|g|small-talk
+snow|n./v.|雪；下雪|Does it snow a lot in Toronto?|g|small-talk
+windy|adj.|有风的|It's windy and cold outside.|g|small-talk
+storm|n.|暴风雨|A big storm hit the east coast yesterday.|g|small-talk
+rainy|adj.|下雨的|It's the rainy season in Thailand now.|g|small-talk
+chilly|adj.|微冷的|The morning is a bit chilly here.|g|small-talk
+son|n.|儿子|My son started primary school this year.|g|small-talk
+daughter|n.|女儿|My daughter loves drawing.|g|small-talk
+wife|n.|妻子|My wife and I went hiking on Sunday.|g|small-talk
+husband|n.|丈夫|Her husband works in a hospital.|g|small-talk
+parents|n.|父母|I visited my parents last weekend.|g|small-talk
+pet|n.|宠物|Do you have any pets?|g|small-talk
+cat|n.|猫|We have two cats at home.|g|small-talk
+movie|n.|电影|We watched a funny movie on Friday night.|g|small-talk
+music|n.|音乐|I like listening to music on the train.|g|small-talk
+song|n.|歌曲|This song is very popular in Vietnam.|g|small-talk
+gym|n.|健身房|I go to the gym three times a week.|g|small-talk
+hiking|n.|徒步|We went hiking in the hills on Sunday.|g|small-talk
+picnic|n.|野餐|We had a picnic in the park.|g|small-talk
+basketball|n.|篮球|Do you play basketball?|g|small-talk
+soccer|n.|足球（美式）|Soccer is not as popular as baseball in the US.|g|small-talk
+baseball|n.|棒球|The kids play baseball after school.|g|small-talk
+tennis|n.|网球|Let's play tennis this Saturday.|g|small-talk
+swim|v.|游泳|Can you swim?|g|small-talk
+reading|n.|阅读|Reading is my favorite hobby.|g|small-talk
+cooking|n.|烹饪|Cooking is a good way to relax.|g|small-talk
+garden|n.|花园|We have a small garden behind the house.|g|small-talk
+concert|n.|音乐会|We went to a concert last night.|g|small-talk
+festival|n.|节日|The Mid-Autumn Festival is coming soon.|g|small-talk
+Christmas|n.|圣诞节|Are you going home for Christmas?|g|small-talk
+New Year|n.|新年|We had a big dinner on New Year's Eve.|g|small-talk
+birthday|n.|生日|Happy birthday, Mike!|g|small-talk
+congratulations|n.|恭喜|Congratulations on the new baby!|g|small-talk
+stressful|adj.|有压力的|Work is a bit stressful this week.|g|small-talk
+relax|v.|放松|I need a cup of coffee to relax.|g|small-talk
+mood|n.|心情|You look in a good mood today.|g|small-talk
+friendly|adj.|友好的|The LA team is very friendly.|g|small-talk
+laugh|v.|笑|Our kids laugh a lot at that cartoon.|g|small-talk
+chat|v./n.|闲聊|Let's chat for a few minutes before the meeting.|g|small-talk
+time difference|n.|时差|The time difference between us is fifteen hours.|g|small-talk
+time zone|n.|时区|Shenzhen and Los Angeles are in different time zones.|g|timezone-meeting
+your time|phr.|你那边的时间|Ten in the morning your time works for me.|g|timezone-meeting
+Pacific time|n.|太平洋时间|Let's say ten Pacific time.|b|timezone-meeting
+Eastern time|n.|东部时间|The New York office opens at nine Eastern time.|b|timezone-meeting
+GMT|n.|格林尼治时间|We can use GMT to avoid confusion.|b|timezone-meeting
+Tuesday|n.|周二|How about Tuesday afternoon?|g|timezone-meeting
+Wednesday|n.|周三|Wednesday morning is fully booked.|g|timezone-meeting
+Thursday|n.|周四|Can we move it to Thursday?|g|timezone-meeting
+Friday|n.|周五|Friday is too late for this order.|g|timezone-meeting
+weekday|n.|工作日|Let's pick a weekday that suits both sides.|g|timezone-meeting
+suitable|adj.|合适的|Is two o'clock suitable for you?|g|timezone-meeting
+reschedule|v.|改期|Could we reschedule the call to Thursday?|b|timezone-meeting
+postpone|v.|推迟|Let's postpone the meeting until next week.|b|timezone-meeting
+put off|phr.|推迟|Don't put off the call too long.|g|timezone-meeting
+bring forward|phr.|提前|Can we bring forward the meeting by one hour?|b|timezone-meeting
+on time|phr.|准时|Please be on time for the call.|g|timezone-meeting
+sharp|adv.|整点|Let's start at nine o'clock sharp.|g|timezone-meeting
+calendar|n.|日历|I'll send you a calendar invite.|g|timezone-meeting
+video|n.|视频|We can use a video link for the call.|g|timezone-meeting
+microphone|n.|麦克风|Please test your microphone before the call.|b|timezone-meeting
+works for me|phr.|我可以；适合我|Two o'clock works for me.|g|timezone-meeting
+doesn't work for me|phr.|我不行|Sorry, that doesn't work for me.|g|timezone-meeting
+I'm free|phr.|我有空|I'm free after four on Wednesday.|g|timezone-meeting
+I'm tied up|phr.|我走不开|I'm tied up until noon.|g|timezone-meeting
+fully booked|phr.|排满了|My morning is fully booked.|b|timezone-meeting
+back-to-back|adj.|一个接一个的|I have back-to-back calls on Tuesday.|b|timezone-meeting
+lunch break|n.|午休|Let's avoid the lunch break.|g|timezone-meeting
+set up|phr.|安排；设置|Let me set up the call link.|g|timezone-meeting
+send out|phr.|发出|I'll send out the invite today.|g|timezone-meeting
+inconvenient|adj.|不方便的|I hope this time is not inconvenient for you.|g|timezone-meeting
+time slot|n.|时间段|Which time slot is better for you?|b|timezone-meeting
+overlap|n./v.|重叠；共同空闲时间|We need to find an overlap in our working hours.|b|timezone-meeting
+working hours|n.|工作时间|Our working hours are nine to six.|b|timezone-meeting
+office hours|n.|办公时间|The LA office hours start at eight.|b|timezone-meeting
+meeting invite|n.|会议邀请|Did you get my meeting invite?|b|timezone-meeting
+team call|n.|团队电话会|Let's have a short team call at nine.|b|timezone-meeting
+weekly call|n.|周会电话|Our weekly call is every Tuesday.|b|timezone-meeting
+update meeting|n.|同步会|The weekly update meeting takes thirty minutes.|b|timezone-meeting
+half past|phr.|几点半|Let's meet at half past nine.|g|timezone-meeting
+next week|phr.|下周|Can we do it next week?|g|timezone-meeting
+this week|phr.|本周|I'm quite busy this week.|g|timezone-meeting
+o'clock|n.|……点钟|How about three o'clock?|g|timezone-meeting
+earlier|adv.|早一点|Could we start one hour earlier?|g|timezone-meeting
+right after|phr.|紧接着|Can we talk right after your morning call?|g|timezone-meeting

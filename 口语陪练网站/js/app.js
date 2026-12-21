@@ -3,7 +3,7 @@
   var NAV = [
     { r: 'home', label: '首页', icon: 'home' },
     { r: 'meetings', label: '会议模拟', icon: 'chat' },
-    { r: 'vocab', label: '2000 词库', icon: 'book' },
+    { r: 'vocab', label: '3000 词库', icon: 'book' },
     { r: 'drill', label: '词汇训练', icon: 'bolt' },
     { r: 'phrases', label: '会议句型', icon: 'quote' },
     { r: 'plan', label: '8 周计划', icon: 'calendar' },
@@ -29,7 +29,7 @@
     var tabs = document.getElementById('tabbar');
     side.innerHTML =
       '<a class="brand" href="#/home"><span class="brand-mark">' + brandSvg() + '</span>' +
-      '<span class="brand-text"><strong>会言</strong><small>MEETING ENGLISH</small></span></a>' +
+      '<span class="brand-text"><strong>会言</strong><small>WORKPLACE ENGLISH</small></span></a>' +
       '<nav class="nav" aria-label="主导航">' +
       NAV.map(function (n) {
         return '<a class="nav-item" data-r="' + n.r + '" href="#/' + n.r + '">' +

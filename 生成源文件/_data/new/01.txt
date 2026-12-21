@@ -1,0 +1,156 @@
+reception|n.|前台；接待处|Please wait at reception for a moment.|b|office-tour
+lobby|n.|大堂|I'll meet you in the lobby at nine.|b|office-tour
+elevator|n.|电梯|The elevator is on your right.|g|office-tour
+lift|n.|电梯（英式）|Take the lift to the fifth floor.|g|office-tour
+visitor|n.|来访客人|We have two visitors from Canada today.|b|office-tour
+guest|n.|客人|Our guest arrived ten minutes early.|g|office-tour
+badge|n.|访客证；工牌|Please wear this visitor badge in the office.|b|office-tour
+visitor pass|n.|访客通行证|I'll get you a visitor pass at the front desk.|b|office-tour
+pantry|n.|茶水间|Coffee and tea are in the pantry.|b|office-tour
+kitchen|n.|厨房；茶水间|The kitchen is next to the meeting room.|g|office-tour
+printer|n.|打印机|The printer is behind the front desk.|b|office-tour
+copier|n.|复印机|You can use the copier on this floor.|b|office-tour
+restroom|n.|洗手间|The restroom is at the end of the hall.|g|office-tour
+hallway|n.|走廊|Let me show you the hallway first.|g|office-tour
+workspace|n.|办公区；工位|This is our open workspace.|b|office-tour
+sales team|n.|销售团队|The sales team sits over there.|b|office-tour
+operations|n.|操作部；运营|Operations handles the daily shipments.|b|office-tour
+customer service|n.|客服|Customer service answers client calls all day.|b|office-tour
+accounting|n.|财务部；会计|Accounting checks every invoice before payment.|b|office-tour
+director|n.|总监|Our sales director is in Singapore this week.|b|office-tour
+founder|n.|创始人|The founder started the company in 2008.|b|office-tour
+headquarters|n.|总部|Our headquarters is in Shenzhen.|b|office-tour
+meeting room|n.|会议室|The meeting room is booked for ten o'clock.|b|office-tour
+conference room|n.|会议室|Let's move to the conference room.|b|office-tour
+projector|n.|投影仪|The projector is already on.|b|office-tour
+screen|n.|屏幕|The screen is a bit too bright.|b|office-tour
+presentation|n.|演示；介绍|I'll give a short presentation about our service.|b|office-tour
+catalog|n.|服务目录；产品册|Here is our latest service catalog.|b|office-tour
+name card|n.|名片|Here's my name card.|b|office-tour
+wifi|n.|无线网络|The wifi password is on the wall.|g|office-tour
+password|n.|密码|The guest wifi password is on the wall.|g|office-tour
+socket|n.|插座|There is a socket near your seat.|g|office-tour
+plug|n.|插头|You may need a plug adapter for your laptop.|g|office-tour
+adapter|n.|转换插头|I can lend you a plug adapter.|g|office-tour
+laptop|n.|笔记本电脑|You can put your laptop on this table.|g|office-tour
+lunch|n.|午餐|We'll have lunch together at noon.|g|office-tour
+seat|n.|座位|Please take a seat.|g|office-tour
+sofa|n.|沙发|Let's wait on the sofa for a minute.|g|office-tour
+harbor|n.|港口；海港|You can see the harbor from this window.|g|office-tour
+skyline|n.|天际线|The skyline looks great at night.|g|office-tour
+neighborhood|n.|附近街区|There are many restaurants in this neighborhood.|g|office-tour
+nearby|adv./adj.|在附近；附近的|The hotel is nearby, just five minutes away.|g|office-tour
+downtown|n./adj.|市中心|The office is in the downtown area.|g|office-tour
+map|n.|地图|I'll send you a simple map of the office.|g|office-tour
+tour|n.|参观|I'll give you a quick tour first.|b|office-tour
+stairs|n.|楼梯|We can take the stairs to the pantry.|g|office-tour
+exit|n.|出口|The exit is near the lift.|g|office-tour
+entrance|n.|入口|Please wait at the main entrance.|g|office-tour
+security|n.|安保|Security will check your ID at the door.|b|office-tour
+guard|n.|保安|The guard can help you sign in.|b|office-tour
+sign in|phr.|登记签到|Please sign in at the front desk.|b|office-tour
+slide|n.|幻灯片|The last slide shows our global network.|b|office-tour
+handout|n.|讲义；资料|I'll print a handout for you.|b|office-tour
+printout|n.|打印件|Here is a printout of the agenda.|b|office-tour
+folder|n.|文件夹|I'll put the files in a folder for you.|b|office-tour
+binder|n.|活页夹|This binder has our company profile.|b|office-tour
+notebook|n.|笔记本|You can take notes in this notebook.|g|office-tour
+tea|n.|茶|Would you like tea or coffee?|g|office-tour
+snack|n.|零食|Please help yourself to some snacks.|g|office-tour
+supervisor|n.|主管|My supervisor will join us in a minute.|b|office-tour
+assistant|n.|助理|Our assistant will bring the documents.|b|office-tour
+head of|phr.|……的负责人|He is the head of operations.|b|office-tour
+buddy|n.|搭档；带教伙伴|Your buddy will help you settle in.|b|office-tour
+tracker|n.|跟踪表|Please update the shipment tracker before nine.|b|morning-checkin
+to-do list|n.|待办清单|I'll send my to-do list for today.|b|morning-checkin
+group chat|n.|群聊|I posted the photos in our group chat.|g|morning-checkin
+voice message|n.|语音消息|I left you a voice message this morning.|g|morning-checkin
+text|v./n.|发短信；短信|I'll text you when the truck arrives.|g|morning-checkin
+text message|n.|短信|Send me a text message after the call.|g|morning-checkin
+app|n.|手机应用|Please check the app for the latest status.|g|morning-checkin
+log in|phr.|登录|I can't log in to the carrier portal.|b|morning-checkin
+portal|n.|门户网站；系统平台|The carrier portal shows the new schedule.|b|morning-checkin
+screenshot|n.|截图|Could you send me a screenshot of the booking?|b|morning-checkin
+attachment|n.|附件|Please check the attachment in my last email.|b|morning-checkin
+loading list|n.|装柜清单|Please check the loading list before nine.|b|morning-checkin
+morning shift|n.|早班|I'm on the morning shift this week.|b|morning-checkin
+night shift|n.|晚班|The night shift will take over at ten.|b|morning-checkin
+day shift|n.|白班|Please hand over the open items to the day shift.|b|morning-checkin
+overtime|n.|加班|We may need overtime to finish the tally.|b|morning-checkin
+workload|n.|工作量|Our workload is heavy this week.|b|morning-checkin
+quick call|n.|简短通话|Let's have a quick call at nine thirty.|b|morning-checkin
+phone call|n.|电话|I missed your phone call this morning.|g|morning-checkin
+ring|v.|打电话；响铃|I'll ring you back in five minutes.|g|morning-checkin
+call back|phr.|回电|Please call me back when you are free.|g|morning-checkin
+pick up|phr.|接听；提货|I'll pick up the phone in a second.|g|morning-checkin
+get through|phr.|打通电话|I couldn't get through to the warehouse this morning.|g|morning-checkin
+mobile|n.|手机|Please save my mobile number.|g|morning-checkin
+reachable|adj.|联系得上的|I'll stay reachable during the lunch break.|b|morning-checkin
+double-check|v.|仔细复核|Please double-check the container number.|b|morning-checkin
+as follows|phr.|如下|The pending items are as follows.|b|morning-checkin
+noon|n.|中午|The truck will arrive before noon.|g|morning-checkin
+tonight|adv.|今晚|The vessel will sail tonight.|g|morning-checkin
+right away|phr.|马上|I'll check it right away.|g|morning-checkin
+in a minute|phr.|马上；稍等|I'll send it in a minute.|g|morning-checkin
+booking number|n.|订舱号|Please share the booking number with me.|b|morning-checkin
+container number|n.|箱号|Did you check the container number?|b|morning-checkin
+seal number|n.|封条号|Send me the seal number after loading.|b|morning-checkin
+license plate|n.|车牌号|The driver sent me his license plate.|b|morning-checkin
+driver|n.|司机|The driver will call you at the gate.|b|morning-checkin
+trucking company|n.|车队|Our trucking company can pick up the empty today.|b|morning-checkin
+hand over|phr.|交接|I'll hand over the pending items to Mia.|b|morning-checkin
+take over|phr.|接手|Can you take over the Vietnam bookings today?|b|morning-checkin
+fill in|phr.|填写|Please fill in the tracker before the call.|b|morning-checkin
+absent|adj.|缺勤的|Lisa is absent today, so I'll cover her desk.|b|morning-checkin
+sick|adj.|生病的|One colleague is sick today.|g|morning-checkin
+vacation|n.|假期|I'll be on vacation next week.|g|morning-checkin
+annual leave|n.|年假|I plan to take annual leave in May.|b|morning-checkin
+on duty|phr.|值班|Who is on duty this Saturday?|b|morning-checkin
+off duty|phr.|下班；不值班|The driver is off duty after six.|b|morning-checkin
+assistance|n.|协助|Thank you for your assistance this morning.|g|ask-favor
+grateful|adj.|感激的|I'm really grateful for your help.|g|ask-favor
+disturb|v.|打扰|Sorry to disturb you so early.|g|ask-favor
+quick question|n.|快速问一下|Just a quick question before you go.|g|ask-favor
+hold on|phr.|稍等|Hold on, let me check my notes.|g|ask-favor
+hang on|phr.|稍等|Hang on a second, I'll find the file.|g|ask-favor
+spare|adj.|空闲的|Do you have a spare minute?|g|ask-favor
+lend|v.|借给|Could you lend me a hand with these boxes?|g|ask-favor
+help out|phr.|帮忙|Can you help out with the Vietnam report?|g|ask-favor
+take care of|phr.|处理|Could you take care of this email for me?|g|ask-favor
+look after|phr.|照看；跟进|Please look after this client while I'm out.|g|ask-favor
+in charge of|phr.|负责|Who is in charge of the Singapore bookings?|b|ask-favor
+depend on|phr.|依靠|I know I can depend on you.|g|ask-favor
+count on|phr.|指望|You can count on me for the afternoon shift.|g|ask-favor
+rely on|phr.|依赖|We rely on your team for the local charges.|b|ask-favor
+thanks a lot|phr.|非常感谢|Thanks a lot for covering my calls.|g|ask-favor
+no worries|phr.|没事；不客气|No worries, I can finish it today.|g|ask-favor
+no problem|phr.|没问题|No problem, I'll send it right now.|g|ask-favor
+of course|phr.|当然|Of course, I'll take a look now.|g|ask-favor
+leave it to me|phr.|交给我|Leave it to me, I'll talk to the warehouse.|g|ask-favor
+I owe you one|phr.|欠你一次|Thanks, I owe you one.|g|ask-favor
+return the favor|phr.|回报|Let me return the favor next time.|g|ask-favor
+cover for|phr.|顶替|Could you cover for me during lunch?|b|ask-favor
+step in|phr.|出面帮忙|Thanks for stepping in on short notice.|g|ask-favor
+short notice|phr.|临时通知|Sorry for the short notice.|b|ask-favor
+last minute|n./adj.|最后一刻|This is a last-minute request, I know.|g|ask-favor
+mistake|n.|错误|There is a small mistake in the file.|g|ask-favor
+typo|n.|打字错误|I found a typo in the booking number.|b|ask-favor
+latest|adj.|最新的|Please use the latest version.|g|ask-favor
+outdated|adj.|过时的|This file is outdated.|g|ask-favor
+patience|n.|耐心|Thank you for your patience.|g|ask-favor
+patient|adj.|耐心的|Be patient with the new intern.|g|ask-favor
+thoughtful|adj.|体贴的|That's very thoughtful of you.|g|ask-favor
+kindly|adv.|请；好意地|Could you kindly send the file again?|g|ask-favor
+would you mind|phr.|你介意……吗|Would you mind checking this for me?|g|ask-favor
+do me a favor|phr.|帮我个忙|Could you do me a favor?|g|ask-favor
+I'd be happy to|phr.|我很乐意|I'd be happy to help.|g|ask-favor
+glad|adj.|高兴的|I'm glad to help.|g|ask-favor
+willing|adj.|愿意的|She is always willing to help.|g|ask-favor
+reach out|phr.|联系；找……帮忙|Feel free to reach out if you need anything.|g|ask-favor
+feel free|phr.|尽管；别客气|Feel free to call me anytime.|g|ask-favor
+not at all|phr.|不客气；一点也不|Not at all, it's my pleasure.|g|ask-favor
+my pleasure|phr.|我的荣幸|My pleasure, happy to help.|g|ask-favor
+don't mention it|phr.|不客气|Don't mention it, we are a team.|g|ask-favor
+got it|phr.|明白了|Got it, I'll do it right now.|g|ask-favor
+will do|phr.|好的，会去办|Will do, I'll update you by noon.|g|ask-favor
+sure thing|phr.|没问题|Sure thing, leave it with me.|g|ask-favor

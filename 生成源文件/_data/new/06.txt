@@ -1,0 +1,140 @@
+leave request|n.|请假申请|I'd like to submit a leave request for next Monday.|b|leave-request
+sick leave|n.|病假|He is on sick leave today.|b|leave-request
+personal leave|n.|事假|I need to take two days of personal leave.|b|leave-request
+day off|n.|休息日|Can I take Friday off as a day off?|b|leave-request
+take leave|phr.|请假|I'd like to take leave on May 12.|b|leave-request
+leave balance|n.|剩余假期|How many days of leave balance do I have?|b|leave-request
+apply for|phr.|申请|I want to apply for annual leave next week.|b|leave-request
+fill out|phr.|填写|I'll fill out the form and send it to you.|b|leave-request
+HR|n.|人力资源部|Please send the request to HR.|b|leave-request
+in advance|phr.|提前|Please apply two weeks in advance.|b|leave-request
+come back|phr.|回来|I'll come back to the office on Thursday.|g|leave-request
+hometown|n.|老家|I'm going back to my hometown for a family event.|g|leave-request
+wedding|n.|婚礼|My best friend's wedding is next Saturday.|g|leave-request
+relative|n.|亲戚|We will visit some relatives during the holiday.|g|leave-request
+hospital|n.|医院|My mother is in the hospital, so I need to take leave.|g|leave-request
+fever|n.|发烧|I have a fever and need to see a doctor.|g|leave-request
+doctor|n.|医生|I have a doctor's appointment tomorrow morning.|g|leave-request
+check-up|n.|体检|I have a medical check-up next Wednesday.|b|leave-request
+medical|adj.|医疗的|I need to submit a medical certificate.|b|leave-request
+recover|v.|恢复|I need two days to recover.|g|leave-request
+out of office|phr.|不在办公室|I'll set an out-of-office reply.|b|leave-request
+auto reply|n.|自动回复|Please turn on the auto reply before you leave.|b|leave-request
+fill in for|phr.|顶替|Could you fill in for me while I'm away?|b|leave-request
+return date|n.|返岗日期|My return date will be May 15.|b|leave-request
+half day|n.|半天|I'd like to take a half day on Friday.|b|leave-request
+personal reason|n.|个人原因|I need to take leave for personal reasons.|b|leave-request
+backup plan|n.|备用方案|I have a backup plan for my tasks.|b|leave-request
+time off|n.|休假|I'd like to take some time off next month.|b|leave-request
+paid leave|n.|带薪假|Paid leave is ten days a year.|b|leave-request
+marriage leave|n.|婚假|Marriage leave is three days in our company.|b|leave-request
+work from home|phr.|居家办公|I can work from home on Friday if needed.|b|leave-request
+flexible hours|n.|弹性工时|We have flexible hours on Fridays.|b|leave-request
+public holiday|n.|公共假期|May 1 is a public holiday.|g|leave-request
+long weekend|n.|小长假|We have a long weekend coming up.|g|leave-request
+extend leave|phr.|续假|Can I extend my leave by one day?|b|leave-request
+cancel leave|phr.|销假|I need to cancel my leave for next Monday.|b|leave-request
+back to work|phr.|返岗|I'll be back to work on Thursday.|b|leave-request
+catch up on|phr.|补上|I'll catch up on emails when I'm back.|b|leave-request
+sick note|n.|病假条|Please send me a sick note from the doctor.|b|leave-request
+employee handbook|n.|员工手册|The leave rules are in the employee handbook.|b|leave-request
+absence|n.|缺勤|Please inform me of your absence in advance.|b|leave-request
+resume|v.|恢复|I'll resume my work on Thursday.|b|leave-request
+swap|v.|调换|Can we swap shifts next week?|b|leave-request
+leave policy|n.|休假制度|Let me check our leave policy first.|b|leave-request
+notice period|n.|提前通知期|The notice period for leave is three days.|b|leave-request
+approval process|n.|审批流程|The approval process is very simple.|b|leave-request
+account handover|n.|客户交接|Let's do the account handover this afternoon.|b|account-handover
+key account|n.|重点客户|This key account ships with us every week.|b|account-handover
+client history|n.|客户历史记录|You can check the client history in the system.|b|account-handover
+background info|n.|背景信息|Here is some background info on the client.|b|account-handover
+preference|n.|偏好|The client's preference is fast reply and clear pricing.|b|account-handover
+contact person|n.|联系人|The main contact person is David Park.|b|account-handover
+overdue|adj.|逾期的|The invoice is overdue by ten days.|b|account-handover
+credit terms|n.|账期|The client asked for thirty-day credit terms.|b|account-handover
+credit limit|n.|信用额度|Their credit limit is fifty thousand dollars.|b|account-handover
+prepay|v.|预付|New clients usually prepay the first order.|b|account-handover
+billing address|n.|账单地址|Please confirm the billing address.|b|account-handover
+special requirement|n.|特殊要求|The client has a special requirement for labeling.|b|account-handover
+escalation path|n.|升级路径|If there is a problem, please follow the escalation path.|b|account-handover
+backup contact|n.|备用联系人|Lily is the backup contact when David is away.|b|account-handover
+warm introduction|n.|引荐|I'll send a warm introduction email to the client.|b|account-handover
+introduction|n.|介绍；引荐|I'll write a short introduction email.|b|account-handover
+business trip|n.|出差|I have a business trip to Vietnam next month.|b|account-handover
+client code|n.|客户编码|Please check the client code in our system.|b|account-handover
+account number|n.|客户编号；账号|I'll write down the account number for you.|b|account-handover
+rate agreement|n.|运价协议|The rate agreement is valid until December.|b|account-handover
+special rate|n.|特价|They have a special rate for the US West Coast.|b|account-handover
+service scope|n.|服务范围|Let me explain the service scope to you.|b|account-handover
+working procedure|n.|操作流程|This is the working procedure for this client.|b|account-handover
+monthly report|n.|月报|I send the client a monthly report on the first Monday.|b|account-handover
+review meeting|n.|复盘会|We have a quarterly review meeting with them.|b|account-handover
+visit report|n.|拜访报告|I'll share the visit report after I'm back.|b|account-handover
+key dates|n.|关键日期|I'll note the key dates for this client.|b|account-handover
+renewal date|n.|续约日期|The renewal date is March 31.|b|account-handover
+rate expiry|n.|运价到期日|Let me check the rate expiry first.|b|account-handover
+payment history|n.|付款记录|The client has a good payment history.|b|account-handover
+parent company|n.|母公司|Their parent company is in Chicago.|b|account-handover
+subsidiary|n.|子公司|We also work with their subsidiary in Mexico.|b|account-handover
+head office|n.|总部|Their head office is in Toronto.|b|account-handover
+branch office|n.|分公司|They have a branch office in Vietnam.|b|account-handover
+booking contact|n.|订舱联系人|The booking contact is Ms. Tran in Ho Chi Minh.|b|account-handover
+finance contact|n.|财务联系人|The finance contact handles all invoices.|b|account-handover
+after-sales|adj.|售后|Our after-sales team follows every complaint.|b|account-handover
+client visit|n.|客户拜访|I plan a client visit next week.|b|account-handover
+new colleague|n.|新同事|A new colleague will take over this account.|b|account-handover
+shadow|v.|跟班学习|You can shadow me on this account this week.|b|account-handover
+sit in|phr.|旁听|You can sit in on my calls with the client.|b|account-handover
+confident|adj.|有信心的|I'm confident you can handle this account.|g|account-handover
+email distribution list|n.|邮件组|Please add me to the client's email distribution list.|b|account-handover
+reply time|n.|回复时效|Our reply time to this client is within two hours.|b|account-handover
+customer profile|n.|客户档案|Let me update the customer profile first.|b|account-handover
+archive|v.|归档|I'll archive the old emails before I leave.|b|account-handover
+shared drive|n.|共享网盘|All the files are in the shared drive.|b|account-handover
+handover meeting|n.|交接会|Let's have a short handover meeting at four.|b|account-handover
+billing dispute|n.|账单争议|We need to resolve this billing dispute quickly.|b|billing-dispute
+debit note|n.|借记单|We received a debit note from the carrier.|b|billing-dispute
+statement of account|n.|对账单|Please send us the statement of account.|b|billing-dispute
+reconciliation|n.|对账|The monthly reconciliation takes about an hour.|b|billing-dispute
+overcharge|n./v.|多收费|There is an overcharge of 200 dollars on this invoice.|b|billing-dispute
+double charge|n.|重复收费|I think there is a double charge for the DOC fee.|b|billing-dispute
+wrong rate|n.|错误的费率|The wrong rate was used for this shipment.|b|billing-dispute
+calculation|n.|计算|Let me check the calculation on this line.|b|billing-dispute
+line item|n.|行项目|This line item does not match the quote.|b|billing-dispute
+supporting document|n.|证明文件|Please send the supporting document for this charge.|b|billing-dispute
+proof|n.|证据|Do you have proof of the extra charge?|g|billing-dispute
+signed|adj.|已签署的|We have a signed quotation from last month.|b|billing-dispute
+quoted rate|n.|报价的费率|The quoted rate was 1,200 dollars per container.|b|billing-dispute
+agreed rate|n.|约定费率|The agreed rate is valid until June.|b|billing-dispute
+reduction|n.|减免|We can offer a ten percent reduction.|b|billing-dispute
+adjustment|n.|调整|We'll make a small adjustment on the next invoice.|b|billing-dispute
+net 30|n.|月结30天|The payment terms are net 30.|b|billing-dispute
+aging|n.|账龄|The aging report shows two overdue invoices.|b|billing-dispute
+finance team|n.|财务团队|Let me check with our finance team.|b|billing-dispute
+finance manager|n.|财务经理|The finance manager will review your case.|b|billing-dispute
+investigate|v.|调查|Let me investigate this charge for you.|b|billing-dispute
+working days|n.|工作日|We'll reply within two working days.|b|billing-dispute
+calm|adj.|冷静的|Please stay calm and let me check.|g|billing-dispute
+VAT|n.|增值税|Is VAT included in this invoice?|b|billing-dispute
+storage charge|n.|仓储费|The storage charge is 30 dollars per day.|b|billing-dispute
+handling fee|n.|操作费|There is a handling fee for each shipment.|b|billing-dispute
+bank charge|n.|银行手续费|The bank charge is on the buyer's side.|b|billing-dispute
+invoice amount|n.|发票金额|The invoice amount is higher than we agreed.|b|billing-dispute
+late fee|n.|滞纳金|There is no late fee if we pay this week.|b|billing-dispute
+rate difference|n.|费率差额|We found a rate difference of 150 dollars.|b|billing-dispute
+account manager|n.|客户经理|The account manager has explained the charge to the client.|b|billing-dispute
+agree on|phr.|就……达成一致|Let's agree on a fair solution.|b|billing-dispute
+split the difference|phr.|各让一步|Let's split the difference and close this case.|b|billing-dispute
+meet halfway|phr.|各让一半|Can we meet halfway on this charge?|b|billing-dispute
+goodwill|n.|诚意|As a gesture of goodwill, we will waive the fee.|b|billing-dispute
+free of charge|phr.|免费|The re-delivery will be free of charge.|b|billing-dispute
+overpaid|adj.|多付的|The client overpaid by 300 dollars.|b|billing-dispute
+short paid|adj.|少付的|They short paid the invoice by 50 dollars.|b|billing-dispute
+balance due|n.|应付余额|The balance due is 4,800 dollars.|b|billing-dispute
+remit|v.|汇款|Please remit the payment to our Hong Kong account.|b|billing-dispute
+remittance|n.|汇款|We'll send you the remittance advice today.|b|billing-dispute
+bank slip|n.|银行水单|Could you send me the bank slip?|b|billing-dispute
+invoice date|n.|开票日期|The invoice date is May 6.|b|billing-dispute
+billing error|n.|计费错误|This is clearly a billing error.|b|billing-dispute
+fee waiver|n.|费用减免|We applied for a fee waiver with the carrier.|b|billing-dispute
+settle the account|phr.|结清账款|The client will settle the account this week.|b|billing-dispute

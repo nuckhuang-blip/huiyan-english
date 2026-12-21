@@ -1,0 +1,139 @@
+weekly report|n.|周报|I'll send the weekly report before five.|b|weekly-report
+progress report|n.|进度报告|Here is the progress report for this week.|b|weekly-report
+highlights|n.|亮点|Let me start with the highlights of this week.|b|weekly-report
+achievement|n.|成果|Our biggest achievement this week is the new client.|b|weekly-report
+completion|n.|完成|The completion of the warehouse move is on track.|b|weekly-report
+at risk|phr.|有风险|One shipment is at risk of missing the cutoff.|b|weekly-report
+compared with|phr.|与……相比|Compared with last week, volume is up five percent.|b|weekly-report
+week on week|phr.|环比|Week on week, our volume grew by eight percent.|b|weekly-report
+month on month|phr.|环比（月）|Month on month, revenue is stable.|b|weekly-report
+year on year|phr.|同比|Year on year, revenue grew by twelve percent.|b|weekly-report
+last week|phr.|上周|Last week we handled thirty bookings.|g|weekly-report
+lesson|n.|经验；教训|We learned a lesson from the missing document.|g|weekly-report
+outlook|n.|展望|The outlook for next week is positive.|b|weekly-report
+upcoming|adj.|即将到来的|Our upcoming holiday may affect the schedule.|g|weekly-report
+exception|n.|例外；异常|The only exception is the Ningbo shipment.|b|weekly-report
+unusual|adj.|不寻常的|Nothing unusual happened this week.|g|weekly-report
+smoothly|adv.|顺利地|Everything went smoothly this week.|g|weekly-report
+cancellation|n.|取消|We had one cancellation on Wednesday.|b|weekly-report
+maintenance|n.|维护|The system maintenance is planned for Sunday.|b|weekly-report
+downtime|n.|停机时间|The downtime lasted about two hours.|b|weekly-report
+outage|n.|系统中断|A short outage slowed down our booking system.|b|weekly-report
+glitch|n.|小故障|We fixed a small glitch in the report.|b|weekly-report
+server|n.|服务器|The server was slow on Thursday.|b|weekly-report
+deck|n.|演示文稿|I'll prepare a short deck for the meeting.|b|weekly-report
+bullet point|n.|要点|Let me go through the key bullet points.|b|weekly-report
+key point|n.|要点|The key point is that our volume is growing.|b|weekly-report
+report to|phr.|向……汇报|I report to the regional operations manager.|b|weekly-report
+in total|phr.|总共|In total, we moved 420 TEU this week.|b|weekly-report
+TEU|n.|标准箱|We moved 420 TEU this week.|b|weekly-report
+weekly meeting|n.|周会|Our weekly meeting is on Friday afternoon.|b|weekly-report
+work plan|n.|工作计划|I'll share my work plan for next week.|b|weekly-report
+figures|n.|数字；数据|These figures come from the booking system.|b|weekly-report
+saving|n.|节省|We saved about ten percent in trucking cost.|b|weekly-report
+on hand|phr.|手头现有的|How many containers do we have on hand?|b|weekly-report
+in stock|phr.|有库存|The goods are in stock now.|b|weekly-report
+out of stock|phr.|缺货|The item is out of stock this week.|b|weekly-report
+on a weekly basis|phr.|每周|We send the report on a weekly basis.|b|weekly-report
+quarterly|adj.|季度的|We review the budget on a quarterly basis.|b|weekly-report
+senior management|n.|高层管理|Senior management will read this report.|b|weekly-report
+regional|adj.|区域的|I'll send the regional update to Sarah.|b|weekly-report
+fall behind|phr.|落后|We fell behind on one task this week.|b|weekly-report
+make up for|phr.|弥补|We need to make up for the lost time.|b|weekly-report
+speed up|phr.|加快|We need to speed up the loading process.|b|weekly-report
+slow down|phr.|放慢|The rain slowed down the trucking.|b|weekly-report
+keep up|phr.|跟上|We must keep up with the growing volume.|b|weekly-report
+on schedule|phr.|按计划|The warehouse move is on schedule.|b|weekly-report
+brief summary|n.|简要总结|I'll give you a brief summary first.|b|weekly-report
+booth|n.|展位|Welcome to our booth.|b|fair-booth
+trade fair|n.|贸易展会|Are you here for the trade fair?|b|fair-booth
+exhibition|n.|展览会|The exhibition opens at nine tomorrow.|b|fair-booth
+hall|n.|展厅|Our booth is in Hall 2.|b|fair-booth
+poster|n.|海报|This poster shows our main routes.|b|fair-booth
+banner|n.|横幅|Could you help me put up the banner?|b|fair-booth
+flyer|n.|传单|Here is a flyer with our contact details.|b|fair-booth
+leaflet|n.|宣传单页|Please take a leaflet.|b|fair-booth
+QR code|n.|二维码|Please scan this QR code to visit our website.|b|fair-booth
+booth number|n.|展位号|Our booth number is B12.|b|fair-booth
+aisle|n.|过道|Our booth is at the end of this aisle.|b|fair-booth
+crowded|adj.|拥挤的|The hall is very crowded today.|g|fair-booth
+sales lead|n.|销售线索|I got five good sales leads today.|b|fair-booth
+prospect|n.|潜在客户|This prospect is interested in our Vietnam route.|b|fair-booth
+contact details|n.|联系方式|Could you share your contact details?|b|fair-booth
+phone number|n.|电话号码|May I have your phone number?|g|fair-booth
+email address|n.|邮箱地址|Please write your email address here.|g|fair-booth
+WeChat|n.|微信|You can add me on WeChat.|g|fair-booth
+introduce myself|phr.|自我介绍|Let me introduce myself and our company.|g|fair-booth
+company profile|n.|公司简介|This is our company profile.|b|fair-booth
+main service|n.|主营服务|Our main service is ocean freight.|b|fair-booth
+ocean freight|n.|海运|We handle ocean freight from China to Southeast Asia.|b|fair-booth
+air freight|n.|空运|We also offer air freight for urgent cargo.|b|fair-booth
+global network|n.|全球网络|Our global network covers fifty ports.|b|fair-booth
+cooperation|n.|合作|We look forward to working with you.|g|fair-booth
+competitive|adj.|有竞争力的|Our rate is very competitive.|b|fair-booth
+trial order|n.|试单|Would you like to try a trial order with us?|b|fair-booth
+send over|phr.|发过去|I'll send the rate sheet over tonight.|g|fair-booth
+rate sheet|n.|费率表|Let me send you our rate sheet.|b|fair-booth
+taxi|n.|出租车|I'll call a taxi for you.|g|fair-booth
+representative|n.|代表|He is our sales representative in Thailand.|b|fair-booth
+supply chain|n.|供应链|We help clients build a better supply chain.|b|fair-booth
+one-stop|adj.|一站式的|We offer one-stop logistics service.|b|fair-booth
+door to door|phr.|门到门|We provide door-to-door service.|b|fair-booth
+value added service|n.|增值服务|We also provide value-added services like labeling.|b|fair-booth
+labeling|n.|贴标|Labeling can be done in our warehouse.|b|fair-booth
+track record|n.|过往业绩|We have a good track record in this route.|b|fair-booth
+glad to meet you|phr.|很高兴认识你|Glad to meet you, I'm Tom from Huiyan.|g|fair-booth
+nice to meet you|phr.|很高兴认识你|Nice to meet you. Have a seat, please.|g|fair-booth
+first time|phr.|第一次|Is this your first time at the Canton Fair?|g|fair-booth
+how can I help|phr.|有什么可以帮您|How can I help you today?|g|fair-booth
+take a look|phr.|看一下|Would you like to take a look at our catalog?|g|fair-booth
+have a seat|phr.|请坐|Please have a seat.|g|fair-booth
+wait a moment|phr.|稍等|Please wait a moment while I get my manager.|g|fair-booth
+see you|phr.|再见|See you tomorrow at the booth.|g|fair-booth
+order number|n.|订单号|Could you give me your order number?|b|order-intake
+PO number|n.|采购单号|Please put the PO number on the invoice.|b|order-intake
+place an order|phr.|下订单|I'd like to place an order with you.|b|order-intake
+repeat order|n.|返单|Is this a new order or a repeat order?|b|order-intake
+new order|n.|新订单|We received a new order from David this morning.|b|order-intake
+order form|n.|订单表格|Please fill in the order form and send it back.|b|order-intake
+specifications|n.|规格|Please check the specifications in the order.|b|order-intake
+unit price|n.|单价|The unit price is three dollars per piece.|b|order-intake
+CBM|n.|立方米|The total volume is about twenty CBM.|b|order-intake
+gross weight|n.|毛重|The gross weight is 1,200 kilograms.|b|order-intake
+net weight|n.|净重|The net weight is 1,000 kilograms.|b|order-intake
+kilogram|n.|千克|Each carton weighs ten kilograms.|g|order-intake
+dimension|n.|尺寸|Could you send me the dimensions of the cargo?|b|order-intake
+stackable|adj.|可堆叠的|Are the cartons stackable?|b|order-intake
+fragile|adj.|易碎的|These goods are fragile, so please handle with care.|b|order-intake
+hazardous|adj.|危险的|Are there any hazardous materials?|b|order-intake
+battery|n.|电池|Do these toys contain batteries?|g|order-intake
+liquid|n./adj.|液体|Is there any liquid in the shipment?|g|order-intake
+magnet|n.|磁铁|Magnets are not allowed on some flights.|g|order-intake
+cargo ready date|n.|货好时间|What is the cargo ready date?|b|order-intake
+ready date|n.|备货完成日|Could you confirm the ready date?|b|order-intake
+pickup date|n.|提货日期|The pickup date is next Monday.|b|order-intake
+pickup address|n.|提货地址|Please send me the pickup address.|b|order-intake
+warehouse address|n.|仓库地址|Our warehouse address is on the website.|b|order-intake
+port of loading|n.|起运港|The port of loading is Yantian.|b|order-intake
+port of discharge|n.|目的港|The port of discharge is Los Angeles.|b|order-intake
+Yantian|n.|盐田港|We usually ship from Yantian.|b|order-intake
+Los Angeles|n.|洛杉矶|The cargo will arrive in Los Angeles next month.|b|order-intake
+trade term|n.|贸易条款|What trade term do you prefer?|b|order-intake
+FOB|n.|离岸价|We can quote you FOB Shenzhen.|b|order-intake
+CIF|n.|到岸价|CIF includes freight and insurance.|b|order-intake
+EXW|n.|工厂交货价|EXW means you pick up the goods at the factory.|b|order-intake
+DDP|n.|完税后交货|DDP means we handle everything to your door.|b|order-intake
+payment terms|n.|付款方式|What are your usual payment terms?|b|order-intake
+USD|n.|美元|Our quote is in USD.|b|order-intake
+RMB|n.|人民币|We can also quote in RMB.|b|order-intake
+exchange rate|n.|汇率|The exchange rate changes every day.|b|order-intake
+production time|n.|生产时间|The factory needs thirty days of production time.|b|order-intake
+delivery time|n.|交货时间|What is the delivery time?|b|order-intake
+shipment date|n.|装运日期|The shipment date is around May tenth.|b|order-intake
+first order|n.|首单|For the first order, we ask for a deposit.|b|order-intake
+minimum order quantity|n.|起订量|What is your minimum order quantity?|b|order-intake
+inventory|n.|库存|Do you have enough inventory for this order?|b|order-intake
+shipping mark|n.|唛头|Please confirm the shipping marks.|b|order-intake
+total amount|n.|总金额|The total amount is 25,000 dollars.|b|order-intake
+email confirmation|n.|邮件确认|Please send me an email confirmation.|b|order-intake
+proforma invoice|n.|形式发票|I'll send you a proforma invoice for payment.|b|order-intake

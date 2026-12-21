@@ -1,0 +1,68 @@
+/* 3000 词 / 30 场景版本冒烟测试：无头 Edge + CDP */
+const { spawn } = require('child_process');
+const http = require('http');
+const fs = require('fs');
+const path = require('path');
+const { EDGE, TEMP, BASE } = require('./_env');
+const PORT = 9345;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+function getJSON(url) { return new Promise((res, rej) => { http.get(url, r => { let d = ''; r.on('data', c => d += c); r.on('end', () => { try { res(JSON.parse(d)); } catch (e) { rej(e); } }); }).on('error', rej); }); }
+(async () => {
+  fs.mkdirSync(TEMP, { recursive: true });
+  const proc = spawn(EDGE, ['--headless=new', '--disable-gpu', '--no-first-run', '--disable-extensions', '--remote-debugging-port=' + PORT, '--remote-allow-origins=*', '--user-data-dir=' + path.join(TEMP, 'profile_3000'), '--window-size=1440,1000', 'about:blank'], { stdio: 'ignore' });
+  let wsUrl = null;
+  for (let i = 0; i < 50; i++) { try { const l = await getJSON('http://127.0.0.1:' + PORT + '/json/list'); const p = l.find(t => t.type === 'page'); if (p) { wsUrl = p.webSocketDebuggerUrl; break; } } catch (e) { } await sleep(300); }
+  if (!wsUrl) { console.error('no devtools'); proc.kill(); process.exit(1); }
+  const ws = new WebSocket(wsUrl); await new Promise((res, rej) => { ws.onopen = res; ws.onerror = rej; });
+  let seq = 0; const pending = new Map(); const errors = [];
+  ws.onmessage = ev => { const m = JSON.parse(ev.data); if (m.id && pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); return; } if (m.method === 'Runtime.exceptionThrown') errors.push('EXC: ' + (m.params.exceptionDetails.exception && m.params.exceptionDetails.exception.description || m.params.exceptionDetails.text)); if (m.method === 'Runtime.consoleAPICalled' && m.params.type === 'error') errors.push('CONSOLE: ' + m.params.args.map(a => a.value || a.description).join(' ')); };
+  const send = (method, params = {}) => new Promise(res => { const id = ++seq; pending.set(id, res); ws.send(JSON.stringify({ id, method, params })); });
+  const ev = async expr => { const r = await send('Runtime.evaluate', { expression: expr, awaitPromise: true, returnByValue: true }); if (r.result && r.result.exceptionDetails) throw new Error('eval: ' + JSON.stringify(r.result.exceptionDetails).slice(0, 300)); return r.result && r.result.result ? r.result.result.value : undefined; };
+  const ok = (c, m) => { console.log((c ? '  ok: ' : '  !! FAIL: ') + m); if (!c) process.exitCode = 1; };
+  const go = async h => { await ev(`location.hash='${h}'`); await sleep(600); };
+  await send('Page.enable'); await send('Runtime.enable');
+  await send('Page.navigate', { url: BASE }); await sleep(4000);
+  const pageState = await ev("JSON.stringify({t:document.title,h:location.hash,has:typeof HY_VOCAB})");
+  console.log('  page:', pageState);
+  const data = await ev(`JSON.stringify({v:HY_VOCAB.length,s:HY_SCENARIOS.length,p:HY_PLAN.length,groups:[...new Set(HY_SCENARIOS.map(x=>x.group))],wk:[...new Set(HY_VOCAB.map(x=>x.wk))].sort(),b:HY_VOCAB.filter(x=>x.cat==='b').length,ids:HY_SCENARIOS.map(x=>x.no).join(',')})`);
+  const d = JSON.parse(data);
+  ok(d.v === 3000, 'HY_VOCAB = 3000 (got ' + d.v + ')');
+  ok(d.s === 30, 'HY_SCENARIOS = 30 (got ' + d.s + ')');
+  ok(d.p === 8, 'HY_PLAN = 8 weeks');
+  ok(d.b === 1073 && d.wk.length === 8, 'cat b=1073, 8 weeks');
+  ok(d.groups.join(',') === 'internal,client,ops,data,visit,daily' || d.groups.length === 6, 'groups = ' + d.groups.join(','));
+  await go('#/home');
+  let t = await ev(`document.querySelector('#view').innerText`);
+  ok(/今日场景/.test(t), 'home hero eyebrow 今日场景');
+  ok(/\/3000/.test(t), 'home stat shows /3000');
+  ok(/375/.test(t) || /第 1 周/.test(t), 'home week card renders');
+  await go('#/meetings');
+  let cards = await ev(`document.querySelectorAll('#sc-grid .sc-card').length`);
+  let chips = await ev(`[...document.querySelectorAll('.fchip')].map(b=>b.innerText.replace(/\\s+/g,' ')).join('|')`);
+  ok(cards === 30, 'meetings grid = 30 cards (got ' + cards + ')');
+  ok(/全部 30/.test(chips) && /访客接待 5/.test(chips) && /日常沟通 6/.test(chips), 'filters: ' + chips);
+  await ev(`document.querySelector('[data-f="visit"]').click()`); await sleep(300);
+  cards = await ev(`document.querySelectorAll('#sc-grid .sc-card').length`);
+  ok(cards === 5, 'visit filter = 5 cards (got ' + cards + ')');
+  await ev(`document.querySelector('[data-f="daily"]').click()`); await sleep(300);
+  cards = await ev(`document.querySelectorAll('#sc-grid .sc-card').length`);
+  ok(cards === 6, 'daily filter = 6 cards (got ' + cards + ')');
+  await go('#/meeting/order-intake');
+  t = await ev(`document.querySelector('#view').innerText`);
+  ok(/本场目标/.test(t) && /SCENE 25/.test(t) && /电话接受客户新订单/.test(t), 'order-intake intro renders');
+  await ev(`document.querySelector('[data-act="start"]').click()`); await sleep(900);
+  const runInfo = await ev(`JSON.stringify({must:[...document.querySelectorAll('.kw.must, .must-chip, [data-kw]')].length, txt: document.querySelector('#view').innerText.slice(0,200), mic: !!document.querySelector('#mic-btn, .mic-btn, [data-act="mic"]')})`);
+  ok(/"mic":true/.test(runInfo) || /mic/.test(await ev(`document.querySelector('#view').innerHTML.slice(0,3000)`) ), 'practice run stage has mic control');
+  await go('#/vocab');
+  t = await ev(`document.querySelector('#view').innerText`);
+  ok(/3000 词库/.test(t) && /货代职场/.test(t) && /1073/.test(t), 'vocab page shows 3000 / 货代职场 1073');
+  await go('#/drill');
+  t = await ev(`document.querySelector('#view').innerText`);
+  ok(/货代职场词/.test(t) && /375 词/.test(t), 'drill setup shows 货代职场词 & 375 词');
+  await go('#/plan');
+  t = await ev(`document.querySelector('#view').innerText`);
+  ok(/八周，把 3000 词/.test(t) && /375 词/.test(t) && /2001–2125/.test(t), 'plan page shows 8 weeks × 375');
+  ok(errors.length === 0, 'no JS errors (' + errors.length + ')' + (errors.length ? ' :: ' + errors.slice(0, 3).join(' || ') : ''));
+  console.log(process.exitCode ? 'SMOKE FAILED' : 'SMOKE PASSED');
+  ws.close(); proc.kill();
+})().catch(e => { console.error('ERR', e); process.exit(1); });
