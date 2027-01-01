@@ -21,7 +21,10 @@
   V.login = function (el) {
     var tab = 'login';
     var err = '', msg = '';
-    var lastEmail = '';
+    var saved = (window.HYCred && window.HYCred.load()) || null;
+    var lastEmail = saved ? saved.email : '';
+    var lastPwd = saved ? saved.password : '';
+    var remember = saved ? saved.on : true;
     var sent = null;            /* { kind:'signup'|'reset', email } */
     var cd = 0, cdTimer = null;
 
@@ -43,7 +46,8 @@
       if (tab === 'login') {
         return '<form class="auth-form" data-form="login" novalidate>' +
           '<label class="auth-field"><span>邮箱</span><input id="au-email" type="email" inputmode="email" autocomplete="username" placeholder="name@example.com" value="' + esc(lastEmail) + '" required></label>' +
-          '<label class="auth-field"><span>密码</span><input id="au-pwd" type="password" autocomplete="current-password" placeholder="请输入密码" required></label>' +
+          '<label class="auth-field"><span>密码</span><input id="au-pwd" type="password" autocomplete="current-password" placeholder="请输入密码" value="' + esc(lastPwd) + '" required></label>' +
+          '<label class="auth-remember"><input type="checkbox" id="au-remember"' + (remember ? ' checked' : '') + '><span>记住账号和密码<small>仅保存在本机浏览器，下次自动填入</small></span></label>' +
           '<button class="btn btn-primary auth-submit" type="submit">登录</button>' +
           '</form>';
       }
@@ -95,6 +99,10 @@
       var btn = f.querySelector('.auth-submit');
       if (btn) { btn.disabled = !!on; if (on && text) btn.textContent = text; else if (!on) btn.textContent = tab === 'login' ? '登录' : (tab === 'reset' ? '重置密码并登录' : '注册并登录'); }
     }
+
+    el.addEventListener('change', function (e) {
+      if (e.target && e.target.id === 'au-remember') remember = !!e.target.checked;
+    });
 
     el.addEventListener('click', function (e) {
       var t = e.target.closest('[data-tab]');
@@ -152,10 +160,14 @@
 
       if (kind === 'login') {
         var pwd = val('#au-pwd');
+        lastPwd = pwd;
+        var cb = el.querySelector('#au-remember');
+        if (cb) remember = !!cb.checked;
         if (!pwd) { err = '请输入密码'; paint(); return; }
         busy(true, '登录中…');
         Promise.resolve(HYCloud.signInWithPassword(email, pwd)).then(function (res) {
           if (!res || !res.ok) { err = (res && res.error) || '登录失败，请稍后重试'; paint(); return; }
+          if (window.HYCred) { if (remember) HYCred.save(email, pwd); else HYCred.clear(); }
           if (window.HY && HY.app && HY.app.afterLogin) HY.app.afterLogin();
         });
         return;
@@ -171,6 +183,7 @@
       var call = kind === 'reset' ? HYCloud.resetPassword(code, p1) : HYCloud.verifySignup(code, p1);
       Promise.resolve(call).then(function (res) {
         if (!res || !res.ok) { err = (res && res.error) || '操作失败，请稍后重试'; paint(); return; }
+        if (window.HYCred) HYCred.save(email, p1);
         if (window.HY && HY.app && HY.app.afterLogin) HY.app.afterLogin();
       });
     });

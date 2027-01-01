@@ -153,7 +153,7 @@
       var btn = el.querySelector('#pw-submit');
       if (btn) { btn.disabled = true; btn.textContent = '保存中…'; }
       Promise.resolve(HYCloud.changePassword(oldP, n1)).then(function (res) {
-        if (res && res.ok) { pwdMsg = '密码已修改，下次登录请使用新密码。'; pwdErr = false; }
+        if (res && res.ok) { pwdMsg = '密码已修改，下次登录请使用新密码。'; pwdErr = false; if (window.HYCred) HYCred.updatePassword(n1); }
         else { pwdMsg = (res && res.error) || '修改失败，请稍后重试'; pwdErr = true; }
         paint();
       });

@@ -564,3 +564,34 @@
   /* SDK 已在本文件之前同步加载；这里立即开始恢复会话 */
   init();
 })();
+
+/* 记住上次登录的账号密码：仅保存在本机浏览器，打开登录页时自动填入 */
+window.HYCred = (function () {
+  var KEY = 'huiyan_remember_v1';
+  function enc(s) { try { return btoa(unescape(encodeURIComponent(String(s || '')))); } catch (e) { return ''; } }
+  function dec(s) { try { return decodeURIComponent(escape(atob(String(s || '')))); } catch (e) { return ''; } }
+  return {
+    load: function () {
+      try {
+        var raw = localStorage.getItem(KEY);
+        if (!raw) return null;
+        var o = JSON.parse(raw);
+        if (!o || !o.email) return null;
+        return { email: String(o.email), password: dec(o.pwd), on: o.on !== false };
+      } catch (e) { return null; }
+    },
+    save: function (email, password) {
+      try { localStorage.setItem(KEY, JSON.stringify({ email: String(email || ''), pwd: enc(password), on: true })); } catch (e) { }
+    },
+    clear: function () { try { localStorage.removeItem(KEY); } catch (e) { } },
+    updatePassword: function (password) {
+      try {
+        var raw = localStorage.getItem(KEY);
+        if (!raw) return;
+        var o = JSON.parse(raw);
+        o.pwd = enc(password); o.on = true;
+        localStorage.setItem(KEY, JSON.stringify(o));
+      } catch (e) { }
+    }
+  };
+})();
