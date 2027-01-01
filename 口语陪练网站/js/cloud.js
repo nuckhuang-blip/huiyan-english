@@ -1,7 +1,9 @@
-/* 云服务接入：WorkBuddy 账号登录 + 学习进度云端同步（WorkBuddy Cloud Service）
- * - 登录：WorkBuddy 账号 OAuth（同标签页往返，回调在启动时优先处理）
+/* 账号与云同步（WorkBuddy 云服务）
+ * - 登录：邮箱 + 密码（auth.signInWithPassword）
+ * - 注册：邮箱验证码 + 设置密码（sendOtp → verifyOtp(password)）
+ * - 找回密码：邮箱验证码 + 新密码（resetPasswordForEmail → updateUser）
  * - 数据：public.practice_states 表，每个账号一行 JSONB 快照，RLS 按 owner_id 隔离
- * - 离线优先：未登录或断网时继续写 localStorage；登录后与云端合并并自动上传
+ * - 线上域名强制登录（gate）；本机文件 / 预览环境不拦截，便于开发预览
  */
 (function () {
   /* 来自 workbuddy_cloud_service 激活结果的 publicConfig（可安全放在前端） */
@@ -19,17 +21,20 @@
   var initPromise = null;
   var timer = null, dirty = false;
   var listeners = [];
+  var pendingSignup = null;   /* { email, verificationId, isExistingUser } */
+  var savedEmail = '';        /* 当前会话邮箱：令牌里不含邮箱，登录/注册时记下，恢复会话时用 getUser 补 */
+  var pendingReset = null;    /* { email, updateUser } */
   var state = { ready: false, status: 'guest', error: '', at: 0, busy: false };
 
   function icon(n, s) { return window.HY && HY.util ? HY.util.icon(n, s) : ''; }
   function esc(s) {
-    if (window.HY && HY.util) return HY.util.esc(s);
+    if (window.HY && HY.util) return window.HY.util.esc(s);
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
   function toast(msg, type, ms) {
-    if (window.HY && HY.util) HY.util.toast(msg, type, ms);
+    if (window.HY && HY.util) window.HY.util.toast(msg, type, ms);
   }
   function safeStore(key, val) {
     try { if (val == null) localStorage.removeItem(key); else localStorage.setItem(key, val); } catch (e) { }
@@ -38,26 +43,38 @@
 
   function userOf(s) {
     var u = (s && s.user) || {};
-    return { id: u.id || '', name: u.name || '', avatarUrl: u.avatarUrl || '' };
+    var raw = u.raw || {};
+    var meta = raw.user_metadata || {};
+    var email = u.email || raw.email || meta.email || savedEmail || '';
+    var name = u.name || raw.name || meta.name || meta.username || (email ? String(email).split('@')[0] : '');
+    return { id: u.id || raw.sub || raw.id || '', name: name || '已登录用户', email: email, avatarUrl: u.avatarUrl || u.avatar_url || '' };
   }
 
   function errorText(err) {
-    if (!err) return '请求失败，请稍后重试';
-    var msg = typeof err === 'string' ? err : (err.message || err.error_description || err.msg || '');
-    if (!msg) msg = '请求失败，请稍后重试';
-    if (/login_required|unauthenticated|invalid_grant|未登录/i.test(msg)) return '登录已失效，请重新登录';
-    if (/requires oauthRelayBaseUrl|PKCE|sessionStorage|WebCrypto/i.test(msg)) return '当前环境不支持登录跳转，请在线上地址的浏览器中登录';
-    if (/network|fetch|Failed to fetch|timed out|timeout|offline/i.test(msg)) return '网络连接失败，请检查网络后重试';
-    if (/quota|rate.?limit|429|额度/i.test(msg)) return '云服务繁忙或额度不足，请稍后重试';
-    if (/42P01|does not exist/i.test(msg)) return '云端数据表尚未就绪，请稍后重试';
-    if (/42501|row-level|permission denied|RLS/i.test(msg)) return '没有权限访问云端数据，请重新登录后再试';
-    if (/未打开|not enabled|disabled/i.test(msg)) return msg;
-    return msg;
+    if (!err) return '操作失败，请稍后重试';
+    var msg = typeof err === 'string' ? err : (err.message || err.error_description || err.error || err.code || '');
+    var s = String(msg || '');
+    if (/invalid_username_or_password|username or password incorrect|INVALID_USERNAME_OR_PASSWORD/i.test(s)) return '邮箱或密码不正确，请重试';
+    if (/already exists|user.*exist|EMAIL_EXISTS|already registered|already been registered|email.*taken/i.test(s)) return '这个邮箱已经注册过了，请直接登录';
+    if (/verification|验证码/i.test(s) && !/requires|verificationToken/i.test(s)) return '验证码不正确或已过期，请重新获取';
+    if (/password/i.test(s) && /(weak|short|invalid|at least|least|require|length|too small|strength)/i.test(s)) return '密码不符合要求，请至少输入 6 位';
+    if (/rate|too many|frequent|quota|limit/i.test(s)) return '操作太频繁或额度不足，请稍后再试';
+    if (/network|failed to fetch|timed out|timeout|offline/i.test(s)) return '网络连接失败，请检查网络后重试';
+    if (/requires oauthRelayBaseUrl|WebCrypto|insecure/i.test(s)) return '当前环境不支持登录，请在线上地址的浏览器中登录';
+    if (/login_required|unauthenticated|invalid_grant|未登录/i.test(s)) return '登录已失效，请重新登录';
+    if (/42P01|does not exist/i.test(s)) return '云端数据表尚未就绪，请稍后重试';
+    if (/42501|row-level|permission denied|RLS/i.test(s)) return '没有权限访问云端数据，请重新登录后再试';
+    if (/requires a password|requires email|invalid.*email/i.test(s)) return '请输入正确的邮箱地址';
+    if (/未打开|not enabled|disabled/i.test(s)) return s;
+    return s || '操作失败，请稍后重试';
   }
 
   function isPublishedOrigin() {
     try { return location.origin === new URL(PUBLIC_CONFIG.endpoint).origin; } catch (e) { return false; }
   }
+
+  /* 线上域名必须登录后才能进入应用；本地文件与预览窗口放行，便于开发 */
+  function gate() { return isPublishedOrigin(); }
 
   function getCloud() {
     if (cloud) return cloud;
@@ -199,7 +216,7 @@
     state.status = 'syncing'; state.error = '';
     emit();
 
-    var uid = userOf(session).id;
+    var u = userOf(session), uid = u.id;
     var prevOwner = readOwner();
     var allowMerge = !(prevOwner && uid && prevOwner !== uid);
 
@@ -213,7 +230,7 @@
         HYStore.replaceState(mergeStates(JSON.parse(JSON.stringify(HYStore.state)), remote));
       }
       /* 云端没有记录时，直接把本机状态作为第一份上传 */
-      return pushState(c, HYStore.state, userOf(session).name || null);
+      return pushState(c, HYStore.state, u.email || u.name || null);
     }).then(function () {
       if (uid) safeStore(OWNER_KEY, uid);
       finishCycle(true);
@@ -244,7 +261,7 @@
   }
 
   function syncNow() {
-    if (!session) { toast('请先登录 WorkBuddy 账号', 'warn', 2200); return Promise.resolve(false); }
+    if (!session) { toast('请先登录账号', 'warn', 2200); return Promise.resolve(false); }
     if (state.busy) return Promise.resolve(false);
     return syncCycle().then(function (ok) {
       if (ok) toast('已同步到云端', 'ok', 2000);
@@ -253,64 +270,11 @@
     });
   }
 
-  function signIn() {
-    var c = getCloud();
-    if (!c) {
-      state.error = sdkError || '云服务不可用';
-      emit();
-      toast(state.error, 'warn', 3200);
-      return Promise.resolve(false);
-    }
-    if (!isPublishedOrigin()) {
-      state.error = '请在线上地址 ' + PUBLIC_CONFIG.endpoint + ' 登录；本地文件或预览窗口里云端会拒绝授权';
-      emit();
-      toast('请通过线上地址打开后再登录', 'warn', 3200);
-      return Promise.resolve(false);
-    }
-    var back;
-    try { back = new URL(location.href); } catch (e) { back = new URL(PUBLIC_CONFIG.endpoint + '/'); }
-    back.pathname = '/';
-    ['code', 'state', 'provider'].forEach(function (k) { back.searchParams.delete(k); });
+  /* ---------------- 账号体系：邮箱 + 密码 ---------------- */
+  function validEmail(e) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(e || '').trim()); }
 
-    state.busy = true; state.error = '';
-    emit();
-    return Promise.resolve(c.auth.signInWithOAuth({ provider: 'workbuddy', redirectTo: back.toString() })).then(function (res) {
-      if (!res || res.error || !res.data || !res.data.url) {
-        state.busy = false;
-        state.error = '发起登录失败：' + errorText(res && res.error);
-        emit();
-        toast(state.error, 'warn', 3400);
-        return false;
-      }
-      /* 同标签页跳转，PKCE verifier 保存在本标签页 sessionStorage 里 */
-      location.assign(res.data.url);
-      return true;
-    }).catch(function (err) {
-      state.busy = false;
-      state.error = '发起登录失败：' + errorText(err);
-      emit();
-      return false;
-    });
-  }
-
-  function signOut() {
-    var c = getCloud();
-    clearTimeout(timer); timer = null; dirty = false;
-    if (!c) { session = null; state.status = 'guest'; state.error = ''; emit(); return Promise.resolve(); }
-    return Promise.resolve(c.auth.signOut()).catch(function () { }).then(function () {
-      session = null;
-      state.busy = false;
-      state.status = 'guest';
-      state.error = '';
-      emit();
-      toast('已退出登录，本机记录仍然保留', 'ok', 2200);
-    });
-  }
-
-  function cleanCallback(url, showAccount) {
-    ['code', 'state', 'provider'].forEach(function (k) { url.searchParams.delete(k); });
-    try { history.replaceState(null, '', url.pathname + url.search + url.hash); } catch (e) { }
-    if (showAccount && !location.hash) { try { location.hash = '#/account'; } catch (e) { } }
+  function notOnline() {
+    return '请通过线上地址 ' + PUBLIC_CONFIG.endpoint + ' 打开后再登录（本机文件或预览窗口无法连接账号服务）';
   }
 
   function setSession(s) {
@@ -318,38 +282,170 @@
     if (!session) { state.status = 'guest'; state.at = 0; }
   }
 
-  function continueNormal() {
-    var c = getCloud();
-    if (!c) return Promise.resolve(false);
-    return Promise.resolve(c.auth.getSession()).then(function (res) {
-      if (res && res.error) {
-        /* 网络类错误不阻断本地使用；会话失效则回到未登录 */
-        setSession(null);
-        state.error = /login_required|unauthenticated|invalid_grant/i.test(res.error.message || '') ? '' : ('恢复登录状态失败：' + errorText(res.error));
-        emit();
-        return false;
-      }
-      var s = res && res.data ? res.data : null;
-      if (!s || !s.user || s.user.isAnonymous) {
-        setSession(null);
-        if (!state.error) state.error = '';
-        emit();
-        return false;
-      }
-      setSession(s);
-      state.error = '';
-      state.status = 'syncing';
-      emit();
-      return syncCycle().then(function (ok) { return ok; });
-    }).catch(function (err) {
-      setSession(null);
-      state.error = '恢复登录状态失败：' + errorText(err);
-      emit();
-      return false;
+  function enterWithSession(s) {
+    setSession(s);
+    state.busy = false;
+    state.status = 'syncing';
+    state.error = '';
+    emit();
+    return syncCycle().then(function (ok) {
+      return { ok: true, synced: ok };
     });
   }
 
-  /* 启动：先处理 OAuth 回调，再恢复已有会话；完成后才把 ready 置为 true */
+  /* 邮箱 + 密码登录 */
+  function signInWithPassword(email, password) {
+    email = String(email || '').trim();
+    if (!validEmail(email)) return Promise.resolve({ ok: false, error: '请输入正确的邮箱地址' });
+    if (!password) return Promise.resolve({ ok: false, error: '请输入密码' });
+    if (!isPublishedOrigin()) return Promise.resolve({ ok: false, error: notOnline() });
+    var c = getCloud();
+    if (!c) { state.error = sdkError; emit(); return Promise.resolve({ ok: false, error: sdkError }); }
+    state.busy = true; state.error = ''; emit();
+    return Promise.resolve(c.auth.signInWithPassword({ email: email, password: password })).then(function (res) {
+      if (!res || res.error) {
+        state.busy = false;
+        var msg = errorText(res && res.error);
+        state.error = msg; emit();
+        return { ok: false, error: msg };
+      }
+      savedEmail = email;
+      return enterWithSession(res.data);
+    }).catch(function (err) {
+      state.busy = false;
+      var msg = errorText(err); state.error = msg; emit();
+      return { ok: false, error: msg };
+    });
+  }
+
+  /* 发送邮箱验证码：mode = 'signup'（注册）| 'reset'（找回密码） */
+  function sendCode(email, mode) {
+    email = String(email || '').trim();
+    mode = mode === 'reset' ? 'reset' : 'signup';
+    if (!validEmail(email)) return Promise.resolve({ ok: false, error: '请输入正确的邮箱地址' });
+    if (!isPublishedOrigin()) return Promise.resolve({ ok: false, error: notOnline() });
+    var c = getCloud();
+    if (!c) { state.error = sdkError; emit(); return Promise.resolve({ ok: false, error: sdkError }); }
+    state.busy = true; state.error = ''; emit();
+    if (mode === 'reset') {
+      return Promise.resolve(c.auth.resetPasswordForEmail(email)).then(function (res) {
+        state.busy = false;
+        if (!res || res.error || !res.data || typeof res.data.updateUser !== 'function') {
+          var msg = errorText(res && res.error); state.error = msg; emit();
+          return { ok: false, error: msg };
+        }
+        pendingReset = { email: email, updateUser: res.data.updateUser };
+        emit();
+        return { ok: true };
+      }).catch(function (err) {
+        state.busy = false;
+        var msg = errorText(err); state.error = msg; emit();
+        return { ok: false, error: msg };
+      });
+    }
+    return Promise.resolve(c.auth.sendOtp({ email: email })).then(function (res) {
+      state.busy = false;
+      if (!res || res.error || !res.data || !res.data.verificationId) {
+        var msg = errorText(res && res.error); state.error = msg; emit();
+        return { ok: false, error: msg };
+      }
+      pendingSignup = { email: email, verificationId: res.data.verificationId, isExistingUser: res.data.isExistingUser === true };
+      emit();
+      return { ok: true, isExistingUser: pendingSignup.isExistingUser };
+    }).catch(function (err) {
+      state.busy = false;
+      var msg = errorText(err); state.error = msg; emit();
+      return { ok: false, error: msg };
+    });
+  }
+
+  /* 注册：验证邮箱验证码并设置密码，成功后自动登录 */
+  function verifySignup(code, password) {
+    code = String(code || '').trim();
+    var p = pendingSignup;
+    if (!p) return Promise.resolve({ ok: false, error: '请先获取邮箱验证码' });
+    if (!code) return Promise.resolve({ ok: false, error: '请输入邮箱验证码' });
+    if (!p.isExistingUser && (!password || String(password).length < 6)) return Promise.resolve({ ok: false, error: '请设置至少 6 位的密码' });
+    if (!isPublishedOrigin()) return Promise.resolve({ ok: false, error: notOnline() });
+    var c = getCloud();
+    if (!c) return Promise.resolve({ ok: false, error: sdkError });
+    state.busy = true; state.error = ''; emit();
+    return Promise.resolve(c.auth.verifyOtp({
+      email: p.email, verificationId: p.verificationId, isExistingUser: p.isExistingUser,
+      token: code, password: p.isExistingUser ? undefined : password
+    })).then(function (res) {
+      if (!res || res.error) {
+        state.busy = false;
+        var msg = errorText(res && res.error); state.error = msg; emit();
+        return { ok: false, error: msg };
+      }
+      pendingSignup = null;
+      savedEmail = p.email;
+      return enterWithSession(res.data);
+    }).catch(function (err) {
+      state.busy = false;
+      var msg = errorText(err); state.error = msg; emit();
+      return { ok: false, error: msg };
+    });
+  }
+
+  /* 找回密码：邮箱验证码 + 新密码，成功后自动登录 */
+  function resetPassword(code, newPassword) {
+    code = String(code || '').trim();
+    var p = pendingReset;
+    if (!p) return Promise.resolve({ ok: false, error: '请先获取邮箱验证码' });
+    if (!code) return Promise.resolve({ ok: false, error: '请输入邮箱验证码' });
+    if (!newPassword || String(newPassword).length < 6) return Promise.resolve({ ok: false, error: '请设置至少 6 位的新密码' });
+    if (!isPublishedOrigin()) return Promise.resolve({ ok: false, error: notOnline() });
+    var c = getCloud();
+    if (!c) return Promise.resolve({ ok: false, error: sdkError });
+    state.busy = true; state.error = ''; emit();
+    return Promise.resolve(p.updateUser({ nonce: code, password: newPassword })).then(function (res) {
+      if (!res || res.error) {
+        state.busy = false;
+        var msg = errorText(res && res.error); state.error = msg; emit();
+        return { ok: false, error: msg };
+      }
+      pendingReset = null;
+      savedEmail = p.email;
+      return enterWithSession(res.data);
+    }).catch(function (err) {
+      state.busy = false;
+      var msg = errorText(err); state.error = msg; emit();
+      return { ok: false, error: msg };
+    });
+  }
+
+  /* 登录后修改密码 */
+  function changePassword(oldPassword, newPassword) {
+    if (!oldPassword) return Promise.resolve({ ok: false, error: '请输入当前密码' });
+    if (!newPassword || String(newPassword).length < 6) return Promise.resolve({ ok: false, error: '新密码至少 6 位' });
+    if (oldPassword === newPassword) return Promise.resolve({ ok: false, error: '新密码不能和当前密码相同' });
+    var c = getCloud();
+    if (!c) return Promise.resolve({ ok: false, error: sdkError || '云服务不可用' });
+    return Promise.resolve(c.auth.resetPasswordForOld({ oldPassword: oldPassword, newPassword: newPassword })).then(function (res) {
+      if (!res || res.error) return { ok: false, error: errorText(res && res.error) };
+      return { ok: true };
+    }).catch(function (err) {
+      return { ok: false, error: errorText(err) };
+    });
+  }
+
+  function signOut() {
+    var c = getCloud();
+    clearTimeout(timer); timer = null; dirty = false;
+    pendingSignup = null; pendingReset = null;
+    if (!c) { setSession(null); state.busy = false; state.error = ''; emit(); return Promise.resolve(); }
+    return Promise.resolve(c.auth.signOut()).catch(function () { }).then(function () {
+      setSession(null);
+      savedEmail = '';
+      state.busy = false;
+      state.error = '';
+      emit();
+    });
+  }
+
+  /* 启动：恢复已有会话并同步；完成后把 ready 置为 true */
   function init() {
     if (initPromise) return initPromise;
     initPromise = new Promise(function (resolve) {
@@ -361,59 +457,38 @@
         resolve(false);
         return;
       }
-      var url;
-      try { url = new URL(location.href); } catch (e) { url = null; }
-      var hasCb = !!(url && (url.searchParams.has('code') || url.searchParams.has('error')));
-      if (!hasCb) {
-        continueNormal().then(function (ok) { state.ready = true; emit(); resolve(ok); });
-        return;
-      }
-      var provider = url.searchParams.get('provider');
-      if (provider !== 'workbuddy' || typeof c.auth.handleWorkBuddyCallback !== 'function') {
-        cleanCallback(url, true);
-        state.ready = true;
-        state.error = '授权回调缺少有效的登录方式，请重新点击登录。';
-        setSession(null);
-        emit();
-        resolve(false);
-        return;
-      }
-      Promise.resolve(c.auth.handleWorkBuddyCallback.call(c.auth)).then(function (res) {
-        res = res || {};
-        if (res.error) {
-          cleanCallback(url, true);
+      Promise.resolve(c.auth.getSession()).then(function (res) {
+        if (res && res.error) {
           setSession(null);
-          state.ready = true;
-          state.error = '登录失败：' + errorText(res.error);
+          if (isPublishedOrigin()) state.error = errorText(res.error);
           emit();
-          toast(state.error, 'warn', 3600);
-          resolve(false);
-          return;
+          return false;
         }
-        if (res.data) {
-          cleanCallback(url, false);
-          setSession(res.data);
-          state.error = '';
-          state.status = 'syncing';
+        var s = res && res.data ? res.data : null;
+        if (!s || !s.user || s.user.isAnonymous) {
+          setSession(null);
           emit();
-          syncCycle().then(function (ok) {
-            state.ready = true;
-            emit();
-            if (ok) toast('登录成功，学习进度已同步到云端', 'ok', 2600);
-            resolve(true);
-          });
-          return;
+          return false;
         }
-        /* 不是登录回调（或已处理过）：恢复会话 */
-        cleanCallback(url, false);
-        continueNormal().then(function (ok) { state.ready = true; emit(); resolve(ok); });
-      }).catch(function (err) {
-        cleanCallback(url, true);
-        setSession(null);
-        state.ready = true;
-        state.error = '登录处理失败：' + errorText(err);
+        setSession(s);
+        state.status = 'syncing';
         emit();
-        resolve(false);
+        return Promise.resolve(c.auth.getUser()).then(function (ur) {
+          if (ur && ur.data) {
+            if (!session.user) session.user = {};
+            if (ur.data.email) { session.user.email = ur.data.email; if (!session.user.name) session.user.name = ur.data.name || ''; }
+            savedEmail = session.user.email || savedEmail;
+          }
+        }).catch(function () { }).then(function () { return syncCycle(); });
+      }).catch(function (err) {
+        setSession(null);
+        if (isPublishedOrigin()) state.error = errorText(err);
+        emit();
+        return false;
+      }).then(function (ok) {
+        state.ready = true;
+        emit();
+        resolve(!!ok);
       });
     });
     return initPromise;
@@ -439,7 +514,11 @@
     if (!state.ready) {
       html = '<div class="sc-ico">' + icon('cloud', 16) + '</div><div><b>正在连接云服务…</b><small>请稍候</small></div>';
     } else if (!session) {
-      html = '<div class="sc-ico">' + icon('cloud', 16) + '</div><div><b>云同步未开启</b><small>登录后跨设备保存进度</small></div>';
+      if (gate()) {
+        html = '<div class="sc-ico">' + icon('cloud', 16) + '</div><div><b>请先登录</b><small>登录后保存学习进度</small></div>';
+      } else {
+        html = '<div class="sc-ico">' + icon('cloud', 16) + '</div><div><b>本地预览模式</b><small>登录请到线上地址</small></div>';
+      }
     } else {
       cls = ' on ' + state.status;
       var sub = state.status === 'error' ? '点击查看并重试'
@@ -462,7 +541,12 @@
     get at() { return state.at; },
     get busy() { return state.busy; },
     init: init,
-    signIn: signIn,
+    gate: gate,
+    signInWithPassword: signInWithPassword,
+    sendCode: sendCode,
+    verifySignup: verifySignup,
+    resetPassword: resetPassword,
+    changePassword: changePassword,
     signOut: signOut,
     syncNow: syncNow,
     onLocalChange: onLocalChange,
@@ -477,6 +561,6 @@
     if (session && (state.status === 'error' || state.status === 'pending') && !state.busy) schedule();
   });
 
-  /* SDK 已在本文件之前同步加载；这里立即开始恢复会话/处理登录回调 */
+  /* SDK 已在本文件之前同步加载；这里立即开始恢复会话 */
   init();
 })();

@@ -35,18 +35,10 @@
 
   var GROUP_LABEL = { internal: '内部会议', client: '客户沟通', ops: '异常与谈判', data: '数据与项目', daily: '日常沟通', visit: '访客接待' };
 
-  /* 首页：云同步入口条（未登录引导开启，已登录显示同步状态） */
+  /* 首页：账号入口条（已登录显示账号与同步状态；未登录时不显示，线上会被登录页拦截） */
   function cloudStrip() {
     var c = window.HYCloud;
-    if (!c) return '';
-    if (!c.signedIn) {
-      var online = !c.isPublishedOrigin || c.isPublishedOrigin();
-      var tip = online ? '用 WorkBuddy 账号登录，换电脑、换浏览器也能接着练' : '在线上地址打开才能登录同步；本机进度不受影响';
-      return '<a class="cloud-strip" id="cloud-strip" href="#/account">' +
-        '<span class="cs-ico">' + icon('cloud', 17) + '</span>' +
-        '<span class="cs-txt"><b>开启云同步</b><small>' + esc(tip) + '</small></span>' +
-        '<span class="cs-go">去登录 ' + icon('chevronRight', 13) + '</span></a>';
-    }
+    if (!c || !c.signedIn) return '';
     var u = c.user || {};
     var label = c.statusLabel ? c.statusLabel() : '已开启';
     var err = c.status === 'error' ? ' err' : '';
