@@ -71,6 +71,35 @@
     } catch (e) { return ''; }
   }
 
+  /* 没先选中、直接对着单词右键时：按光标位置取光标下的那个英文单词并选中它 */
+  function wordAtPoint(x, y) {
+    try {
+      var range = null;
+      if (document.caretRangeFromPoint) range = document.caretRangeFromPoint(x, y);
+      else if (document.caretPositionFromPoint) {
+        var p = document.caretPositionFromPoint(x, y);
+        if (p && p.offsetNode) { range = document.createRange(); range.setStart(p.offsetNode, p.offset); }
+      }
+      if (!range || !range.startContainer || range.startContainer.nodeType !== 3) return '';
+      var node = range.startContainer, text = node.data, pos = range.startOffset;
+      if (pos >= text.length) pos = text.length - 1;
+      if (pos < 0) return '';
+      var isCh = function (c) { return /[A-Za-z'\-]/.test(c); };
+      if (!isCh(text[pos]) && !(pos > 0 && isCh(text[pos - 1]))) return '';
+      if (!isCh(text[pos]) && pos > 0) pos--;
+      var s = pos, e = pos;
+      while (s > 0 && isCh(text[s - 1])) s--;
+      while (e < text.length - 1 && isCh(text[e + 1])) e++;
+      var word = text.slice(s, e + 1);
+      if (!/[A-Za-z]/.test(word)) return '';
+      var r2 = document.createRange();
+      r2.setStart(node, s); r2.setEnd(node, e + 1);
+      var sel2 = window.getSelection();
+      sel2.removeAllRanges(); sel2.addRange(r2);
+      return word;
+    } catch (e) { return ''; }
+  }
+
   function addWord(word, ex) {
     var w = clean(word);
     if (!w) return;
@@ -95,7 +124,12 @@
     if (t && t.closest && t.closest('input, textarea, [contenteditable="true"], #ctx-menu')) return;
     var sel = window.getSelection ? window.getSelection() : null;
     var w = clean(sel ? String(sel) : '');
-    if (!validWord(w)) { hide(); return; }
+    if (!validWord(w)) {
+      /* 没有先选中文本：取鼠标下的单词并自动选中 */
+      w = clean(wordAtPoint(e.clientX, e.clientY));
+      if (!validWord(w)) { hide(); return; }
+      sel = window.getSelection ? window.getSelection() : null;
+    }
     var ex = contextOf(sel, w);
     cur = { w: w, ex: ex };
     e.preventDefault();
