@@ -155,8 +155,9 @@
   }
 
   /* ---------------- 语音识别 ----------------
-     只在用户主动点「结束」时才停止并提交：不做静音自动收尾，也不设最长时长上限。
-     浏览器自行结束识别会话（静音超时、服务断开等）时自动续听，绝不自动提交。 */
+     只在用户主动点「结束」时才停止并提交：不做静音自动收尾，不设最长时长上限。
+     浏览器自行结束识别会话（静音超时、服务断开、单次会话时长到顶等）时自动续听；
+     重启失败也会一直重试，绝不自动提交，只认用户按停。 */
   function createSTT(handlers) {
     handlers = handlers || {};
     var rec = null, finalText = '', shownText = '', active = false, done = false, stopping = false;
@@ -212,7 +213,7 @@
       };
       return true;
     }
-    function resume() {
+    function resume(wait) {
       if (done || stopping || !active) return;
       clearTimeout(restartTimer);
       restartTimer = setTimeout(function () {
@@ -222,11 +223,11 @@
           rec.start();
         } catch (e) {
           restartCount++;
-          if (restartCount >= 5) { finish(shownText || finalText, true); return; }
-          attach(); // 换一个识别实例再试
-          resume();
+          rec = null;
+          /* 重启失败：继续重试（间隔略拉长），绝不自动提交；只有用户按停才结束 */
+          resume(Math.min(1200, 200 + restartCount * 120));
         }
-      }, 200);
+      }, typeof wait === 'number' ? wait : 200);
     }
     function start() {
       if (!SR) { if (handlers.onError) handlers.onError('unsupported'); return false; }

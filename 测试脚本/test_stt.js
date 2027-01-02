@@ -92,7 +92,7 @@ function fire(rec, parts) { // parts: [{t:'text', final:bool}]
   await sleep(1800);
   assert.strictEqual(log.end.length, 1, 'close timer does not double submit');
 
-  // 6) restart failures: after 5 failed restarts, ends with what was heard (never hangs)
+  // 6) 长时间录音：浏览器反复自行结束 + 重启连续失败，都不自动提交；恢复后继续，直到用户按停
   log = { start: 0, interim: [], end: [], err: [], notice: [] };
   instances = [];
   const stt2 = HYSpeech.createSTT({
@@ -102,15 +102,32 @@ function fire(rec, parts) { // parts: [{t:'text', final:bool}]
   stt2.start();
   const a = instances[0];
   fire(a, [{ t: 'hello team', final: true }]);
-  FakeSR.prototype.failStart = 0;
-  // make every future start fail
+  // 浏览器自行结束 12 次（模拟静音超时 / 单次会话时长到顶），每次都应自动续听，不提交
+  for (let i = 0; i < 12; i++) {
+    const cur = instances[instances.length - 1];
+    cur.onend();
+    await sleep(260);
+    assert.strictEqual(log.end.length, 0, 'auto-ended session must not submit (round ' + i + ')');
+    assert.strictEqual(stt2.isActive(), true, 'still listening after browser auto-end (round ' + i + ')');
+  }
+  // 让后续 start 连续失败若干次（模拟识别服务暂时起不来）
   const origStart = FakeSR.prototype.start;
   FakeSR.prototype.start = function () { this.failStart = 1; return origStart.call(this); };
-  a.onend();
-  await sleep(2500);
+  instances[instances.length - 1].onend();
+  await sleep(2600);
+  assert.strictEqual(log.end.length, 0, 'restart failures must not auto-submit');
+  assert.strictEqual(stt2.isActive(), true, 'still trying to resume (no time limit)');
+  // 服务恢复后继续识别，前面的话仍然保留
   FakeSR.prototype.start = origStart;
-  assert.strictEqual(log.end.length, 1, 'gave up after repeated restart failures');
-  assert.strictEqual(log.end[0], 'hello team', 'keeps captured text on give-up');
+  await sleep(1800);
+  const last = instances[instances.length - 1];
+  assert(last.started, 'resumed after failures cleared');
+  fire(last, [{ t: 'the vessel is delayed by two days', final: true }]);
+  // 只有用户按停才提交
+  stt2.stop();
+  await sleep(80);
+  assert.strictEqual(log.end.length, 1, 'submitted once on user stop');
+  assert.strictEqual(log.end[0], 'hello team the vessel is delayed by two days');
   assert.strictEqual(stt2.isActive(), false);
 
   // 7) fatal error (network) -> onError, ended
