@@ -171,12 +171,22 @@
 
     var lAt = num(local.meta && local.meta.updatedAt), rAt = num(remote.meta && remote.meta.updatedAt);
     var settings = Object.assign({}, (rAt > lAt ? remote.settings : local.settings) || {});
+    var customMap = {};
+    (local.custom || []).concat(remote.custom || []).forEach(function (x) {
+      if (!x || !x.w) return;
+      var k = HYStore.normWord(x.w);
+      if (!k) return;
+      if (!customMap[k]) customMap[k] = { w: k, ex: String(x.ex || '').slice(0, 200), ts: num(x.ts) };
+      else { if (!customMap[k].ex && x.ex) customMap[k].ex = String(x.ex).slice(0, 200); customMap[k].ts = Math.max(num(customMap[k].ts), num(x.ts)); }
+    });
+    var custom = Object.keys(customMap).map(function (k) { return customMap[k]; }).sort(function (a, b) { return b.ts - a.ts; });
     return {
       vocab: vocab,
       sessions: mergeList(local.sessions, remote.sessions, keyOfSess),
       drills: mergeList(local.drills, remote.drills, keyOfDrill),
       days: days,
       settings: settings,
+      custom: custom,
       meta: { updatedAt: Math.max(lAt, rAt) }
     };
   }

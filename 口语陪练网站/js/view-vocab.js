@@ -21,6 +21,14 @@
     }
     function filtered() {
       var q = f.q.trim().toLowerCase();
+      if (f.cat === 'my') {
+        return HYStore.customWords().filter(function (x) {
+          if (!q) return true;
+          return (x.w || '').toLowerCase().indexOf(q) >= 0 || (x.ex || '').toLowerCase().indexOf(q) >= 0;
+        }).map(function (x, idx) {
+          return { i: 'my:' + idx, w: x.w, ipa: '', pos: '', cn: '', ex: x.ex || '', cat: 'my', wk: 0 };
+        });
+      }
       return window.HY_VOCAB.filter(function (v) {
         if (f.wk && v.wk !== Number(f.wk)) return false;
         if (f.cat && v.cat !== f.cat) return false;
@@ -40,7 +48,22 @@
         return escEx.replace(new RegExp('\\b(' + w + '(?:s|es|ed|d|ing)?)\\b', 'i'), '<mark>$1</mark>');
       } catch (e) { return escEx; }
     }
+    function rowMyHtml(v) {
+      return '<div class="v-row v-row-my" data-id="' + esc(v.i) + '">' +
+        '<div class="v-idx">' + icon('book', 15) + '</div>' +
+        '<div class="v-main">' +
+          '<div class="v-l1"><span class="v-word">' + esc(v.w) + '</span><span class="v-biz v-my">我的词库</span></div>' +
+          '<div class="v-ex">' + (v.ex ? esc(v.ex) : '划词收录的单词，暂无上下文例句') + '</div>' +
+        '</div>' +
+        '<div class="v-acts">' +
+          '<button class="btn-icon" data-say="' + esc(v.w) + '" title="朗读单词">' + icon('volume', 16) + '</button>' +
+          '<button class="v-master v-rm" data-rm="' + esc(v.w) + '" title="从我的词库移除">' + icon('x', 16) + '</button>' +
+        '</div>' +
+      '</div>';
+    }
+
     function rowHtml(v) {
+      if (v.cat === 'my') return rowMyHtml(v);
       var st = HYStore.vget(v.i);
       return '<div class="v-row" data-id="' + v.i + '">' +
         '<div class="v-idx">' + String(v.i).padStart(3, '0') + '</div>' +
@@ -77,9 +100,10 @@
         '<select id="v-wk" class="sel" aria-label="按周次筛选"><option value="">全部周次</option>' +
           HY_PLAN.map(function (p) { return '<option value="' + p.wk + '">W' + p.wk + ' · ' + esc(p.theme) + '</option>'; }).join('') +
         '</select>' +
-        '<div class="v-seg" id="v-cat"><button class="on" data-cat="">全部</button><button data-cat="g">通用高频</button><button data-cat="b">货代职场</button></div>' +
+        '<div class="v-seg" id="v-cat"><button class="on" data-cat="">全部</button><button data-cat="g">通用高频</button><button data-cat="b">货代职场</button><button data-cat="my">我的词库</button></div>' +
         '<select id="v-st" class="sel" aria-label="按掌握状态筛选"><option value="">全部状态</option><option value="0">未学</option><option value="1">学习中</option><option value="2">已掌握</option></select>' +
       '</div>' +
+      '<div class="v-hint">' + icon('info', 14) + '<span>在页面任意位置选中英文单词或短语，点击鼠标右键，选择「加入我的词库」即可收录；词库已有的词会提示你。</span></div>' +
       '<div class="v-list" id="v-list"></div>' +
       '<div class="v-foot"><span id="v-count" class="v-count"></span><button class="btn btn-ghost" id="v-more">加载更多</button></div>';
 
@@ -89,8 +113,15 @@
       if (reset) f.limit = 60;
       var list = filtered();
       var shown = list.slice(0, f.limit);
-      listEl.innerHTML = shown.length ? shown.map(rowHtml).join('') :
-        '<div class="empty-mini card card-pad"><div class="em-ico">' + icon('search', 22) + '</div><b>没有找到符合条件的词</b><p>换个关键词，或把筛选条件清空再看看。</p></div>';
+      var myBtn = el.querySelector('#v-cat button[data-cat="my"]');
+      if (myBtn) myBtn.textContent = '我的词库' + (HYStore.customWords().length ? ' ' + HYStore.customWords().length : '');
+      if (shown.length) {
+        listEl.innerHTML = shown.map(rowHtml).join('');
+      } else if (f.cat === 'my') {
+        listEl.innerHTML = '<div class="empty-mini card card-pad"><div class="em-ico">' + icon('book', 22) + '</div><b>我的词库还没有词</b><p>在网页任意位置选中英文单词或短语，点击鼠标右键，选「加入我的词库」；收录的词会出现在这里。</p></div>';
+      } else {
+        listEl.innerHTML = '<div class="empty-mini card card-pad"><div class="em-ico">' + icon('search', 22) + '</div><b>没有找到符合条件的词</b><p>换个关键词，或把筛选条件清空再看看。</p></div>';
+      }
       countEl.textContent = '筛选结果 ' + list.length + ' 词 · 已显示 ' + shown.length + ' 词';
       moreEl.style.display = list.length > f.limit ? '' : 'none';
       moreEl.textContent = '加载更多（还有 ' + Math.max(0, list.length - f.limit) + ' 词）';
@@ -107,6 +138,14 @@
     moreEl.addEventListener('click', function () { f.limit += 80; apply(false); });
 
     el.addEventListener('click', function (e) {
+      var rm = e.target.closest('[data-rm]');
+      if (rm) {
+        var rw = rm.getAttribute('data-rm');
+        HYStore.removeCustom(rw);
+        HY.util.toast('已从我的词库移除：' + rw, 'ok', 1800);
+        apply(true);
+        return;
+      }
       var say = e.target.closest('[data-say]');
       if (say) { HYSpeech.speak(say.getAttribute('data-say')); return; }
       var mb = e.target.closest('[data-master]');
@@ -130,7 +169,11 @@
       }
     });
 
+    function onCustom() { if (f.cat === 'my') apply(true); }
+    window.addEventListener('hy-custom-change', onCustom);
+
     apply(true);
+    return function () { window.removeEventListener('hy-custom-change', onCustom); };
   };
 
   /* ======================================================= 词汇训练 */

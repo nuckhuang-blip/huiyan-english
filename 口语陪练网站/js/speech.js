@@ -5,6 +5,17 @@
   var voices = [];
   var chosenMap = {};
   var speakSeq = 0;
+  var curBtn = null;   /* 当前正在播放语音的按钮（用于播放动画） */
+
+  function clearPlaying() {
+    if (curBtn) { try { curBtn.classList.remove('say-playing'); } catch (e) { } curBtn = null; }
+  }
+  function markPlaying(btn) {
+    if (!btn) return;
+    if (curBtn && curBtn !== btn) { try { curBtn.classList.remove('say-playing'); } catch (e) { } }
+    curBtn = btn;
+    btn.classList.add('say-playing');
+  }
 
   /* AI 声线：pitch 越低越低沉成熟；prefer 为优先声音名称片段（越靠前越优先），avoid 为回避 */
   var PROFILES = {
@@ -102,6 +113,7 @@
 
   function stopSpeak() {
     speakSeq++;
+    clearPlaying();
     if (!synth) return;
     try { synth.cancel(); } catch (e) { }
   }
@@ -124,7 +136,7 @@
 
   function speak(text, opts) {
     opts = opts || {};
-    if (!synth || !text) return Promise.resolve(false);
+    if (!synth || !text) { clearPlaying(); return Promise.resolve(false); }
     var profile = PROFILES[opts.profile] ? opts.profile : 'neutral';
     var prof = PROFILES[profile];
     try { synth.cancel(); } catch (e) { }
@@ -162,7 +174,10 @@
         return new Promise(function (res) { setTimeout(res, i === 0 ? 40 : 130); }).then(function () { return one(s); });
       });
     });
-    return chain;
+    return chain.then(function (ok) {
+      if (seq === speakSeq) clearPlaying();
+      return ok;
+    });
   }
 
   /* ---------------- 语音识别 ----------------
@@ -276,6 +291,12 @@
     'start-failed': '语音识别启动失败，已切换为键盘输入。',
     'language-not-supported': '当前浏览器不支持英语识别，请改用键盘输入。'
   };
+
+  /* 点击任意「朗读」按钮 → 按钮进入播放动画；语音播完（speak 的 Promise 结束）或被打断时移除 */
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest ? e.target.closest('[data-say]') : null;
+    if (b) markPlaying(b);
+  }, true);
 
   window.HYSpeech = {
     tts: !!synth, stt: !!SR,
