@@ -304,7 +304,7 @@
           '<div class="mic-info">' +
             '<div class="mic-state">' + (st.listening ? '正在听你说…（按空格键或点按钮结束）' : '点击麦克风或按空格键，用英文说出这一轮') + '</div>' +
             '<div class="mic-sub">' + (st.listening ? '说多久都可以，只有按空格键或再点一次按钮才会结束并提交' : '空格键 = 开始 / 结束录音；也可以切到「键盘输入」打字作答') + '</div>' +
-            '<div class="live' + (st.listening ? ' on' : '') + '" id="live-text">' + esc(st.interim || '') + '</div>' +
+            '<div class="live' + (st.listening ? ' on' : '') + '" id="live-text">' + (st.interim ? esc(st.interim) : '<span class="live-hint">正在听… 你说的内容会立刻显示在这里</span>') + '</div>' +
           '</div>' +
         '</div>' +
         '<div class="mic-side">' +
@@ -546,7 +546,7 @@
         onInterim: function (text) {
           st.interim = text;
           var lt = el.querySelector('#live-text');
-          if (lt) lt.textContent = text;
+          if (lt) { lt.textContent = text; lt.classList.add('on'); lt.scrollTop = lt.scrollHeight; }
         },
         onNotice: function (code) {
           if (code !== 'no-speech') return;

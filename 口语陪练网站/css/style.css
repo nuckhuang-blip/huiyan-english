@@ -505,15 +505,16 @@ button.sw:hover, .sw[data-say]:hover { border-color: #9DC2A8; transform: transla
 }
 .mic-btn:hover { background: #0E3D26; }
 .mic-btn:active { transform: scale(.96); }
-.mic-btn.listening { background: #C4453C; animation: recBreath 1.8s ease-in-out infinite; }
+.mic-btn.listening { background: #C4453C; }
 .mic-btn.listening::before, .mic-btn.listening::after { content: none; }
-@keyframes recBreath { 0%, 100% { opacity: 1; } 50% { opacity: .72; } }
+.mic-btn.listening + .mic-info .mic-state::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #C4453C; margin-right: 7px; vertical-align: 1px; animation: recDot 1.2s ease-in-out infinite; }
+@keyframes recDot { 0%, 100% { opacity: 1; } 50% { opacity: .22; } }
 .mic-info { flex: 1; min-width: 0; }
 .mic-state { font-size: 14.5px; font-weight: 700; }
 .mic-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
-.live { display: none; margin-top: 6px; max-height: 68px; overflow: auto; font-family: var(--serif); font-style: italic; font-size: 14.5px; line-height: 1.5; color: var(--ink-2); }
-.live.on { display: block; min-height: 22px; }
-.live.on:empty::before { content: 'Listening…'; opacity: .45; font-style: italic; }
+.live { display: none; margin-top: 8px; max-height: 84px; overflow: auto; padding: 8px 11px; border-radius: 11px; border: 1px dashed var(--line); background: #FBFAF5; font-family: var(--serif); font-size: 15.5px; line-height: 1.5; color: var(--ink); }
+.live.on { display: block; min-height: 38px; }
+.live-hint { font-family: var(--sans); font-size: 12.5px; color: var(--muted); }
 .mic-side { display: flex; gap: 8px; flex-wrap: wrap; }
 .kb-wrap { display: flex; flex-direction: column; gap: 9px; }
 .kb-wrap textarea {

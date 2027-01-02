@@ -93,14 +93,13 @@ console.log('MAC   yujie=%s | zhixing=%s | nansheng=%s', H.voiceInfo('yujie').na
   const t0 = Date.now();
   await HS.speak(text, { rate: 1, profile: 'yujie' });
   const dt = Date.now() - t0;
-  assert.strictEqual(syn.spoken.length, 3, 'split into 3 sentences, got ' + syn.spoken.length);
-  assert.deepStrictEqual(syn.spoken.map(u => u.text), ["Thanks for joining.", "Let's get started.", "I'd like to walk you through the numbers first."]);
-  syn.spoken.forEach(u => {
-    assert.strictEqual(u.pitch, 0.84, 'yujie pitch');
-    assert(Math.abs(u.rate - 0.96) < 1e-9, 'yujie rate factor');
-    assert.strictEqual(u.voice.name.indexOf('Aria') >= 0, true, 'Aria voice');
-  });
-  assert(dt >= 250, 'gaps between sentences (130ms x2), got ' + dt);
+  assert.strictEqual(syn.spoken.length, 1, '整段一次连续读完，got ' + syn.spoken.length);
+  assert.strictEqual(syn.spoken[0].text, text, '完整文本一次读出');
+  const u0 = syn.spoken[0];
+  assert.strictEqual(u0.pitch, 0.84, 'yujie pitch');
+  assert(Math.abs(u0.rate - 0.96) < 1e-9, 'yujie rate factor');
+  assert.strictEqual(u0.voice.name.indexOf('Aria') >= 0, true, 'Aria voice');
+  assert(dt < 200, 'no per-sentence gaps, got ' + dt);
 
   // neutral default: pitch 1, rate factor 1
   syn.spoken = [];
@@ -114,21 +113,22 @@ console.log('MAC   yujie=%s | zhixing=%s | nansheng=%s', H.voiceInfo('yujie').na
   assert.strictEqual(syn.spoken[0].pitch, 0.97);
   assert(Math.abs(syn.spoken[0].rate - 1.15) < 1e-9);
 
-  // short fragments merged: "Yes. Correct." -> 1 utterance
+  // short fragments: one utterance
   syn.spoken = [];
   await HS.speak('Yes. Correct.', { profile: 'yujie' });
-  assert.strictEqual(syn.spoken.length, 1, 'short fragments merged');
+  assert.strictEqual(syn.spoken.length, 1, 'short text one utterance');
 
-  // stopSpeak mid-chain: remaining sentences not spoken
+  // stopSpeak interrupts the single utterance
   syn.spoken = [];
   const long = 'One two three four five six. Two two three four five six. Three two three four five six. Four two three four five six.';
   const p = HS.speak(long, { profile: 'yujie' });
-  await new Promise(r => setTimeout(r, 60));
+  await new Promise(r => setTimeout(r, 30));
   HS.stopSpeak();
   await p;
-  assert(syn.spoken.length <= 2, 'cancelled chain stops early, spoken=' + syn.spoken.length);
+  assert.strictEqual(syn.spoken.length, 1, 'single utterance started, spoken=' + syn.spoken.length);
+  assert(syn.cancelled >= 2, 'cancel called on stop');
 
-  // no abbreviations broken badly: "e.g." should not split into odd pieces at sentence start
+  // abbreviations intact (no sentence splitting anymore)
   syn.spoken = [];
   await HS.speak('We ship to the U.S. and the EU every week.', { profile: 'yujie' });
   assert.strictEqual(syn.spoken.map(u => u.text).join(' '), 'We ship to the U.S. and the EU every week.', 'U.S. stays intact');

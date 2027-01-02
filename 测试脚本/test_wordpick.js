@@ -117,15 +117,18 @@ function getJSON(url) { return new Promise((res, rej) => { http.get(url, r => { 
   // 5. 录音动画：只保留简单呼吸（recBreath），不再有扩散环
   await go('#/drill');
   const recAnim = JSON.parse(await ev(`JSON.stringify((function(){
-    var b = document.createElement('button'); b.className = 'mic-btn listening'; document.body.appendChild(b);
-    var cs = getComputedStyle(b);
-    var before = getComputedStyle(b, '::before');
-    var res = { anim: cs.animationName, beforeContent: before.content };
-    b.remove();
+    var box = document.createElement('div'); box.className = 'mic-box';
+    box.innerHTML = '<button class="mic-btn listening"></button><div class="mic-info"><div class="mic-state">正在听你说</div></div>';
+    document.body.appendChild(box);
+    var b = box.querySelector('.mic-btn'), st = box.querySelector('.mic-state');
+    var cs = getComputedStyle(b), before = getComputedStyle(b, '::before'), dot = getComputedStyle(st, '::before');
+    var res = { anim: cs.animationName, bg: cs.backgroundColor, beforeContent: before.content, dotAnim: dot.animationName, dotContent: dot.content };
+    box.remove();
     return res;
   })())`));
-  ok(recAnim.anim === 'recBreath', '录音中动画 = 简单呼吸 recBreath（实际 ' + recAnim.anim + '）');
+  ok(recAnim.anim === 'none' && recAnim.bg === 'rgb(196, 69, 60)', '录音按钮改为静态红底（无缩放/扩散动画）：anim=' + recAnim.anim);
   ok(recAnim.beforeContent === 'none', '录音不再有扩散圆环（::before content=' + recAnim.beforeContent + '）');
+  ok(recAnim.dotAnim === 'recDot', '仅保留小圆点闪烁 recDot（实际 ' + recAnim.dotAnim + '）');
 
   // 6. 播放按钮动画：点击加 say-playing，切换/停止后移除
   await go('#/vocab');

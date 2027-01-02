@@ -118,63 +118,37 @@
     try { synth.cancel(); } catch (e) { }
   }
 
-  /* 按句子切开：逐句朗读、句间留一点停顿，比整段一口气念自然，也避免长句被浏览器截断 */
-  function splitSentences(text) {
-    var t = String(text || '').replace(/\s+/g, ' ').trim();
-    if (!t) return [];
-    var parts;
-    try { parts = t.split(/(?<=[.!?…])\s+(?=["'“‘(]?[A-Z0-9])/); } catch (e) { parts = [t]; }
-    var out = [];
-    for (var i = 0; i < parts.length; i++) {
-      var p = parts[i].trim();
-      if (!p) continue;
-      if (out.length && out[out.length - 1].length < 14) out[out.length - 1] += ' ' + p;
-      else out.push(p);
-    }
-    return out;
-  }
-
+  /* 整段一次性连续朗读：不拆句、不加句间停顿，避免听起来一顿一顿 */
   function speak(text, opts) {
     opts = opts || {};
-    if (!synth || !text) { clearPlaying(); return Promise.resolve(false); }
+    var whole = String(text == null ? '' : text).replace(/\s+/g, ' ').trim();
+    if (!synth || !whole) { clearPlaying(); return Promise.resolve(false); }
     var profile = PROFILES[opts.profile] ? opts.profile : 'neutral';
     var prof = PROFILES[profile];
-    try { synth.cancel(); } catch (e) { }
     var seq = ++speakSeq;
-    var sents = splitSentences(text);
-    if (!sents.length) return Promise.resolve(false);
+    try { synth.cancel(); } catch (e) { }
     var st = opts.rate || (window.HYStore ? window.HYStore.settings.rate : 1) || 1;
     var rate = Math.max(0.5, Math.min(2, st * prof.rate));
     var v = pickVoice(false, profile);
     var lang = v && v.lang ? v.lang : 'en-US';
 
-    function one(s) {
-      return new Promise(function (resolve) {
-        if (seq !== speakSeq) { resolve(false); return; }
-        var settled = false, guard = null;
-        function done(ok) { if (settled) return; settled = true; clearTimeout(guard); resolve(ok); }
-        try {
-          var u = new SpeechSynthesisUtterance(s);
-          if (v) u.voice = v;
-          u.lang = lang;
-          u.rate = rate; u.pitch = prof.pitch; u.volume = 1;
-          u.onend = function () { done(true); };
-          u.onerror = function () { done(false); };
-          guard = setTimeout(function () { done(true); }, Math.max(8000, s.length * 150 / rate));
-          try { if (synth.paused) synth.resume(); } catch (e) { }
-          synth.speak(u);
-        } catch (e) { done(false); }
-      });
-    }
-
-    var chain = Promise.resolve(true);
-    sents.forEach(function (s, i) {
-      chain = chain.then(function () {
-        if (seq !== speakSeq) return false;
-        return new Promise(function (res) { setTimeout(res, i === 0 ? 40 : 130); }).then(function () { return one(s); });
-      });
+    var p = new Promise(function (resolve) {
+      if (seq !== speakSeq) { resolve(false); return; }
+      var settled = false, guard = null;
+      function done(ok) { if (settled) return; settled = true; clearTimeout(guard); resolve(ok); }
+      try {
+        var u = new SpeechSynthesisUtterance(whole);
+        if (v) u.voice = v;
+        u.lang = lang;
+        u.rate = rate; u.pitch = prof.pitch; u.volume = 1;
+        u.onend = function () { done(true); };
+        u.onerror = function () { done(false); };
+        guard = setTimeout(function () { done(true); }, Math.max(12000, whole.length * 140 / rate));
+        try { if (synth.paused) synth.resume(); } catch (e) { }
+        synth.speak(u);
+      } catch (e) { done(false); }
     });
-    return chain.then(function (ok) {
+    return p.then(function (ok) {
       if (seq === speakSeq) clearPlaying();
       return ok;
     });
@@ -266,11 +240,13 @@
       return true;
     }
     function stop() {
-      // 用户主动结束：收尾并提交（优先用已确认文本，没有则用最后显示的识别文本）
+      // 用户主动结束：已经识别到内容就立刻提交（不再等待）；没有内容才等最多 1.5 秒拿最后结果
       if (done || !active || stopping) return;
       stopping = true;
       clearTimers();
       try { rec && rec.stop(); } catch (e) { }
+      var have = (shownText || finalText || '').trim();
+      if (have) { finish(have, true); return; }
       closeTimer = setTimeout(function () { if (!done) finish(shownText || finalText, true); }, 1500);
     }
     function abort() {
@@ -293,10 +269,12 @@
   };
 
   /* 点击任意「朗读」按钮 → 按钮进入播放动画；语音播完（speak 的 Promise 结束）或被打断时移除 */
-  document.addEventListener('click', function (e) {
-    var b = e.target && e.target.closest ? e.target.closest('[data-say]') : null;
-    if (b) markPlaying(b);
-  }, true);
+  if (typeof document !== 'undefined' && document.addEventListener) {
+    document.addEventListener('click', function (e) {
+      var b = e.target && e.target.closest ? e.target.closest('[data-say]') : null;
+      if (b) markPlaying(b);
+    }, true);
+  }
 
   window.HYSpeech = {
     tts: !!synth, stt: !!SR,
